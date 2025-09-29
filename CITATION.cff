@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: If you use this work, please cite it.
+title: Tetrahedron Thinking: A Conceptual and Mathematical Framework for Emergence
+authors:
+  - family-names: Nakanishi
+    given-names: Tomoharu
+    # Replace with actual ORCID if available
+    orcid: https://orcid.org/0000-0000-0000-0000
+identifiers: []
+version: 1.0.0
+date-released: 2025-09-29
+keywords:
+  - systems thinking
+  - emergence
+  - complex systems
+  - vector representation
+  - dynamical systems
+  - tetrahedron
+license: CC-BY-4.0
+repository-code: https://github.com/bartomo/Tetrahedron-Thinking
+abstract: >
+  Tetrahedron Thinking is a conceptual and mathematical framework that
+  formalizes how three interacting elements generate a fourth emergent
+  value. Building on systems thinking and complexity science, the work
+  introduces a vector representation to enable quantitative analysis and
+  outlines applications across business, innovation, and social systems.

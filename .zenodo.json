@@ -1,0 +1,18 @@
+{
+  "title": "Tetrahedron Thinking: A Conceptual and Mathematical Framework for Emergence",
+  "description": "Tetrahedron Thinking formalizes how three interacting elements generate a fourth emergent value. This repository contains the conceptual foundations, theoretical work, and mathematical vector representation, with materials for scholarly reuse.",
+  "creators": [
+    { "name": "Nakanishi, Tomoharu", "orcid": "0000-0000-0000-0000", "affiliation": "LiveReQuest" }
+  ],
+  "keywords": ["systems thinking", "emergence", "complex systems", "vector representation", "dynamical systems", "tetrahedron"],
+  "license": "cc-by-4.0",
+  "upload_type": "publication",
+  "publication_type": "article",
+  "access_right": "open",
+  "language": "en",
+  "related_identifiers": [
+    { "identifier": "https://github.com/bartomo/Tetrahedron-Thinking", "relation": "isAlternateIdentifier", "resource_type": "software" }
+  ],
+  "communities": [],
+  "notes": "If you use this work, please cite using the CITATION.cff or docs/cite.bib."
+}

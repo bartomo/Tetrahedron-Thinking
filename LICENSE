@@ -1,47 +1,22 @@
-MIT License
+Creative Commons Attribution 4.0 International Public License (CC BY 4.0)
 
-Copyright (c) 2024-2025 LiveReQuest Team
+By exercising the Licensed Rights (defined below), You accept and agree to be bound by the terms and conditions of this Creative Commons Attribution 4.0 International Public License ("Public License"). To the extent this Public License may be interpreted as a contract, You are granted the Licensed Rights in consideration of Your acceptance of these terms and conditions, and the Licensor grants You such rights in consideration of benefits the Licensor receives from making the Licensed Material available under these terms and conditions.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Full License Text:
+https://creativecommons.org/licenses/by/4.0/legalcode
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Summary of Terms (non-substituting):
+- You are free to share and adapt the material for any purpose, even commercially.
+- Attribution is required: credit the author(s), provide a link to the license, and indicate if changes were made.
+- No additional restrictions beyond those of the license may be applied.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Attribution Guidance:
+- Author: Tomoharu Nakanishi
+- Work: Tetrahedron Thinking: A Conceptual and Mathematical Framework for Emergence
+- Source: https://github.com/bartomo/Tetrahedron-Thinking
+- License: CC BY 4.0
 
----
+Note on Code:
+- Any code/scripts/examples in this repository are licensed separately under MIT (see LICENSE-CODE).
 
-## Additional Terms for Academic and Research Use
-
-For academic research, educational use, and non-commercial applications:
-
-1. **Attribution**: When using this framework in academic papers, presentations, or educational materials, please include proper attribution to:
-   - Author: Tomoharu Nakanishi
-   - Framework: Tetrahedron Thinking (三角錐の思考)
-   - Source: LiveReQuest Project
-
-2. **Citation Format**:
-   ```
-   Nakanishi, T. (2025). Tetrahedron Thinking: A Conceptual Framework for Multidimensional Value Creation. LiveReQuest Project.
-   ```
-
-3. **Research Collaboration**: For research collaborations or commercial applications, please contact:
-   - Email: tomoharu.nakanishi@liverequest.io
-   - Organization: LiveReQuest Team
-
-4. **Derivative Works**: Derivative works based on this framework should maintain the core conceptual integrity while clearly indicating modifications and improvements.
-
-## Trademark Notice
-
-"Tetrahedron Thinking" and "三角錐の思考" are conceptual frameworks developed by Tomoharu Nakanishi. While the framework itself is open for use under this license, the specific terminology and branding remain associated with the LiveReQuest project.
+Copyright © 2024-2025 LiveReQuest Team

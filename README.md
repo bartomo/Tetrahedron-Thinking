@@ -2,6 +2,8 @@
 
 **A Conceptual Framework for Multidimensional Value Creation**
 
+> Abstract: Tetrahedron Thinking is a conceptual and mathematical framework that formalizes how three interacting elements generate a fourth emergent value. Building on systems thinking and complexity science, this work introduces a vector representation for quantitative analysis and outlines applications across business, innovation, and social systems. See citation below.
+
 ## Overview
 
 Tetrahedron Thinking (三角錐の思考) is a philosophical framework developed by Tomoharu Nakanishi that explains how three interconnected elements can collectively support and create a qualitatively different fourth dimension of value. Just as three points on a plane support a fourth point to form a three-dimensional tetrahedron, this framework visualizes how interconnected elements can generate emergent value beyond their individual contributions.
@@ -97,6 +99,23 @@ Tetrahedron Thinking serves as a meta-framework for sustainable value creation i
 - **Creative Adaptation**: Leveraging collective intelligence for environmental changes
 - **Participation Expansion**: Meaningful participation of more diverse stakeholders
 
+## Citation
+
+- Recommended citation (BibTeX in `docs/cite.bib`):
+
+```
+@misc{Nakanishi2025TetrahedronThinking,
+  author       = {Tomoharu Nakanishi},
+  title        = {Tetrahedron Thinking: A Conceptual and Mathematical Framework for Emergence},
+  year         = {2025},
+  howpublished = {GitHub repository},
+  note         = {Version 1.0.0},
+  url          = {https://github.com/bartomo/Tetrahedron-Thinking}
+}
+```
+
+- Citation metadata: see `CITATION.cff` (GitHub renders “Cite this repository”)
+
 ## Repository Structure
 
 ```
@@ -125,7 +144,8 @@ This framework is part of the LiveReQuest project's philosophical foundation. Fo
 
 ## License
 
-Copyright © 2024-2025 LiveReQuest Team. All Rights Reserved.
+- Text and images: CC BY 4.0 (to enable scholarly reuse and citation)
+- Code and scripts (if any): MIT (see `LICENSE-CODE`)
 
 ## Related Projects
 
