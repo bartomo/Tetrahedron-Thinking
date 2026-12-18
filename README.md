@@ -130,6 +130,7 @@ Tetrahedron-Thinking/
 │   ├── LRQ-L1-VSN-004-JA.md # Vector representation (Japanese)
 │   ├── LRQ-L1-VSN-004-EN.md # Vector representation (English)
 │   └── LRQ-L1-VSN-004-SUPP-JA.md # Related theory analysis (Japanese)
+├── lean/                     # Formal proofs in Lean 4 + Mathlib
 ├── images/                   # Visual materials
 │   └── Tetrahedron.png      # Main visual model
 └── examples/                 # Application examples (future)
