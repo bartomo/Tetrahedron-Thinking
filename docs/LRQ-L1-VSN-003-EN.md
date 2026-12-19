@@ -1,10 +1,10 @@
 # Tetrahedron Thinking: Theoretical Foundations and Dynamics of Universal Value Creation
 
 **Document ID:** LRQ-L1-VSN-003-EN  
-**Version:** 1.1  
+**Version:** 1.1.1  
 **Status:** Draft  
 **Creation Date:** May 2025  
-**Last Updated:** December 2026 (v1.1: revised in light of formal proofs in Lean)  
+**Last Updated:** December 2026 (v1.1: revised in light of formal proofs in Lean; v1.1.1: citations checked)  
 **Document Type:** Vision/Theoretical Research  
 **Confidentiality:** Internal Use Only
 
@@ -15,7 +15,7 @@
 > - "Why three, not two" is grounded in proven facts rather than quotations or the three-body problem: pairwise effects alone give Σ = 0, and raising an apex needs dimension ≥ 3 (2.1, 5.1). The three-body problem and chaos are treated as analogies (2.2).
 > - Corrected: "interactions among three or more elements are inherently nonlinear" (2.2); the claim that three elements reach the edge of chaos is softened (5.3; in the NK model K = N − 1, i.e. N = 3, K = 2, is the most rugged, chaotic case); pairwise analyses and face analyses carry only two-way terms (7.2).
 > - Strong wording ("necessity", "universal", "consistent with empirical findings") is softened, and claims are marked as "definition", "proven (Lean)" or "interpretation/analogy" (chapters 2 and 8).
-> - Citations and attributions that could not be confirmed are marked "(to be verified)": Shinohara (2010), Bateson's "Third-Order Cybernetics", the quotation attributed to Penrose, and the source given for Jobs Theory (*The Innovator's DNA*, 2011).
+> - v1.1.1 (December 2026): citations were checked. Works and quotations whose existence could not be confirmed (Shinohara 2010; the quotation attributed to Penrose) were removed, and misattributions were corrected to the right sources (third-order cybernetics → Lepskiy 2018; Jobs Theory → Christensen et al. 2016; "structure follows strategy" → Chandler 1962). Also fixed: the year of Meadows' *Thinking in Systems* (2008) and the footnote for Simon (1962).
 
 ## Abstract
 
@@ -81,7 +81,7 @@ The triangle is the most fundamental and stable structure in a plane. This has m
 3. **Necessary and Sufficient Condition for Defining a Plane**
    Three points in space uniquely define a plane. That is, there exists only one plane passing through three points. This means that three elements decisively define a single "field" (context) (Hilbert, 1899/1999)[^3].
 
-These mathematical properties offer one clue (an analogy) for regarding three elements as the fundamental unit of emergent value. Only when three elements exist can a "field" containing them be defined, forming the foundation on which the fourth element (emergent value) is built. On this point, geometer Kazuhiko Shinohara (2010) states, "The triangle is the optimal structure that provides maximum stability with minimal information"[^4] (to be verified).
+These mathematical properties offer one clue (an analogy) for regarding three elements as the fundamental unit of emergent value. Only when three elements exist can a "field" containing them be defined, forming the foundation on which the fourth element (emergent value) is built. The triangle is the figure that has all three properties (enclosure, rigidity, determining a plane) with the fewest possible points.
 
 **Note (v1.1)**: The three properties above (enclosure, rigidity, determining a plane) are facts of geometry about triangles, but they do not by themselves show that emergence arises from three elements; they are analogies. What can be said as a mathematical model is the following (see section 2.4.2 of VSN-004 v1.1 for the definitions and theorems).
 - **Definition**: Emergence is defined as three-way synergy $\Sigma \neq 0$, where $\Sigma = f(BCD) - f(BC) - f(BD) - f(CD) + f(B) + f(C) + f(D) - f(\emptyset)$ (inclusion–exclusion over the eight subsets; Definition 2.2 of VSN-004 v1.1).
@@ -156,7 +156,7 @@ Tetrahedron Thinking can be explained as an integrated framework of the followin
 3. **Dialectical Thinking**
    Hegel's (1807) "Dialectic"[^10], as explained in the previous section, presents a process of development through opposition and integration. In Tetrahedron Thinking, tension and harmony among three elements lead to integration in a new dimension, and the limitations of each element are transcended through mutual complementation.
 
-   As a modern dialectical approach, Bateson's (1972) "Third-Order Cybernetics"[^17] (to be verified) presents a new understanding of reality created by the interaction between the observer and the observed. This has high affinity with the concept of the "fourth vertex" in the tetrahedral structure.
+   On the cybernetics side, von Foerster's "second-order cybernetics" brought the observer into the observed system, and Lepskiy (2018)[^17] discusses a further step, "third-order cybernetics". This view, in which a new understanding of reality arises from the interaction between the observer and the observed, has high affinity with the concept of the "fourth vertex" in the tetrahedral structure (an analogy).
 
 4. **Value Co-Creation Theory**
    Vargo and Lusch's (2004) "Value Co-Creation Theory"[^18] explains the mechanism of value creation through interaction between multiple actors. Tetrahedron Thinking structures the process by which value is co-created in a "field" where different actors (vertices) interact.
@@ -203,7 +203,7 @@ A series of innovation theories derived from Christensen's (1997) "Innovator's D
    The mechanism by which disruptive innovation occurs can be explained by the unique interaction pattern of three elements (technology, business model, market needs). When a specific interaction pattern exceeds a critical point, a phase transition to a qualitatively different value system occurs.
 
 3. **Jobs Theory**
-   Christensen, Dyer, and Gregersen's (2011) Jobs Theory[^24] (to be verified) is an approach centered on what customers "want to accomplish" (jobs). This is based on a three-point structure of customer value, delivery method, and compensation structure, showing high compatibility with Tetrahedron Thinking.
+   Christensen et al.'s (2016) Jobs Theory[^24] is an approach centered on what customers "want to accomplish" (jobs). This is based on a three-point structure of customer value, delivery method, and compensation structure, showing high compatibility with Tetrahedron Thinking.
 
    Jobs Theory emphasizes the importance of considering three value dimensions: "functional dimension," "social dimension," and "emotional dimension." From their interaction emerges a comprehensive value (the fourth vertex) that cannot be captured in a single dimension.
 
@@ -297,9 +297,7 @@ The number three has unique properties that make it particularly conducive to em
    - **Dimensional Transition**: Three points are needed to extend from one dimension (line) to two dimensions (plane)
    - **First Non-Trivial Network**: Three nodes form the smallest network with non-trivial properties
 
-   As mathematician Roger Penrose (1989)[^31] is said to note (to be verified), "The number three seems to have a mysterious power in connection with fundamental physical laws." This observation may be extended to emergent systems as well, by analogy.
-
-   **Note (v1.1)**: Firmer grounds for "why three, not two" than this quotation are the following proven facts. (1) A value built from pairwise effects only has $\Sigma = 0$ (Lean: `synergy_pairwise`), so $\Sigma \neq 0$ requires all three together. (2) Raising an apex whose height is $\Sigma$ needs a direction orthogonal to the base, which always exists in dimension 3 or more (Lean: `exists_orth`) and never in dimension 2 (an elementary fact). The "dimensional transition" above can be read in this sense.
+   **Note (v1.1)**: The grounds for "why three, not two" are the following proven facts. (1) A value built from pairwise effects only has $\Sigma = 0$ (Lean: `synergy_pairwise`), so $\Sigma \neq 0$ requires all three together. (2) Raising an apex whose height is $\Sigma$ needs a direction orthogonal to the base, which always exists in dimension 3 or more (Lean: `exists_orth`) and never in dimension 2 (an elementary fact). The "dimensional transition" above can be read in this sense.
 
 2. **Cognitive Significance**
    Cognitive psychologist George Miller's (1956)[^32] research suggests that human cognitive systems naturally group information into chunks of approximately three elements:
@@ -391,7 +389,7 @@ The concept of nested tetrahedron structures extends the analytical power of Tet
 
 1. **Theoretical Foundations of Nested Structures**
 
-   a. **Hierarchy Theory**: Herbert Simon's (1962)[^43] seminal work on the "Architecture of Complexity" proposed that complex systems are often organized as hierarchies of subsystems, with each level exhibiting its own emergent properties. Tetrahedron Thinking formalizes this insight through nested tetrahedral structures.
+   a. **Hierarchy Theory**: Herbert Simon's (1962)[^49] seminal work on the "Architecture of Complexity" proposed that complex systems are often organized as hierarchies of subsystems, with each level exhibiting its own emergent properties. Tetrahedron Thinking formalizes this insight through nested tetrahedral structures.
 
    b. **Holonic Systems**: Arthur Koestler's (1967)[^44] concept of "holons"—entities that are simultaneously wholes and parts—provides a theoretical framework for understanding how tetrahedral structures can function at multiple levels simultaneously.
 
@@ -455,7 +453,7 @@ The concept of nested tetrahedron structures extends the analytical power of Tet
 
 The nested tetrahedron approach significantly expands the analytical capabilities of Tetrahedron Thinking, enabling more nuanced understanding of complex systems across multiple scales and organizational levels. By formalizing the relationships between system levels, it provides a powerful framework for both analysis and intervention design that acknowledges the multi-level nature of complex systems.
 
-**Note (v1.1)**: Downward decomposition can be written mathematically as the inclusion–exclusion (Möbius) decomposition. Directly from the definition, the value of the three elements $f(BCD)$ splits exactly into the value of the empty set, three single effects, three pairwise effects, and the three-way synergy $\Sigma$ (see Definition 2.2 of VSN-004 v1.1 for $\Sigma$). If each element is written as an augmented vector $[\vec{x}; 1]$ and the value as a trilinear map (tensor), the eight-term inclusion–exclusion picks out exactly the three-way block of the tensor (Lean: `mobius_eq_block3`). This resembles the idea of the Tensor Fusion Network in multimodal machine learning (a comparison made from memory; to be verified). The same decomposition can be applied in a nested way when one element is itself split into three sub-elements.
+**Note (v1.1)**: Downward decomposition can be written mathematically as the inclusion–exclusion (Möbius) decomposition. Directly from the definition, the value of the three elements $f(BCD)$ splits exactly into the value of the empty set, three single effects, three pairwise effects, and the three-way synergy $\Sigma$ (see Definition 2.2 of VSN-004 v1.1 for $\Sigma$). If each element is written as an augmented vector $[\vec{x}; 1]$ and the value as a trilinear map (tensor), the eight-term inclusion–exclusion picks out exactly the three-way block of the tensor (Lean: `mobius_eq_block3`). This is the same idea as the Tensor Fusion Network in multimodal machine learning (Zadeh et al., 2017, EMNLP 2017, pp. 1103–1114), which also appends a constant 1 to each feature vector before taking the outer product, so that unimodal, bimodal and trimodal terms sit in one tensor (source checked in v1.1.1). The same decomposition can be applied in a nested way when one element is itself split into three sub-elements.
 
 ## 6. Amplification Mechanisms of Tetrahedron Thinking in the Digital Age
 
@@ -671,7 +669,7 @@ The Bidirectional Analysis Framework represents an advanced analytical methodolo
 
    **Note (v1.1)**: Downward analysis can be carried out with the Möbius decomposition described in the note at the end of 5.4 (singles + pairs + the three-way part; Lean: `mobius_eq_block3`); the emergent value of upward analysis corresponds to its three-way part $\Sigma$.
 
-   Management theorist Henry Mintzberg (1994)[^74] observed that "structure follows strategy," a principle that downward analysis formalizes and extends to all forms of emergence.
+   Business historian Alfred D. Chandler (1962)[^74] observed that "structure follows strategy," a principle that downward analysis can be read as extending, by analogy, to other forms of emergence.
 
 3. **Upward Analysis: From Base Elements to Emergence**
 
@@ -733,7 +731,7 @@ The Bidirectional Analysis Framework significantly enhances Tetrahedron Thinking
 [^71]: Noble, D. (2012). A Theory of Biological Relativity: No Privileged Level of Causation. *Interface Focus*, 2(1), 55-64.
 [^72]: Prigogine, I. (1997). *The End of Certainty: Time, Chaos, and the New Laws of Nature*. Free Press.
 [^73]: Bohr, N. (1928). *The Quantum Postulate and the Recent Development of Atomic Theory*. Nature, 121, 580-590.
-[^74]: Mintzberg, H. (1994). *The Rise and Fall of Strategic Planning*. Free Press.
+[^74]: Chandler, A. D. (1962). *Strategy and Structure: Chapters in the History of the American Industrial Enterprise*. MIT Press.
 [^75]: Kauffman, S. A. (1993). *The Origins of Order: Self-Organization and Selection in Evolution*. Oxford University Press.
 [^76]: Meadows, D. (1999). *Leverage Points: Places to Intervene in a System*. Sustainability Institute.
 
@@ -870,7 +868,6 @@ By focusing on the triangular relationships that generate emergent value, we can
 [^1]: Euclid. (300 BCE/1956). *The Elements*. Dover Publications.
 [^2]: Maxwell, J. C. (1864). On the calculation of the equilibrium and stiffness of frames. *Philosophical Magazine*, 27(182), 294-299.
 [^3]: Hilbert, D. (1899/1999). *Foundations of Geometry*. Open Court Publishing.
-[^4]: Shinohara, K. (2010). *Geometric Principles of Structural Stability*. Springer Japan. (to be verified)
 [^5]: Newton, I. (1687). *Philosophiæ Naturalis Principia Mathematica*. Royal Society.
 [^6]: Poincaré, H. (1890/1993). *New Methods of Celestial Mechanics*. American Institute of Physics.
 [^7]: Prigogine, I., & Stengers, I. (1984). *Order Out of Chaos: Man's New Dialogue with Nature*. Bantam Books.
@@ -883,21 +880,20 @@ By focusing on the triangular relationships that generate emergent value, we can
 [^14]: Forrester, J. W. (1961). *Industrial Dynamics*. MIT Press.
 [^15]: Holland, J. H. (1995). *Hidden Order: How Adaptation Builds Complexity*. Addison-Wesley.
 [^16]: Morin, E. (1990). *Introduction à la pensée complexe*. ESF éditeur.
-[^17]: Bateson, G. (1972). *Steps to an Ecology of Mind*. University of Chicago Press.
+[^17]: Lepskiy, V. (2018). Evolution of cybernetics: philosophical and methodological analysis. *Kybernetes*, 47(2), 249-261. doi:10.1108/K-03-2017-0120
 [^18]: Vargo, S. L., & Lusch, R. F. (2004). Evolving to a new dominant logic for marketing. *Journal of Marketing*, 68(1), 1-17.
 [^19]: Prahalad, C. K., & Ramaswamy, V. (2004). *The Future of Competition: Co-Creating Unique Value with Customers*. Harvard Business School Press.
 [^20]: Nicolis, G., & Prigogine, I. (1989). *Exploring Complexity: An Introduction*. W. H. Freeman.
 [^21]: Kurzweil, R. (2005). *The Singularity Is Near: When Humans Transcend Biology*. Viking.
 [^22]: Christensen, C. M. (1997). *The Innovator's Dilemma: When New Technologies Cause Great Firms to Fail*. Harvard Business School Press.
 [^23]: Christensen, C. M., Raynor, M. E., & McDonald, R. (2015). What is disruptive innovation? *Harvard Business Review*, 93(12), 44-53.
-[^24]: Christensen, C. M., Dyer, J., & Gregersen, H. (2011). *The Innovator's DNA: Mastering the Five Skills of Disruptive Innovators*. Harvard Business Review Press.
+[^24]: Christensen, C. M., Hall, T., Dillon, K., & Duncan, D. S. (2016). *Competing Against Luck: The Story of Innovation and Customer Choice*. HarperBusiness.
 [^25]: Waldrop, M. M. (1992). *Complexity: The Emerging Science at the Edge of Order and Chaos*. Simon & Schuster.
 [^26]: Bhaskar, R. (1993). *Dialectic: The Pulse of Freedom*. Verso.
 [^27]: Barabási, A. L. (2002). *Linked: The New Science of Networks*. Perseus Books.
 [^28]: Ashby, W. R. (1956). *An Introduction to Cybernetics*. Chapman & Hall.
 [^29]: Beer, S. (1979). *The Heart of Enterprise*. John Wiley & Sons.
 [^30]: Arthur, W. B. (2009). *The Nature of Technology: What It Is and How It Evolves*. Free Press.
-[^31]: Penrose, R. (1989). *The Emperor's New Mind: Concerning Computers, Minds, and the Laws of Physics*. Oxford University Press.
 [^32]: Miller, G. A. (1956). The magical number seven, plus or minus two: Some limits on our capacity for processing information. *Psychological Review*, 63(2), 81-97.
 [^33]: Peirce, C. S. (1897). *The Logic of Relatives*. The Monist.
 [^34]: Von Foerster, H. (1960). *On Self-Organizing Systems and Their Environments*. Self-Organizing Systems.
@@ -919,7 +915,7 @@ By focusing on the triangular relationships that generate emergent value, we can
 [^50]: Gunderson, L. H., & Holling, C. S. (2002). *Panarchy: Understanding Transformations in Human and Natural Systems*. Princeton University Press.
 [^51]: Koestler, A. (1967). *The Ghost in the Machine*. Hutchinson.
 [^52]: Senge, P. M. (1990). *The Fifth Discipline: The Art & Practice of the Learning Organization*. Doubleday/Currency.
-[^53]: Meadows, D. H. (1999). *Thinking in Systems: A Primer*. Chelsea Green Publishing.
+[^53]: Meadows, D. H. (2008). *Thinking in Systems: A Primer*. Chelsea Green Publishing.
 [^54]: Noble, D. (2012). A Theory of Biological Relativity: No Privileged Level of Causation. *Interface Focus*, 2(1), 55-64.
 [^63]: Bohr, N. (1928). *Atomic Theory*. Cambridge University Press.
 [^64]: Ritzer, G. (2001). *Integrative Paradigm*. Sage Publications.
