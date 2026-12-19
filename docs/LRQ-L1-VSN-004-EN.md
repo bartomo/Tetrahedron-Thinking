@@ -335,7 +335,7 @@ where $s, t$ (the position within the base plane) are arbitrary.
 
 **Theorem 2.2 (Volume = synergy, v1.1)**: For the vertex of Definition 2.3, the signed volume $\frac{1}{6}\,\vec{e}\_{14} \cdot \vec{n}\_{123}$ equals $\Sigma$ exactly, independently of $s, t$; in particular $V = \Sigma$ when $\Sigma \geq 0$. Moreover, in any dimension $n \geq 3$, defining the volume as $V = \sqrt{\det G}/6$ ($G$ the Gram matrix of inner products of the three edge vectors), for a non-degenerate base and any $\Sigma \geq 0$ there exists a vertex whose volume is exactly $\Sigma$. This fails for $n = 2$, where no direction orthogonal to the base exists.
 
-These statements are formally proven in Lean 4 + Mathlib (`lean/` folder; theorems `signedVol_eq_synergy`, `vol_eq_synergy`, `exists_apex_vol_eq_synergy`, `exists_orth`).
+Except for the last sentence about two dimensions (an elementary fact), these statements are formally proven in Lean 4 + Mathlib (`lean/` folder; theorems `signedVol_eq_synergy`, `vol_eq_synergy`, `exists_apex_vol_eq_synergy`, `exists_orth`).
 
 **Interpretation**: The volume does not *measure* emergence; it *represents* the emergence $\Sigma$. The emergent vertex $\vec{v}\_4$ is not an input but a point constructed from $\Sigma$. $\Sigma$ fixes only the height of the vertex (its component orthogonal to the base), not its position within the base plane. $\Sigma < 0$ (three-way cancellation) is represented by a vertex on the opposite side of the base.
 

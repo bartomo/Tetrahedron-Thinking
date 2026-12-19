@@ -300,7 +300,7 @@ $s, t$ は底面内の位置で、任意である。
 
 **定理 2.2（体積 = シナジー、v1.1）**: 定義 2.3 の頂点について、符号付き体積 $\frac{1}{6}\,\vec{e}\_{14} \cdot \vec{n}\_{123}$ はちょうど $\Sigma$ に等しく、 $s, t$ には依らない。とくに $\Sigma \geq 0$ なら $V = \Sigma$ である。さらに、任意の次元 $n \geq 3$ で体積を $V = \sqrt{\det G}/6$（ $G$ は3本の辺ベクトルの内積を並べたグラム行列）と定義すると、底面がつぶれていなければ、どんな $\Sigma \geq 0$ にも体積がちょうど $\Sigma$ となる頂点が存在する。 $n = 2$ では底面に直交する向きがないため成り立たない。
 
-以上は Lean 4 + Mathlib で形式証明済みである（`lean/` フォルダ、定理名 `signedVol_eq_synergy`, `vol_eq_synergy`, `exists_apex_vol_eq_synergy`, `exists_orth`）。
+2次元についての最後の一文（初等的な事実）を除き、以上は Lean 4 + Mathlib で形式証明済みである（`lean/` フォルダ、定理名 `signedVol_eq_synergy`, `vol_eq_synergy`, `exists_apex_vol_eq_synergy`, `exists_orth`）。
 
 **解釈**: 体積が創発を「測る」のではなく、創発 $\Sigma$ を体積として「表す」のである。創発頂点 $\vec{v}\_4$ は入力ではなく、 $\Sigma$ から作られる点である。 $\Sigma$ が決めるのは頂点の高さ（底面に直交する成分）だけで、底面内の位置は決めない。 $\Sigma < 0$（三者の打ち消し合い）は、頂点が底面の反対側にあることとして表せる。
 
