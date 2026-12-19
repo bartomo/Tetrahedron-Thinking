@@ -1,10 +1,10 @@
 # 三角錐の思考のベクトル表現：関連理論分析と独自性評価
 
 <文書ID> LRQ-L1-VSN-004-SUPP-JA
-<バージョン> 1.1
+<バージョン> 1.1.1
 <ステータス> ドラフト
 <作成日> 2025-4-19
-<最終更新日> 2026-12（v1.1：Lean による形式証明にもとづく改訂）
+<最終更新日> 2026-12（v1.1：Lean による形式証明にもとづく改訂／v1.1.1：参考文献の確認）
 <文書タイプ> 補助論文
 <機密レベル> 社内限定
 
@@ -14,10 +14,11 @@
 > - 創発頂点は与えられるものでも自然に生まれるものでもなく、Σ から構成する点であることを明記した。決まるのは高さ（体積）だけで、面内の位置は決まらないため、「創発点の位置を予測する」という記述（4.1.3、5.1.1）を改めた。
 > - 6章の課題1（次元の選択根拠・高次元への一般化）と課題2（創発ベクトルが何を表すか）に、証明済みの結果にもとづく答えを書き加えた（5.3.1、4.2.6 も同様）。
 > - 3.4.2 のテンソル分析は別の理論ではなく、三重積 = 行列式 = ε との縮約として本モデルを直接含むことを書き加えた。
-> - 三者の相互作用を包除で測る先行研究（Möbius 変換／Harsanyi 配当、Shapley 交互作用指標、相互作用情報量、PID のシナジー、Tensor Fusion Network）を 3.7.4 に加え、新規性の主張を「Σ の幾何学的表現と任意次元への一般化」に絞った。いずれの文献情報も記憶にもとづくもので、すべて（要確認）とした。
+> - 三者の相互作用を包除で測る先行研究（Möbius 変換／Harsanyi 配当、Shapley 交互作用指標、相互作用情報量、PID のシナジー、Tensor Fusion Network）を 3.7.4 に加え、新規性の主張を「Σ の幾何学的表現と任意次元への一般化」に絞った。文献情報は当初記憶にもとづいていたが、v1.1.1 で原典の書誌を確認した（下記）。
 > - 「類例が見当たらない」「最小の非自明な複雑系」「VSM は明示的な数理メカニズムを欠く」「予測・制御」「確立」などの言い過ぎを和らげ、各主張を「定義」「証明済み（Lean）」「解釈・類比・構想」に分けて書くようにした。
-> - 次の点は確認できていないため、本文は変えずに（要確認）を付けた：3.5.2 の M. H. Abrams を工学倫理の四面体モデルの提案者とする記述、参考文献 3 と 27、2.1 の調査の時間範囲「2023年前半まで」（本書の作成日は 2025年4月）、2.2.1 の専門家コンサルテーションの実施。
+> - 次の点は確認できていないため、本文は変えずに（要確認）を付けた：2.1 の調査の時間範囲「2023年前半まで」（本書の作成日は 2025年4月）、2.2.1 の専門家コンサルテーションの実施。（3.5.2 の提案者と参考文献 3・27 は v1.1.1 で確認し、下記のとおり改めた。）
 > - 3.2.2 の「分岐点」と 3.4.1 の「電磁波の創発」は、類比であることを明記した。
+> - **v1.1.1（2026年12月）参考文献の確認**: 書誌を原典で確認し、次のとおり改めた。旧参考文献 3（Reznovskaya ほか, 2022）と 27（Nandi & Dhawale, 2020）は該当する文献が見つからなかったため削除した。3 は Rezat & Sträßer (2012) の社会・教授学的四面体に差し替えて 3.5.1 の記述をそれに合わせ、27 は本文で引用していないため欠番とした。3.5.2 の工学倫理の四面体モデルは M. H. Abrams ではなく、Abrams の『鏡とランプ』にもとづく Wang (2014) の提案であり、この論文は撤回されていることを明記した（参考文献 39）。参考文献 31〜37 は書誌を確認して確認待ちの印を外し、doi・ページを加えた。3.7.4 の Σ と Möbius 変換・Shapley 交互作用指標の関係を正確に書き、Grabisch (1997) を加えた（参考文献 38）。
 
 ## 要旨
 
@@ -767,7 +768,7 @@ $T'^{i_1 i_2 ... i_p}_{j_1 j_2 ... j_q} = \frac{\partial x'^{i_1}}{\partial x^{k
 
 #### 3.5.1 教育学的四面体（Didactical Tetrahedron）
 
-教育学、特に数学教育の分野では、「教育学的三角形（Didactical Triangle）」（教師-生徒-内容）を拡張した「教育学的四面体（Didactical Tetrahedron）」が提案されている。これは、教育プロセスにおける「人工物（Artefacts）」または「技術（Technology）」の重要な媒介的役割を認識するために、4番目の頂点を追加したものである。
+教育学、特に数学教育の分野では、「教育学的三角形（Didactical Triangle）」（教師-生徒-内容）を拡張した「教育学的四面体（Didactical Tetrahedron）」が提案されている。これは、教育プロセスにおける「人工物（Artefacts）」または「技術（Technology）」の重要な媒介的役割を認識するために、4番目の頂点を追加したものである。たとえば Rezat & Sträßer (2012) は、教授学的三角形（主題としての数学・教師・生徒）に人工物を第4の頂点として加えた四面体を示し、さらに社会・文化的な文脈を含めた「社会・教授学的四面体（socio-didactical tetrahedron）」へと拡張した。人工物は教授学的状況を成り立たせる基本的な構成要素として位置づけられる。
 
 **目的と機能**: 主に、教室内の複雑な現実や、デジタルツールなどの技術が教師、生徒、教材内容間の関係にどのように影響を与えるかを分析するための発見的（heuristic）または分析的フレームワークとして用いられる。定量的な予測モデルというよりは、教育実践の理解を深めるための概念的ツールである。技術の統合レベル（単なる教材から学校教育の基盤システムまで）を解釈するのに役立つ。
 
@@ -782,9 +783,9 @@ $T'^{i_1 i_2 ... i_p}_{j_1 j_2 ... j_q} = \frac{\partial x'^{i_1}}{\partial x^{k
 
 #### 3.5.2 工学倫理における四面体モデル
 
-M. H. Abrams（要確認）によって提案された工学倫理の評価モデルも、四面体構造を採用している。（v1.1：M. H. Abrams は『鏡とランプ（The Mirror and the Lamp）』の著者である文芸批評家として知られる。工学倫理の四面体モデルの提案者とする出典は確認できていない。）このモデルは、「人工物（Artifact）」、「技術者（Engineer）」、「利用者（User）」、「環境（Environment）」の4つの要素を四面体の頂点に対応させる。
+工学倫理の評価モデルにも、四面体構造を採用したものがある。Wang (2014) は、文芸批評家 M. H. Abrams が『鏡とランプ（The Mirror and the Lamp）』で示した文学批評の枠組みにもとづいて、工学倫理の評価の四面体モデルを提案した（旧版はこのモデルを Abrams の提案としていたが、v1.1.1 で改めた）。**ただし、この論文は掲載誌で撤回（retracted）されているため、本書の議論の根拠としては用いない**。以下は類例として記述を残すにとどめる。このモデルは、「人工物（Artifact）」、「技術者（Engineer）」、「利用者（User）」、「環境（Environment）」の4つの要素を四面体の頂点に対応させる。
 
-**目的と機能**: 工学倫理を評価するための包括的な枠組みを提供することを目的とする。Abramsの「鏡（Mirror）」と「ランプ（Lamp）」の比喩を用い、4つの要素間の倫理的関係性を探求する。倫理評価の多様化、脱道具化、持続可能性を目指す概念的なモデルである。
+**目的と機能**: 工学倫理を評価するための包括的な枠組みを提供することを目的とする。Abrams の「鏡（Mirror）」と「ランプ（Lamp）」の比喩を借りて、4つの要素間の倫理的関係性を探求する。倫理評価の多様化、脱道具化、持続可能性を目指す概念的なモデルである。
 
 **三角錐の思考との比較**:
 
@@ -920,7 +921,7 @@ VSMの広範な成功は、認知/意味論モデリングにベクトル空間�
 
 **認知プロセス**: 認知VSMでは、文脈表現と単語表現の間の相互作用が、N400のような脳活動電位をモデル化するために用いられる。
 
-**比較**: 加算やコサイン類似度にもとづく標準的なVSMでは、特定の構成要素の相互作用から新しい特性が生じる仕組みは、明示的な数理メカニズムとしては中心に置かれていない。VSMにおける創発は、多くの場合、統計的な関連性や学習の結果として現れる。ただし、要素どうしの積の項を明示的に扱う合成モデルもある。Smolensky のテンソル積表現や、Mitchell & Lapata の乗法的合成モデル（いずれも要確認）がその例である。したがって「VSM は明示的な数理メカニズムを欠く」とは一概に言えない（v1.1 で旧版の言い過ぎを改めた）。三角錐の思考との違いは、三者の項を包除で Σ として取り出し、それを幾何学的に表す点にある。
+**比較**: 加算やコサイン類似度にもとづく標準的なVSMでは、特定の構成要素の相互作用から新しい特性が生じる仕組みは、明示的な数理メカニズムとしては中心に置かれていない。VSMにおける創発は、多くの場合、統計的な関連性や学習の結果として現れる。ただし、要素どうしの積の項を明示的に扱う合成モデルもある。Smolensky のテンソル積表現や、Mitchell & Lapata の乗法的合成モデルがその例である（参考文献 36, 37）。したがって「VSM は明示的な数理メカニズムを欠く」とは一概に言えない（v1.1 で旧版の言い過ぎを改めた）。三角錐の思考との違いは、三者の項を包除で Σ として取り出し、それを幾何学的に表す点にある。
 
 #### 3.7.3 トポロジカルデータ解析（TDA）による構造と創発の研究
 
@@ -944,13 +945,13 @@ TDAは、創発を研究するための強力なデータ駆動型のアプロ�
 
 #### 3.7.4 三者の相互作用を包除で測る先行研究（v1.1 で追加）
 
-旧版の調査には、三者の相互作用そのものを包除（メビウス反転）で取り出す研究が含まれていなかった。VSN-004 v1.1 の定義 2.2 のシナジー Σ に最も近い先行研究の候補を次に挙げる。文献情報はいずれも記憶にもとづくもので、原典での確認を要する。
+旧版の調査には、三者の相互作用そのものを包除（メビウス反転）で取り出す研究が含まれていなかった。VSN-004 v1.1 の定義 2.2 のシナジー Σ に最も近い先行研究の候補を次に挙げる。文献の書誌は v1.1.1 で原典により確認した（参考文献 31〜35, 38）。
 
-- **Möbius 変換／Harsanyi 配当**（Harsanyi, 1963 ほか（要確認））: 協力ゲームで、提携の価値 v(S) をメビウス変換した値 m(S)（S のすべての部分集合 T について (−1)^(|S|−|T|) v(T) を足したもの）を、提携 S に固有の「配当」とみなす。S が3者のとき、これは定義 2.2 の Σ と同じ式である。したがって、**Σ の式そのものは新しくない**。
-- **Shapley 交互作用指標**（Grabisch & Roubens, 1999 ほか（要確認））: 複数のプレイヤーの組の交互作用を、包除の差分の重み付き平均として測る。Σ はその「全員がそろった場合」の差分に当たる。
-- **相互作用情報量**（McGill, 1954（要確認））: 定義 2.2 の f に結合エントロピーを入れると、3変数の相互作用情報量（共情報量）になる（符号の取り方は文献により異なる）。VSN-004 v1.1 の 4.6.4 の注のとおり、冗長性とシナジーが混ざった量である。
-- **部分情報分解（PID）のシナジー**（Williams & Beer, 2010（要確認））: 情報を冗長・固有・シナジーに分け、シナジーだけを取り出そうとする枠組みである。本書の形式証明の範囲外である。
-- **Tensor Fusion Network**（Zadeh ほか, 2017（要確認））: 各モダリティの特徴ベクトルに定数1を付け足してから外積（テンソル積）をとり、単独・二者・三者の項をまとめて扱う。拡張ベクトル [x; 1] の包除が三者のブロックだけを取り出すという Lean の定理 `mobius_eq_block3` は、この考え方に対応する。
+- **Möbius 変換／Harsanyi 配当**（Harsanyi, 1963）: 協力ゲームで、提携の価値 v(S) をメビウス変換した値 m(S) = Σ_{T⊆S} (−1)^(|S|−|T|) v(T) を、提携 S に固有の「配当」とみなす。プレイヤー全体を {B, C, D}、v = f とし、S = {B, C, D} とすると、m({B, C, D}) は定義 2.2 の Σ と同じ式である（定義 2.2 は f(∅) の項を含む。v(∅) = 0 とする通常の協力ゲームでは、その項が消えるだけである）。したがって、**Σ の式そのものは新しくない**。
+- **Shapley 交互作用指標**（Grabisch, 1997; Grabisch & Roubens, 1999）: 組 S の交互作用を、S を含む提携の配当の重み付き和 I(S) = Σ_{T⊇S} m(T) / (|T| − |S| + 1) として測る（同値に、包除の差分の重み付き平均とも書ける）。S がプレイヤー全体 N のときは和が T = N だけになるので I(N) = m(N) である。したがって、プレイヤー全体がちょうど {B, C, D} のとき、Σ = m({B, C, D}) = I({B, C, D}) となる。一方、より大きなプレイヤー集合の中の3者の組 S については、一般に I(S) ≠ m(S) であり、Σ（= m(S)）と Shapley 交互作用指標は一致しない。
+- **相互作用情報量**（McGill, 1954）: 定義 2.2 の f に結合エントロピーを入れると、3変数の相互作用情報量（共情報量）になる（符号の取り方は文献により異なる）。VSN-004 v1.1 の 4.6.4 の注のとおり、冗長性とシナジーが混ざった量である。
+- **部分情報分解（PID）のシナジー**（Williams & Beer, 2010）: 情報を冗長・固有・シナジーに分け、シナジーだけを取り出そうとする枠組みである。本書の形式証明の範囲外である。
+- **Tensor Fusion Network**（Zadeh ほか, 2017）: 各モダリティの特徴ベクトルに定数1を付け足してから外積（テンソル積）をとり、単独・二者・三者の項をまとめて扱う。拡張ベクトル [x; 1] の包除が三者のブロックだけを取り出すという Lean の定理 `mobius_eq_block3` は、この考え方に対応する。
 
 **新規性の位置づけ（v1.1）**: 以上から、三者の相互作用を包除で測ること自体は、ゲーム理論・情報理論・機械学習で知られている。三角錐の思考のベクトル表現の新規性の候補は、**Σ の幾何学的表現**（Σ を高さとして持つ頂点を構成し、三角錐の体積として埋め込むこと）と、**その任意次元への一般化**（グラム行列による体積を用いて、n ≥ 3 の任意の次元で体積 Σ の頂点が存在すること）に絞られる。この2点は Lean で形式証明済みである（`signedVol_eq_synergy`, `exists_apex_vol_eq_synergy`）。ただし、同様の幾何表現が先行研究にないかどうかは、まだ確認していない。
 
@@ -1304,7 +1305,7 @@ VSMと三角錐の思考は、どちらも概念や要素をベクトルとし�
 
 1. Gärdenfors, P. (2000). *Conceptual Spaces: The Geometry of Thought*. MIT Press.
 2. Gärdenfors, P. (2014). *The Geometry of Meaning: Semantics Based on Conceptual Spaces*. MIT Press.
-3. Reznovskaya, L., Lester, J. C., & Boyer, K. E. (2022). The educational tetrahedron: a four-way characterization of educational phenomena. *Interactive Learning Environments*, 1-21.（要確認）
+3. Rezat, S., & Sträßer, R. (2012). From the didactical triangle to the socio-didactical tetrahedron: artifacts as fundamental constituents of the didactical situation. *ZDM Mathematics Education*, 44, 641-651. doi:10.1007/s11858-012-0448-4（v1.1.1：旧版の Reznovskaya ほか (2022) は該当する文献が見つからなかったため差し替えた）
 4. Turney, P. D., & Pantel, P. (2010). From frequency to meaning: Vector space models of semantics. *Journal of Artificial Intelligence Research*, 37, 141-188.
 5. Holland, J. H. (1992). *Complex Adaptive Systems*. Daedalus, 121(1), 17-30.
 6. Luhmann, N. (1995). *Social Systems*. Stanford University Press.
@@ -1328,17 +1329,19 @@ VSMと三角錐の思考は、どちらも概念や要素をベクトルとし�
 24. Johnson, S. (2001). *Emergence: The Connected Lives of Ants, Brains, Cities, and Software*. Scribner.
 25. Gleick, J. (1987). *Chaos: Making a New Science*. Viking.
 26. Maturana, H. R., & Varela, F. J. (1980). *Autopoiesis and Cognition: The Realization of the Living*. D. Reidel Publishing Company.
-27. Nandi, M., & Dhawale, A. K. (2020). Vector space models in the brain. *Current Opinion in Neurobiology*, 65, 111-118.（要確認）
+27. （欠番。v1.1.1：旧版の Nandi & Dhawale (2020) は該当する文献が見つからず、本文でも引用していないため削除した）
 28. Miller, G. A., & Johnson-Laird, P. N. (1976). *Language and Perception*. Harvard University Press.
 29. Widdows, D. (2004). *Geometry and Meaning*. CSLI Publications.
 30. コンラッド・ウォディントン (1957). *The Strategy of the Genes*.
 
-以下は v1.1 で 3.7.2・3.7.4 のために加えた。記憶にもとづく文献情報であり、すべて原典での確認を要する。
+以下は v1.1 で 3.7.2・3.7.4 のために加え、v1.1.1 で原典の書誌を確認した（38・39 は v1.1.1 で追加）。
 
-31. Harsanyi, J. C. (1963). A simplified bargaining model for the n-person cooperative game. *International Economic Review*, 4(2), 194-220.（要確認）
-32. Grabisch, M., & Roubens, M. (1999). An axiomatic approach to the concept of interaction among players in cooperative games. *International Journal of Game Theory*, 28(4), 547-565.（要確認）
-33. McGill, W. J. (1954). Multivariate information transmission. *Psychometrika*, 19(2), 97-116.（要確認）
-34. Williams, P. L., & Beer, R. D. (2010). Nonnegative decomposition of multivariate information. *arXiv preprint arXiv:1004.2515*.（要確認）
-35. Zadeh, A., Chen, M., Poria, S., Cambria, E., & Morency, L.-P. (2017). Tensor Fusion Network for multimodal sentiment analysis. *Proceedings of EMNLP 2017*.（要確認）
-36. Smolensky, P. (1990). Tensor product variable binding and the representation of symbolic structures in connectionist systems. *Artificial Intelligence*, 46(1-2), 159-216.（要確認）
-37. Mitchell, J., & Lapata, M. (2010). Composition in distributional models of semantics. *Cognitive Science*, 34(8), 1388-1429.（要確認）
+31. Harsanyi, J. C. (1963). A simplified bargaining model for the n-person cooperative game. *International Economic Review*, 4(2), 194-220.
+32. Grabisch, M., & Roubens, M. (1999). An axiomatic approach to the concept of interaction among players in cooperative games. *International Journal of Game Theory*, 28(4), 547-565.
+33. McGill, W. J. (1954). Multivariate information transmission. *Psychometrika*, 19(2), 97-116. doi:10.1007/BF02289159
+34. Williams, P. L., & Beer, R. D. (2010). Nonnegative decomposition of multivariate information. *arXiv preprint arXiv:1004.2515*.
+35. Zadeh, A., Chen, M., Poria, S., Cambria, E., & Morency, L.-P. (2017). Tensor Fusion Network for multimodal sentiment analysis. *Proceedings of the 2017 Conference on Empirical Methods in Natural Language Processing (EMNLP)*, 1103-1114. doi:10.18653/v1/D17-1115
+36. Smolensky, P. (1990). Tensor product variable binding and the representation of symbolic structures in connectionist systems. *Artificial Intelligence*, 46(1-2), 159-216.
+37. Mitchell, J., & Lapata, M. (2010). Composition in distributional models of semantics. *Cognitive Science*, 34(8), 1388-1429. doi:10.1111/j.1551-6709.2010.01106.x
+38. Grabisch, M. (1997). k-order additive discrete fuzzy measures and their representation. *Fuzzy Sets and Systems*, 92(2), 167-189.
+39. Wang, J. (2014). The construction of tetrahedral model of engineering ethical evaluation. *Frontiers of Engineering Management*, 1(1), 62-70. doi:10.15302/J-FEM-2014009（撤回済み。本書では根拠として用いない）

@@ -121,7 +121,7 @@ Tetrahedron Thinking serves as a meta-framework for sustainable value creation i
   title        = {Tetrahedron Thinking: A Conceptual and Mathematical Framework for Emergence},
   year         = {2025},
   howpublished = {GitHub repository},
-  note         = {Version 1.0.0},
+  note         = {Version 1.1.1},
   url          = {https://github.com/bartomo/Tetrahedron-Thinking}
 }
 ```

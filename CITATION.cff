@@ -7,8 +7,8 @@ authors:
     # Replace with actual ORCID if available
     orcid: https://orcid.org/0000-0000-0000-0000
 identifiers: []
-version: 1.0.0
-date-released: 2025-09-29
+version: 1.1.1
+date-released: 2026-12-19
 keywords:
   - systems thinking
   - emergence
@@ -19,8 +19,11 @@ keywords:
 license: CC-BY-4.0
 repository-code: https://github.com/bartomo/Tetrahedron-Thinking
 abstract: >
-  Tetrahedron Thinking is a conceptual and mathematical framework that
-  formalizes how three interacting elements generate a fourth emergent
-  value. Building on systems thinking and complexity science, the work
-  introduces a vector representation to enable quantitative analysis and
-  outlines applications across business, innovation, and social systems.
+  Tetrahedron Thinking is a conceptual and mathematical framework for how
+  three interacting elements give rise to a fourth, emergent value.
+  Emergence is defined as a non-zero three-way synergy (inclusion-exclusion
+  over all subsets), and a construction that represents this synergy as the
+  volume of a tetrahedron, in any dimension of three or more, is formally
+  proven in Lean 4. Building on systems thinking and complexity science, the
+  work introduces a vector representation and outlines applications across
+  business, innovation, and social systems.

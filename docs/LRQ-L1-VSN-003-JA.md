@@ -1,10 +1,10 @@
 # テトラヘドロン・シンキング：理論的基盤と普遍的価値創造の力学
 
 **文書ID:** LRQ-L1-VSN-003-JA  
-**バージョン:** 1.1  
+**バージョン:** 1.1.1  
 **ステータス:** ドラフト  
 **作成日:** 2025年5月  
-**最終更新日:** 2026年12月（v1.1：Lean による形式証明にもとづく改訂）  
+**最終更新日:** 2026年12月（v1.1：Lean による形式証明にもとづく改訂／v1.1.1：引用の確認）  
 **文書タイプ:** ビジョン/理論研究  
 **機密性:** 内部使用限定
 
@@ -15,8 +15,7 @@
 > - 「なぜ二ではなく三か」の根拠を、引用や三体問題ではなく証明済みの事実（二者の効果だけでは Σ = 0、頂点を立てるには3次元以上が要る）に置いた（2.1・5.1）。三体問題・カオスは類比として扱う（2.2）。
 > - 誤りを直した：「三つ以上の相互作用は本質的に非線形」（2.2）、熱機関の効率（最も効率がよいのは四段階のカルノーサイクル、5.2）、n(n-1)/2 は n = 3 で3本（5.2）、NK 模型の K = N − 1 はもっともカオス的な場合で、カウフマンの肩書きは理論生物学者（5.2）、「モノボール」→「マネーボール」（6.2）、ゴディンの肩書き（6.3）。
 > - 「必然性」「完全性」などの強い表現を和らげ、「定義」「証明済み（Lean）」「解釈・類比」を区別した（2章・8章）。
-> - 出典や発言の帰属が確認できないものに「（要確認）」を付けた：篠原（2010）、ベイスン（ベイトソン）の「第三次秩序サイバネティクス」、メドウズ・ロイド・ダイソン・フェインマンの発言、ピアソン（2002）の主張、ジョブ理論の出典、ケルシー（2017）、ストーファーとテイラー（2019、脚注は Scheffer & Taylor）、ボーゲル（2010）、インブルールとアルバン（2018）、和多田（2015）、プラズサック（2014）、エンスミンガー（2009）。
-> - 5.4 で使われている脚注 [^74]〜[^79]（ウィーラー、ホフスタッター 1979、ホーリング、サイモン、マズロー、シャイン）は本文に定義がない（要確認）。v1.1 では補っていない。
+> - v1.1.1（2026年12月）：引用を確認し、実在を確認できなかった文献・発言（篠原 2010、ロイド・メドウズ・ダイソンの発言、ピアソン 2002、ケルシー 2017、ボーゲル 2010、インブルールとアルバン 2018、和多田 2015、プラズサック 2014、エンスミンガー 2009）を削除し、帰属の誤り（第三次サイバネティクス → レプスキー 2018、ジョブ理論 → クリステンセンら 2016、早期警戒信号 → シェッファーら 2009、システムマッピング → バーブルック＝ジョンソンとペン 2022）を正しい文献に直した。ファインマンの言葉とされた引用は、同書の趣旨の言い換えに改めた。5.4 の脚注 [^74]〜[^79] を定義し、ウィーラーの引用は言い換えにした。
 
 ## 要旨
 
@@ -87,7 +86,7 @@
 3. **平面定義の必要十分条件**
    空間内の3点は一つの平面を一意に定義する。つまり、3点を通る平面はただ一つしか存在しない。これは3つの要素が一つの「場」（コンテキスト）を決定的に定義することを意味する（Hilbert, 1899/1999）[^3]。
 
-この数学的特性は、三要素を創発的価値の基本単位とみなす一つの手がかり（類比）となる。三つの要素が存在して初めて、それらを含む「場」が定義され、その上に第四の要素（創発的価値）が構築される基盤が形成される。この点について、幾何学者の篠原和彦（2010）は「三角形は最小の情報量で最大の安定性を提供する最適構造である」と述べている[^4]（要確認）。
+この数学的特性は、三要素を創発的価値の基本単位とみなす一つの手がかり（類比）となる。三つの要素が存在して初めて、それらを含む「場」が定義され、その上に第四の要素（創発的価値）が構築される基盤が形成される。三角形は、閉じた形・形の剛性・平面の決定という三つの性質を、最も少ない点の数で備える図形である。
 
 **注（v1.1）**: 上の三つの性質（閉包・剛性・平面の決定）は三角形についての幾何学の事実であるが、「三要素から創発が生じる」ことを直接示すものではなく、類比である。数学的モデルとして言えることは次のとおりである（定義・定理は VSN-004 v1.1 の 2.4.2 を参照）。
 - **定義**: 創発を三者シナジー $\Sigma \neq 0$ と定める。 $\Sigma = f(BCD) - f(BC) - f(BD) - f(CD) + f(B) + f(C) + f(D) - f(\emptyset)$ （8通りの部分集合の値の包除。VSN-004 v1.1 の定義 2.2）。
@@ -162,7 +161,7 @@
 3. **弁証法的思考**
    ヘーゲル（1807）の「弁証法」[^10]は、前節で説明した通り、対立と統合による発展のプロセスを提示する。三角錐の思考では、三要素間の緊張と調和が新たな次元の統合をもたらし、各要素の限界が相互補完によって超克される。
 
-   現代の弁証法的アプローチとして、ベイスン（1972）の「第三次秩序サイバネティクス」[^17]（要確認）は、観測者と観測対象の相互作用が創り出す新たな現実理解を提示している。これは三角錐構造における「第四の頂点」の概念と親和性が高い。
+   サイバネティクスの側では、フォン・フェルスターの「二次サイバネティクス」が観測者を観測される系の中に含めて考えるようになり、レプスキー（2018）[^90]はこれをさらに進めた「三次サイバネティクス」を論じている。観測者と観測対象の相互作用から新たな現実理解が生まれるというこの見方は、三角錐構造における「第四の頂点」の概念と親和性が高い（類比）。
 
 4. **価値共創理論**
    バーゴとラッシュ（2004）の「価値共創理論」[^18]は、多主体間の相互作用による価値創造のメカニズムを説明する。三角錐の思考では、異なる主体（頂点）が相互作用する「場」で価値が共創される過程を構造化している。
@@ -209,7 +208,7 @@
    破壊的イノベーションが生じるメカニズムは、三要素（技術、ビジネスモデル、市場ニーズ）の独特の相互作用パターンによって説明できる。ある特定の相互作用パターンが臨界点を超えたときに、質的に異なる価値システムへの相転移が発生する。
 
 3. **ジョブ理論**
-   クリステンセン、ダイアー、グレガーセン（2011）のジョブ理論[^24]（要確認）は、顧客が「成し遂げたいこと」（ジョブ）を中心に考えるアプローチである。これは顧客価値、提供手段、対価構造という三点構造に基づいており、三角錐の思考と高い適合性を示す。
+   クリステンセンら（2016）のジョブ理論[^24]は、顧客が「成し遂げたいこと」（ジョブ）を中心に考えるアプローチである。これは顧客価値、提供手段、対価構造という三点構造に基づいており、三角錐の思考と高い適合性を示す。
 
    ジョブ理論では、「機能的次元」「社会的次元」「感情的次元」という三つの価値次元を考慮することの重要性が強調されている。これらの相互作用から、単一次元では捉えられない総合的価値（第四の頂点）が創発する。
 
@@ -303,9 +302,9 @@
 三という数の特異性が創発的価値生成の基盤となる理由について、数学的・物理的・認知的観点から検討する。
 
 1. **最小の複雑性閾値**
-   一要素は単体として存在するのみで、二要素は直線的関係に留まるが、三要素系は初めて複雑性の閾値を超える。複雑系研究者のセス・ロイド（2007）[^31]は「複雑性の発生には最低三つの互いに異なる相互作用が必要」と論じているとされる（要確認）。
+   一要素は単体として存在するのみで、二要素は直線的関係に留まるが、三要素系は初めて複雑性の閾値を超える、という見方ができる。
 
-   **注（v1.1）**: 「なぜ二ではなく三か」の根拠としては、この引用よりも次の証明済みの事実のほうが確かである。（1）二者の効果だけでできた価値では $\Sigma = 0$ となり（Lean: `synergy_pairwise`）、 $\Sigma \neq 0$ には三者がそろうことが要る。（2） $\Sigma$ を高さとする頂点を立てるには底面に直交する向きが要り、それは次元3以上でつねに存在する（Lean: `exists_orth`）。2次元では存在しない（初等的な事実）。下の「次元の飛躍」は、この意味に読み替えられる。
+   **注（v1.1）**: 「なぜ二ではなく三か」の根拠としては、次の証明済みの事実を置く。（1）二者の効果だけでできた価値では $\Sigma = 0$ となり（Lean: `synergy_pairwise`）、 $\Sigma \neq 0$ には三者がそろうことが要る。（2） $\Sigma$ を高さとする頂点を立てるには底面に直交する向きが要り、それは次元3以上でつねに存在する（Lean: `exists_orth`）。2次元では存在しない（初等的な事実）。下の「次元の飛躍」は、この意味に読み替えられる。
 
    三要素系の特性：
    - **次元の飛躍**: 一次元（線）から二次元（面）への質的転換
@@ -315,7 +314,7 @@
    三要素系は、扱いきれない複雑性と単純すぎる還元性の間の「認知的スイートスポット」に位置している。認知科学者のジョージ・ミラー（1956）[^32]の「マジカルナンバー7±2」理論は、人間の認知処理能力の限界を示しているが、三という数はこの認知的処理の最適範囲内にある。
 
 2. **フィードバックループの形成**
-   三要素は、閉じたフィードバックループを形成できる最小単位である。システム思考研究者のドネラ・メドウズ（2008）[^13]は「最も単純で完全なフィードバックループは三要素で構成される」と指摘しているとされる（要確認）。なお、システムダイナミクスでは一要素や二要素のフィードバックループ（A→B→A など）も普通に扱われるので、三要素が「最小」というのはループの意味ではなく、三者の循環という意味に限られる。
+   三要素は、三者の循環（A→B→C→A）として閉じたフィードバックループを形成できる。ただし、システムダイナミクスでは一要素や二要素のフィードバックループ（A→B→A など）も普通に扱われるので、三要素が「最小」というのはループ一般の意味ではなく、三者の循環という意味に限られる。
 
    三要素フィードバックループの特性：
    - **三角フィードバック**: A→B→C→Aの循環的相互作用
@@ -326,7 +325,7 @@
    サイバネティクス研究の創始者ノーバート・ウィーナー（1948）[^33]は、フィードバックループが複雑系の自己組織化と進化の基盤であると論じた。三点構造はこの基本原理を体現している。
 
 3. **対称性と非対称性の共存**
-   三角形構造は対称性を保ちながら非対称的な動的挙動を可能にする特異な特性を持つ。物理学者フリーマン・ダイソン（1979）[^34]は「創造性は対称性と非対称性の境界で最大化される」と論じているとされる（要確認）。
+   三角形構造は対称性を保ちながら非対称的な動的挙動を可能にする特異な特性を持つ。
 
    対称性と非対称性の共存：
    - **構造的対称性**: 三角形の幾何学的対称性
@@ -342,7 +341,7 @@
 1. **エネルギー変換サイクル**
    熱力学的観点からは、三要素間でのエネルギー形態の循環的変換が新たな状態を創出する、という見方ができる（類比）。
 
-   **注（v1.1）**: 旧版ではピアソン（2002）[^35]（要確認）を引いて「エネルギー変換の三段階サイクルが最も効率的な熱機関を形成する」としていたが、これは誤りである。二つの温度の間で働く熱機関で最も効率がよいのは、等温膨張・断熱膨張・等温圧縮・断熱圧縮の四段階からなるカルノーサイクルである。
+   **注（v1.1）**: 旧版では「エネルギー変換の三段階サイクルが最も効率的な熱機関を形成する」としていたが、これは誤りである。二つの温度の間で働く熱機関で最も効率がよいのは、等温膨張・断熱膨張・等温圧縮・断熱圧縮の四段階からなるカルノーサイクルである。
 
    エネルギー変換の特性：
    - **エネルギー形態の多様化**: 異なる形態のエネルギー間の変換
@@ -352,7 +351,7 @@
    プリゴジン（1984）[^7]の「散逸構造理論」は、エネルギーの流れがある開放系において、エントロピー増大過程の中から自己組織化が生じることを示している。
 
 2. **情報処理能力の飛躍的増大**
-   情報理論的観点からは、三要素のネットワークは二要素系と比較して情報処理能力が増加する。ベイツソン（1972）[^17]は「情報とは『違いを生み出す違い』である」と定義しているが、三点構造では多数の「違い」が生成可能となる。
+   情報理論的観点からは、三要素のネットワークは二要素系と比較して情報処理能力が増加する。ベイトソン（1972）[^17]は「情報とは『違いを生み出す違い』である」と定義しているが、三点構造では多数の「違い」が生成可能となる。
 
    情報処理能力の特性：
    - **情報経路の多様化**: 直接・間接の情報伝達経路の増加
@@ -414,7 +413,7 @@
 三角錐の思考は創発的な上向きの価値生成メカニズムだけでなく、個々の要素を支える下位構造を分析する「下向き」のフレームワークとしても機能する。この双方向性は理論の応用範囲を大きく拡張する。
 
 1. **逆三角錐分析**
-   一つの要素が実は三つの下位要素に支えられた三角錐構造であるという視点は、隠れた構造を明らかにする強力な分析ツールとなる。物理学者のウィーラー（1980）[^74]は「一見単一に見える実体も、より微視的なレベルでは複雑な相互作用の結果」と指摘している。
+   一つの要素が実は三つの下位要素に支えられた三角錐構造であるという視点は、隠れた構造を明らかにする強力な分析ツールとなる。物理学者のウィーラー（1980）[^74]も、一見単一に見える実体が、より微視的なレベルでは複雑な相互作用の結果として現れるという見方を示している。
 
    逆三角錐分析の特性：
    - **要素の分解**: 表層的に単一に見える要素を構成する下位三要素の特定
@@ -445,7 +444,7 @@
 
 この双方向的視点により、三角錐の思考は単に創発的価値を生み出すだけでなく、既存の構造を分解して深層の力学を理解するための分析ツールとしても機能する。これは理論の適用範囲を大きく拡張し、複雑系の理解と設計における新たな可能性を開く。
 
-**注（v1.1）**: 下向きの分解は、数学的には包除（メビウス反転）による分解として書ける。三要素の価値 $f(BCD)$ は、定義からただちに、空集合の値、単独の効果3つ、二者の効果3つ、三者のシナジー $\Sigma$ の和にちょうど分かれる（ $\Sigma$ の定義は VSN-004 v1.1 の定義 2.2）。各要素を拡張ベクトル $[\vec{x}; 1]$ で表し、価値を三重線形写像（テンソル）で書くと、8通りの包除はテンソルの三者のブロックをちょうど取り出す（Lean: `mobius_eq_block3`）。この形はマルチモーダル機械学習の Tensor Fusion Network の考え方に似ている（記憶にもとづく比較で、要確認）。一つの要素をさらに下位の三要素に分ける場合も、同じ分解を入れ子に使える。なお、本節の脚注 [^74]〜[^79] は本文に定義がない（要確認）。
+**注（v1.1）**: 下向きの分解は、数学的には包除（メビウス反転）による分解として書ける。三要素の価値 $f(BCD)$ は、定義からただちに、空集合の値、単独の効果3つ、二者の効果3つ、三者のシナジー $\Sigma$ の和にちょうど分かれる（ $\Sigma$ の定義は VSN-004 v1.1 の定義 2.2）。各要素を拡張ベクトル $[\vec{x}; 1]$ で表し、価値を三重線形写像（テンソル）で書くと、8通りの包除はテンソルの三者のブロックをちょうど取り出す（Lean: `mobius_eq_block3`）。この形はマルチモーダル機械学習の Tensor Fusion Network（Zadeh ら, 2017, EMNLP 2017, pp. 1103–1114）の考え方と同じである。この手法も各特徴ベクトルに定数1を付け足してから外積をとり、単独・二者・三者の項を一つのテンソルにまとめる（v1.1.1 で原典を確認）。一つの要素をさらに下位の三要素に分ける場合も、同じ分解を入れ子に使える。
 
 ## 6. デジタル時代における三角錐の思考の増幅メカニズム
 
@@ -456,7 +455,7 @@
 デジタル技術によるネットワーク効果の増幅メカニズムについて考察する。
 
 1. **接続性の指数関数的増大**
-   デジタル技術により、潜在的なノード間の接続が技術的に容易になり、実現可能な関係性の数が急増している。ケルシー（2017）[^43]（要確認）は「デジタル技術は接続コストを限りなくゼロに近づける」と指摘している。
+   デジタル技術により、潜在的なノード間の接続が技術的に容易になり、実現可能な関係性の数が急増している。デジタル技術は、接続にかかる費用をきわめて小さくする。
 
    接続性増大の特徴：
    - **地理的制約の解消**: 物理的距離に関わらず接続が可能に
@@ -579,10 +578,10 @@
    - **フィードバック特性評価**: 増幅率、遅延、安定性の定量化
    - **摂動応答分析**: 外部刺激に対するシステム応答の測定
 
-   ストーファーとテイラー（2019）[^61]（要確認。脚注は Scheffer & Taylor）の研究は、複雑系の「早期警戒信号」検出手法を開発し、システムが臨界転移点に近づいていることを示す指標を特定している。これらの手法は、三角錐構造における創発的相転移の予測に応用できる可能性がある（未検証）。
+   シェッファーら（2009）[^61]は、複雑系の「早期警戒信号」（臨界転移の手前で回復が遅くなることにともなう自己相関や分散の増大など）をまとめ、システムが臨界転移点に近づいていることを示す指標を示している。これらの手法は、三角錐構造における創発的相転移の予測に応用できる可能性がある（未検証）。
 
 3. **創発価値の測定**
-   要素の単純合計との差分を特定し、創発的価値の本質を測定する手法について考察する。ボーゲル（2010）[^62]（要確認）は、組織的創発の価値評価手法を提案している。
+   要素の単純合計との差分を特定し、創発的価値の本質を測定する手法について考察する。
 
    創発価値測定の主要アプローチ：
    - **シナジー分析**: 8通りの部分集合（なし・単独3・二者3・三者そろい）それぞれの成果を測り、包除で三者シナジー $\Sigma$ を求める（定義は VSN-004 v1.1 の定義 2.2）
@@ -605,12 +604,12 @@
    - **本質的三要素の選定**: 影響力と独立性に基づく核となる三要素の選択（独立性は創発とは別である。下の注を参照）
    - **関係性の可視化**: 要素間の相互作用パターンの図式化
 
-   インブルールとアルバン（2018）[^66]（要確認）の「システムマッピング」手法は、構成要素間の相互作用を可視化するための具体的なガイドラインを提供している。
+   バーブルック＝ジョンソンとペン（2022）[^66]の「システムマッピング」は、構成要素間の因果的な相互作用を図に表し、それを使って考えるための具体的な手法をまとめている。
 
    **注（v1.1）**: 独立性は多様性の尺度であり（要素ベクトルが直交するとき体積が最大になる）、創発（ $\Sigma \neq 0$ ）とは別である。互いに独立で相互作用のない三要素では $\Sigma = 0$ になりうる。三要素の選定では、三者がそろったときにだけ生じる効果があるか（ $\Sigma \neq 0$ ）も確かめるとよい。
 
 2. **関係性ダイアグラム**
-   要素間の相互作用パターンを詳細に分析し、影響の流れと強度を表現する手法について検討する。和多田（2015）[^67]（要確認）のナレッジマネジメント研究は、知識創造における関係性マッピングの重要性を強調している。
+   要素間の相互作用パターンを詳細に分析し、影響の流れと強度を表現する手法について検討する。
 
    関係性ダイアグラムの作成ステップ：
    - **相互作用の特定**: 各要素間の相互作用の性質と方向性の明確化
@@ -654,7 +653,7 @@
 三角錐の思考の完全な可能性を引き出すには、上向き（創発）と下向き（構成解析）の両方向の分析を統合したアプローチが必要である。ジャクソン（2003）[^80]の「批判的システム思考」は、異なる分析視点を統合する方法論を提供している。
 
 1. **マルチスケール三角錐マッピング**
-   複数の階層レベルにまたがる三角錐構造を可視化し、それらの相互関係を分析する手法について検討する。プラズサック（2014）[^81]（要確認）の「マルチレベル分析フレームワーク」は、異なるスケール間の相互作用パターンを視覚化するアプローチを提供している。
+   複数の階層レベルにまたがる三角錐構造を可視化し、それらの相互関係を分析する手法について検討する。
 
    マルチスケールマッピングのステップ：
    - **階層レベル特定**: 分析対象となる主要スケールレベルの設定
@@ -673,7 +672,6 @@
    - **脆弱性・レバレッジポイント特定**: 介入が効果的な点の特定
    - **再構成デザイン**: 必要に応じた下位構造の再設計
 
-   エンスミンガー（2009）[^83]（要確認）の「構造化思考」アプローチは、複雑な問題の階層的分解と再構成のための実践的ガイドラインを提供している。
 
 3. **上下統合分析手法**
    上向きおよび下向き分析を統合し、相互補完的な洞察を生み出す手法について検討する。アッカーマン（2011）[^84]の「混合メソッド分析」は、定性的・定量的アプローチの統合方法を提供している。
@@ -760,7 +758,7 @@
    三角錐の思考は、ミクロからマクロまであらゆるスケールレベルに適用可能である。この「スケール不変性」（scale invariance）はフラクタル構造に類似しており、複雑系科学者マンデルブロ（1982）[^86]が提唱した「自己相似性」の概念と共鳴する。これにより、三角錐の思考は組織内の小チーム分析から国際経済システムまで、あらゆるスケールの複雑系に適用できる汎用的フレームワークとなっている。
 
 2. **理論的一貫性**
-   上向きと下向きの分析が同一の理論的枠組みで統合されることにより、理論的一貫性が期待できる（数学的には、5.4 の注のメビウス分解が上下両方向を一つの式で扱う）。理論物理学者フェインマン（1965）[^87]（要確認）が述べたように、「真に美しい理論は、異なる方向からのアプローチでも同じ結論に到達する」。三角錐の思考は、創発と分解という異なる方向からのアプローチを提供しながら、一貫した理論的基盤を維持している。
+   上向きと下向きの分析が同一の理論的枠組みで統合されることにより、理論的一貫性が期待できる（数学的には、5.4 の注のメビウス分解が上下両方向を一つの式で扱う）。物理学者ファインマン（1965）[^87]は、同じ物理法則が、局所的な微分方程式と最小作用の原理のように、まったく異なる形で言い表せることを強調している。三角錐の思考は、創発と分解という異なる方向からのアプローチを提供しながら、一貫した理論的基盤を維持している。
 
 3. **実践的汎用性**
    創造（上向き）と分析（下向き）という相補的な機能を備えることで、三角錐の思考はほぼすべての実践的文脈に応用可能となっている。ミンツバーグ（1994）[^88]が指摘したように、「真に強力な概念的ツールは、複雑な現実を理解するためと同時に、その現実を変革するために使える」。三角錐の思考は、まさにこの理解と変革の両面で機能するツールである。
@@ -771,7 +769,7 @@
 三角錐の思考は、理論と実践を結びつける強力な概念的フレームワークとして、複雑化する現代社会における価値創造とシステム理解の両面で貢献し続けるであろう。古典的知恵と現代科学を橋渡しするこの普遍的思考法は、未来の複雑な課題に対する創造的解決策を生み出す上で重要な役割を担うものと期待される。双方向性を備えたこの理論は、より統合的かつ実用的なアプローチを提供し、複雑性の時代における思考と行動の指針となるであろう。
 
 [^86]: Mandelbrot, B. B. (1982). *The Fractal Geometry of Nature*. W. H. Freeman and Company.
-[^87]: Feynman, R. P. (1965). *The Character of Physical Law*. MIT Press.
+[^87]: Feynman, R. P. (1965). *The Character of Physical Law*. BBC.（MIT Press 版は 1967 年）
 [^88]: Mintzberg, H. (1994). *The Rise and Fall of Strategic Planning*. Free Press.
 [^89]: Hofstadter, D. R. (2007). *I Am a Strange Loop*. Basic Books.
 
@@ -828,24 +826,27 @@
 [^58]: Newman, M. E. J. (2010). *Networks: An Introduction*. Oxford University Press.
 [^59]: Wasserman, S., & Faust, K. (1994). *Social Network Analysis: Methods and Applications*. Cambridge University Press.
 [^60]: Strogatz, S. H. (2001). *Nonlinear Dynamics and Chaos: With Applications to Physics, Biology, Chemistry, and Engineering*. Westview Press.
-[^61]: Scheffer, M., & Taylor, S. R. (2019). Early Warning Signals of Critical Transitions in Complex Systems. *Annual Review of Ecology, Evolution, and Systematics, 50*, 575-596.（要確認）
-[^62]: Vogel, C. (2010). *The Value of Organizational Emergence: A Case Study of the Emergence of Value in Complex Adaptive Systems*. Springer.（要確認）
+[^61]: Scheffer, M., Bascompte, J., Brock, W. A., Brovkin, V., Carpenter, S. R., Dakos, V., Held, H., van Nes, E. H., Rietkerk, M., & Sugihara, G. (2009). Early-warning signals for critical transitions. *Nature, 461*, 53-59. doi:10.1038/nature08227
 [^63]: Axelrod, R., & Cohen, M. D. (1999). *Harnessing Complexity: Organizational Implications of a Scientific Frontier*. Free Press.
 [^64]: Letiche, H. (2011). *Coherence in the Midst of Complexity: Advances in Social Complexity Theory*. Palgrave Macmillan.
 [^65]: Kelley, D., & Kelley, T. (2013). *Creative Confidence: Unleashing the Creative Potential Within Us All*. Crown Business.
-[^66]: Imbrulia, J., & Alban, M. (2018). *Systems Mapping: A Practical Guide to Creating Systemic Change*. Systems Innovation Press.（要確認）
-[^67]: Watada, J. (2015). *Knowledge Management and Organizational Learning: A Systems Approach*. Springer.（要確認）
+[^66]: Barbrook-Johnson, P., & Penn, A. S. (2022). *Systems Mapping: How to build and use causal models of systems*. Palgrave Macmillan.（オープンアクセス）
 [^68]: Sanders, E. B. N. (2013). *Convivial Toolbox: Generative Research for the Front End of Design*. BIS Publishers.
 [^69]: Schön, D. A. (1983). *The Reflective Practitioner: How Professionals Think in Action*. Basic Books.
 [^70]: Meadows, D. H. (1999). Leverage Points: Places to Intervene in a System. *Sustainability Institute Paper*.
 [^71]: Senge, P. M. (1990). *The Fifth Discipline: The Art and Practice of the Learning Organization*. Doubleday.
 [^72]: Brown, T. (2009). *Change by Design: How Design Thinking Transforms Organizations and Inspires Innovation*. HarperBusiness.
 [^73]: Langton, C. G. (1990). Computation at the Edge of Chaos: Phase Transitions and Emergent Computation. *Physica D: Nonlinear Phenomena, 42*(1-3), 12-37.
+[^74]: Wheeler, J. A. (1980). Beyond the black hole. In H. Woolf (Ed.), *Some Strangeness in the Proportion*. Addison-Wesley.
+[^75]: Hofstadter, D. R. (1979). *Gödel, Escher, Bach: An Eternal Golden Braid*. Basic Books.
+[^76]: Holling, C. S. (2001). Understanding the complexity of economic, ecological, and social systems. *Ecosystems, 4*, 390-405.
+[^77]: Simon, H. A. (1962). The architecture of complexity. *Proceedings of the American Philosophical Society, 106*(6), 467-482.
+[^78]: Maslow, A. H. (1943). A theory of human motivation. *Psychological Review, 50*(4), 370-396.
+[^79]: Schein, E. H. (1992). *Organizational Culture and Leadership* (2nd ed.). Jossey-Bass.
 
 [^1]: Euclid. (300 BCE/1956). *The Thirteen Books of Euclid's Elements* (T. L. Heath, Trans.). Dover Publications.
 [^2]: Maxwell, J. C. (1864). On the calculation of the equilibrium and stiffness of frames. *Philosophical Magazine*, 27, 294-299.
 [^3]: Hilbert, D. (1899/1999). *Grundlagen der Geometrie* [Foundations of Geometry]. Teubner.
-[^4]: 篠原和彦. (2010). 『幾何学的最適構造論』東京大学出版会.（要確認）
 [^5]: Newton, I. (1687). *Philosophiæ Naturalis Principia Mathematica* [Mathematical Principles of Natural Philosophy]. Royal Society.
 [^6]: Poincaré, H. (1890/1993). *New Methods of Celestial Mechanics* (D. Goroff, Ed.). American Institute of Physics.
 [^7]: Prigogine, I., & Stengers, I. (1984). *Order Out of Chaos: Man's New Dialogue with Nature*. Bantam Books.
@@ -865,18 +866,15 @@
 [^21]: Kurzweil, R. (2005). *The Singularity Is Near: When Humans Transcend Biology*. Viking.
 [^22]: Christensen, C. M. (1997). *The Innovator's Dilemma*. Harvard Business School Press.
 [^23]: Christensen, C. M., Raynor, M. E., & McDonald, R. (2015). What Is Disruptive Innovation? *Harvard Business Review, 93*(12), 44-53.
-[^24]: Christensen, C. M., Dyer, J., & Gregersen, H. (2011). *The Innovator's DNA: Mastering the Five Skills of Disruptive Innovators*. Harvard Business Review Press.
+[^24]: Christensen, C. M., Hall, T., Dillon, K., & Duncan, D. S. (2016). *Competing Against Luck: The Story of Innovation and Customer Choice*. HarperBusiness.
 [^25]: Drucker, P. F. (1954). *The Practice of Management*. Harper & Brothers.
 [^26]: Schumpeter, J. A. (1934). *The Theory of Economic Development*. Harvard University Press.
 [^27]: Marx, K. (1867). *Das Kapital, Kritik der politischen Ökonomie* [Capital: A Critique of Political Economy]. Verlag von Otto Meissner.
 [^28]: Nonaka, I., & Takeuchi, H. (1995). *The Knowledge-Creating Company: How Japanese Companies Create the Dynamics of Innovation*. Oxford University Press.
 [^29]: Arthur, W. B. (1994). *Increasing Returns and Path Dependence in the Economy*. University of Michigan Press.
 [^30]: Hayek, F. A. (1945). The Use of Knowledge in Society. *American Economic Review, 35*(4), 519-530.
-[^31]: Lloyd, S. (2007). *Programming the Universe: A Quantum Computer Scientist Takes on the Cosmos*. Vintage.
 [^32]: Miller, G. A. (1956). The Magical Number Seven, Plus or Minus Two: Some Limits on Our Capacity for Processing Information. *Psychological Review, 63*(2), 81-97.
 [^33]: Wiener, N. (1948). *Cybernetics: Or Control and Communication in the Animal and the Machine*. MIT Press.
-[^34]: Dyson, F. (1979). *Disturbing the Universe*. Harper & Row.
-[^35]: Pearson, R. K. (2002). *Exploring Process Dynamics: A Theoretical and Computational Approach*. Oxford University Press.
 [^36]: Shannon, C. E., & Weaver, W. (1949). *The Mathematical Theory of Communication*. University of Illinois Press.
 [^37]: Watts, D. J., & Strogatz, S. H. (1998). Collective dynamics of 'small-world' networks. *Nature, 393*(6684), 440-442.
 [^38]: Granovetter, M. S. (1973). The Strength of Weak Ties. *American Journal of Sociology, 78*(6), 1360-1380.
@@ -884,7 +882,6 @@
 [^40]: Newman, M. E. J. (2003). The Structure and Function of Complex Networks. *SIAM Review, 45*(2), 167-256.
 [^41]: Milgram, S. (1967). The Small-World Problem. *Psychology Today, 1*(1), 61-67.
 [^42]: Burt, R. S. (1992). *Structural Holes: The Social Structure of Competition*. Harvard University Press.
-[^43]: Kelsey, T. (2017). *The Digital Age: How the Digital Economy is Transforming Business, Society and our Lives*. Kogan Page.（要確認）
 [^44]: Castells, M. (1996). *The Rise of the Network Society*. Blackwell Publishers.
 [^45]: Shapiro, C., & Varian, H. R. (1998). *Information Rules: A Strategic Guide to the Network Economy*. Harvard Business School Press.
 [^46]: Lanier, J. (2010). *You Are Not a Gadget: A Manifesto*. Alfred A. Knopf.
@@ -901,11 +898,10 @@
 [^57]: Rheingold, H. (2002). *Smart Mobs: The Next Social Revolution*. Perseus Publishing.
 
 [^80]: Jackson, M. C. (2003). *Systems Thinking: Creative Holism for Managers*. John Wiley & Sons.
-[^81]: Płoszajski, P. (2014). *Multi-Level Analysis Framework for Complex Systems*. Systemic Management Press.（要確認）
 [^82]: Checkland, P. (1981). *Systems Thinking, Systems Practice*. John Wiley & Sons.
-[^83]: Ensminger, D. C. (2009). *Structured Thinking: A Framework for Complex Problem Solving*. Cambridge Press.（要確認）
 [^84]: Ackermann, F., & Eden, C. (2011). *Making Strategy: Mapping Out Strategic Success*. SAGE Publications.
 [^85]: Chapman, J. (2004). *System Failure: Why Governments Must Learn to Think Differently*. Demos.
+[^90]: Lepskiy, V. (2018). Evolution of cybernetics: philosophical and methodological analysis. *Kybernetes, 47*(2), 249-261. doi:10.1108/K-03-2017-0120
 
 ---
 
