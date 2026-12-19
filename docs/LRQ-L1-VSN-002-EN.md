@@ -1,12 +1,21 @@
 # Tetrahedron Thinking: A Framework for Multidimensional Value Creation
 
 **Document ID:** LRQ-L1-VSN-002-EN  
-**Version:** 1.0  
+**Version:** 1.1  
 **Status:** Draft  
 **Created:** May 2025  
-**Last Updated:** May 2025  
+**Last Updated:** December 2026 (v1.1: revised in light of formal proofs in Lean)  
 **Document Type:** Vision/Philosophy  
 **Confidentiality:** Internal Use Only
+
+> **About the v1.1 revision (December 2026)**
+> The mathematical core of Tetrahedron Thinking has been formally proven in Lean 4 + Mathlib (see the [`lean/`](../lean/README.md) folder of this repository). For the definitions and theorems, see [VSN-004 v1.1 §2.4.2](LRQ-L1-VSN-004-EN.md#242-volume-and-emergence-intensity). Accordingly, this document has been revised as follows.
+> - Emergence is positioned as "a three-way combination beyond pairwise relations", that is, a three-way synergy Σ ≠ 0 (1.1, Chapter 8). The answer to "why three, not two" is also grounded in Σ.
+> - The fourth vertex (the emergent vertex) is stated to be a point constructed from Σ, not a point given in advance. Only its height is determined, and the edges AB, AC, AD and the side faces have no proven mathematical counterpart (3.3).
+> - The 0- to 3-dimensional hierarchy is mapped to the inclusion–exclusion decomposition (singles = vertices, pairs = edges, triple = volume) (Chapter 2). In the measurement framework of 7.2, "face metrics = synergy among three elements" was wrong and has been aligned with this decomposition.
+> - "Balance" in 4.1 is restated as "non-degeneracy (no element is zero and no elements overlap)", and part of 4.2 is supported by proofs. Recursion and resilience in 4.3 and 5.1 are marked as hypotheses.
+> - "Regular tetrahedron" is corrected to "tetrahedron (a general triangular pyramid)". Notes on Σ < 0 (cancellation) and on the generalization to any dimension are added. The broken link to the figure is fixed.
+> - Claims are marked as "definition", "proven (Lean)" or "interpretation/analogy/hypothesis".
 
 ## Table of Contents
 
@@ -43,13 +52,21 @@
 
 This document introduces "Tetrahedron Thinking," a conceptual framework developed by Tomoharu Nakanishi as the philosophical foundation of LiveReQuest. This model explains how three interconnected elements can support and create a qualitatively new dimension of value, similar to how three points on a plane can support a fourth point to create a three-dimensional tetrahedron. The framework serves as both an analytical tool and a design principle for LiveReQuest's ecosystem development.
 
+**Note (v1.1)**: The emergent value here can be defined as a non-zero three-way synergy Σ (Σ ≠ 0), computed by inclusion–exclusion from the value of each combination of the three elements. The construction that represents Σ as the volume of the tetrahedron is formally proven in Lean ([VSN-004 v1.1 §2.4.2](LRQ-L1-VSN-004-EN.md#242-volume-and-emergence-intensity)).
+
 ## 1. Introduction to Tetrahedron Thinking
 
 ### 1.1 Core Concept
 
 Tetrahedron Thinking posits that when three elements interact in a balanced and mutually reinforcing cycle, they can collectively generate and support a fourth element that represents a qualitatively different dimension of value. Like how three points in a plane can support a fourth point to create a three-dimensional tetrahedron, this framework visualizes how interconnected elements can transcend their individual contributions to create emergent value.
 
-A tetrahedron (regular triangular pyramid) is the simplest three-dimensional geometric shape, consisting of four vertices, six edges, and four triangular faces. This elegant yet multifaceted structure serves as an ideal metaphor for representing the complex dynamics of the LiveReQuest ecosystem.
+A tetrahedron (triangular pyramid) is the simplest three-dimensional geometric shape, consisting of four vertices, six edges, and four triangular faces. This elegant yet multifaceted structure serves as an ideal metaphor for representing the complex dynamics of the LiveReQuest ecosystem. (v1.1: "regular" has been removed. The edges need not be equal; a general tetrahedron is meant.)
+
+**Note (v1.1)**: In this document, "emergent value that transcends individual contributions" means the part that goes beyond both single-element effects and pairwise effects, that is, a three-way synergy Σ ≠ 0 (defined in Definition 2.2 of [VSN-004 v1.1 §2.4.2](LRQ-L1-VSN-004-EN.md#242-volume-and-emergence-intensity)). If the value is a sum of single-element effects and pairwise effects, then Σ = 0, and conversely (Lean: `synergy_pairwise`, `pairwise_of_synergy_zero`).
+
+- **Why three, not two**: With pairwise effects alone, Σ = 0 and nothing emerges. The three-way term is the smallest interaction that cannot be split into pairwise effects (Lean: `synergy_eq_triple`). This is the ground for taking "three elements" as the basic unit.
+- **Why a solid**: To raise a vertex off the base with Σ as its height, at least three dimensions are needed. In two dimensions there is no direction orthogonal to the base, and the construction fails (Lean proves existence for three or more dimensions: `exists_orth`; the two-dimensional failure is an elementary fact not formalized).
+- The fourth vertex is not a point given in advance but a point constructed from the three base elements and Σ (see the note in 3.3).
 
 ### 1.2 Theoretical Foundations
 
@@ -72,6 +89,14 @@ This thinking model resonates with several established philosophical and academi
 ## 2. Multidimensional Structure of the Framework
 
 The power of Tetrahedron Thinking lies in naming and defining relationships across multiple dimensions:
+
+**Note (v1.1)**: This 0- to 3-dimensional hierarchy is more than a metaphor. It can be defined as the inclusion–exclusion decomposition of the values f(S) of the three base elements B, C, D:
+
+- Vertex (0-dimensional) = single-element effect: f(X) − f(∅)
+- Edge (1-dimensional) = pairwise effect: f(XY) − f(X) − f(Y) + f(∅)
+- Volume (3-dimensional) = three-way effect: Σ (Definition 2.2 of [VSN-004 v1.1 §2.4.2](LRQ-L1-VSN-004-EN.md#242-volume-and-emergence-intensity))
+
+When the three-way value is trilinear, inclusion–exclusion over the eight subsets extracts exactly the three-way part (Lean: `tri_mobius`, `mobius_eq_block3`). What corresponds to this decomposition, however, is the three base elements, the three edges between them, and the volume. Faces (2-dimensional) have no level of their own, and a face normal is a sum of pairwise terms, so Σ = 0 for it. The edges joining the emergent vertex to the base (the last three in 2.2) and the side faces have no proven mathematical counterpart either. These names are used as interpretations.
 
 ### 2.1 Elements (0-Dimensional)
 
@@ -105,6 +130,13 @@ The four triangular faces representing interaction spaces:
 ### 2.4 Value Creation Space (3-Dimensional)
 
 The entire tetrahedron representing the complete ecosystem: "Value Emergence Space"
+
+**Note (v1.1)**: The relation between volume and emergence is as follows.
+
+- **The volume of three given vectors is diversity**: The volume of the element vectors taken as they are is largest when they are mutually orthogonal, and it can be large even with no interaction at all. It measures the diversity or independence of the elements, not emergence itself.
+- **Volume = emergence is a construction**: Fix the base and choose the height of the vertex from Σ; then the volume is exactly Σ (Lean: `signedVol_eq_synergy`). The volume does not *measure* emergence; this is a definition by which emergence is *represented* as volume.
+- **Any dimension**: Defining the volume as √det(Gram)/6, in any dimension of three or more, for a non-degenerate base and any Σ ≥ 0 there is a vertex whose volume is exactly Σ (Lean: `exists_apex_vol_eq_synergy`). Σ, however, is computed from the actually measured values f(S) of each combination. Measuring Σ from real data has not been validated.
+- **Σ < 0**: When the three elements cancel each other out together, Σ < 0. In three dimensions this is represented by a signed volume with the vertex on the opposite (lower) side of the base. The any-dimension theorem covers only Σ ≥ 0.
 
 ## 3. Application to the LiveReQuest Ecosystem
 
@@ -149,7 +181,7 @@ The three base elements interact in mutually reinforcing cycles:
 
 ### 3.3 Visual Model: LiveReQuest's Tetrahedron
 
-![LiveReQuest's Tetrahedron Model](Tetrahedron.png)
+![LiveReQuest's Tetrahedron Model](../images/Tetrahedron.png)
 
 **Figure Legend:**
 - Vertex A: Pull-Based Information Economy (Emergent Value)
@@ -159,11 +191,15 @@ The three base elements interact in mutually reinforcing cycles:
 
 The B-C-D triangle forms the base plane ("Ecosystem Foundation Plane") representing the three foundational elements. The lines extending to vertex A (AB, AC, AD) represent emergent relationships, through which the emergent value is generated from the three base elements.
 
+**Note (v1.1)**: If vertex A is given from the start, saying that "A emerges" is circular. Mathematically, A is a point constructed from the three base elements and the three-way synergy Σ. Σ determines only its height above the base, not its position parallel to the base (Definition 2.3 of [VSN-004 v1.1 §2.4.2](LRQ-L1-VSN-004-EN.md#242-volume-and-emergence-intensity)). The edges AB, AC, AD and the three side faces have no proven mathematical counterpart; reading them as "emergent relationships" is an interpretation.
+
 ## 4. Practical Implications of Tetrahedron Thinking
 
 ### 4.1 Design Principles
 
-1. **Balance**: Like a tetrahedron requires balanced support from all vertices, the ecosystem elements must be developed in harmony
+1. **Balance (non-degeneracy)**: Like a tetrahedron requires balanced support from all vertices, the ecosystem elements must be developed in harmony
+
+   **Note (v1.1)**: What mathematics supports is "balance" read as **non-degeneracy**: no element is zero, and the elements do not overlap (do not point the same way or lie in the same plane). If any element is zero, a trilinear value is zero (Lean: `tri_zero_left`, `tri_zero_mid`, `tri_zero_right`), and if the elements are linearly dependent, the volume is zero (Lean: `gram_det_zero_of_dep`, `triple_self`). The elements need not be of equal size. Note that the volume of the given element vectors itself is a measure of diversity, separate from the emergence Σ (see the note in 2.4).
 
 2. **Mutual Reinforcement**: Relationships should form positive feedback loops that strengthen the entire system
 
@@ -194,6 +230,8 @@ Tetrahedron Thinking provides a framework for:
 
 6. **Risk Management**: Evaluating system-wide vulnerabilities and potential points of failure
 
+**Note (v1.1)**: "Interventions at vertices" in item 2 and "points of failure" in item 6 can be partly supported by a proven fact. When the three-way value is trilinear, if any one vertex (element) is missing, i.e. zero, the three-way emergence is zero (Lean: `tri_zero_left`, `tri_zero_mid`, `tri_zero_right`). Every vertex is indispensable to three-way emergence. Whether the value of a real ecosystem is trilinear has not been validated.
+
 ### 4.3 Recursive Applications
 
 Each triangular face can itself become the base of a new tetrahedron:
@@ -204,6 +242,8 @@ Example: From the "Ecosystem Foundation Plane" (Requester-Provider-Technology) e
 
 This recursive thinking allows exploration of different abstraction levels and more complex relationships.
 
+**Note (v1.1)**: Recursive application is a hypothesis and is not proven. What can be said mathematically is this: if Σ = 0 at some level, the vertex lies on the base, the tetrahedron collapses (volume 0), and there is no emergence to pass on to the next level. Recursion is meaningful only when Σ ≠ 0 at each level.
+
 ## 5. Applications and Social Impact
 
 Tetrahedron Thinking is, at its core, an abstracted conceptual framework—a versatile thinking methodology applicable to diverse fields and challenges. Its power lies not in its alignment with any specific set of goals or metrics (such as SDGs), but in its applicability to understanding and designing various complex systems.
@@ -213,6 +253,8 @@ Tetrahedron Thinking is, at its core, an abstracted conceptual framework—a ver
 A key characteristic of this framework is its ability to provide mechanisms for scaling out from small structures through the interplay of multiple elements. The initial small tetrahedron structures support the next tetrahedra, which in turn generate further structures, creating a cascade effect that builds complex and resilient systems.
 
 Each tetrahedron creates emergent value at its apex, which then serves as a base element for new tetrahedra, enabling overall expansion and evolution of the system.
+
+**Note (v1.1)**: Scale-out and resilience through cascades are hypotheses and are not proven. As noted in 4.3, at a level where Σ = 0 the tetrahedron collapses and there is no emergence to support the next tetrahedron.
 
 ### 5.2 Mechanisms of Social Impact Generation
 
@@ -281,20 +323,22 @@ Based on Tetrahedron Thinking, LiveReQuest development prioritizes:
 
 The health of the ecosystem can be measured by assessing:
 
-| Dimension | Primary Metrics | Secondary Metrics | Measurement Purpose |
-|-----------|----------------|-------------------|---------------------|
-| **Vertex Metrics** | Growth rate and engagement of each participant type | Activity rates, retention, satisfaction | Evaluating health of each element |
-| **Edge Metrics** | Strength and quality of interactions for each relationship type | Transaction completion rates, response times, trust levels | Measuring effectiveness of direct relationships |
-| **Face Metrics** | Balance and integrity of each interaction plane | System utilization, value creation efficiency | Assessing synergistic effects among 3 elements |
-| **Volume Metrics** | Overall system health and emergent properties | Total value creation, innovation indicators | Evaluating the ecosystem as a whole |
+| Dimension | Primary Metrics | Secondary Metrics | Measurement Purpose | Inclusion–exclusion level (v1.1) |
+|-----------|----------------|-------------------|---------------------|------|
+| **Vertex Metrics** | Growth rate and engagement of each participant type | Activity rates, retention, satisfaction | Evaluating health of each element | Single-element effect f(X) − f(∅) |
+| **Edge Metrics** | Strength and quality of interactions for each relationship type | Transaction completion rates, response times, trust levels | Measuring effectiveness of direct relationships | Pairwise effect f(XY) − f(X) − f(Y) + f(∅) |
+| **Face Metrics** | Balance and integrity of each interaction plane | System utilization, value creation efficiency | Assessing how each plane operates (corrected in v1.1) | No level of its own (interpretation) |
+| **Volume Metrics** | Overall system health and emergent properties | Total value creation, innovation indicators | Assessing the synergy (emergence) among the 3 elements | Three-way effect Σ |
 
 Each metric is evaluated using a combination of quantitative and qualitative data, which is used for continuous improvement and optimization of the ecosystem.
+
+**Note (v1.1)**: Earlier versions gave the purpose of face metrics as "assessing synergistic effects among 3 elements". That was wrong: a face (triangle) carries only pairwise terms, and the three-way synergy (Σ) is carried by the volume. The measurement purposes have therefore been aligned with the levels of inclusion–exclusion. Here f(S) is the value produced by the combination S of participant types alone. How to measure Σ = f(BCD) − f(BC) − f(BD) − f(CD) + f(B) + f(C) + f(D) − f(∅) from real data has not yet been validated.
 
 ## 8. Conclusion: Evolving the Business Model
 
 Tetrahedron Thinking evolves traditional business model design by enabling multidimensional perspectives and understanding of emergent value:
 
-1. Providing a framework for understanding how value emerges from relationships rather than components
+1. Providing a framework for understanding how value emerges not from components alone, nor from pairwise relationships alone, but from the three-way combination beyond them (Σ ≠ 0) (corrected in v1.1; that pairwise effects alone give Σ = 0 is proven in Lean: `synergy_pairwise`)
 2. Enabling system-level design thinking rather than feature-level optimization
 3. Creating alignment between social impact (SDGs) and business value
 4. Facilitating communication about complex interdependencies

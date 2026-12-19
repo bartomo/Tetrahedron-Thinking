@@ -1,21 +1,30 @@
 # Tetrahedron Thinking: Theoretical Foundations and Dynamics of Universal Value Creation
 
 **Document ID:** LRQ-L1-VSN-003-EN  
-**Version:** 1.0  
+**Version:** 1.1  
 **Status:** Draft  
 **Creation Date:** May 2025  
-**Last Updated:** May 2025  
+**Last Updated:** December 2026 (v1.1: revised in light of formal proofs in Lean)  
 **Document Type:** Vision/Theoretical Research  
 **Confidentiality:** Internal Use Only
 
+> **About the v1.1 revision (December 2026)**
+> Part of the core mathematics of the companion paper LRQ-L1-VSN-004 has been formally proven in Lean 4 + Mathlib (see the `lean/` folder of this repository). This paper has been revised accordingly. For the definitions and theorems themselves, see section 2.4.2 of VSN-004 v1.1 (Definition 2.2 synergy, Definition 2.3 construction of the apex, Theorem 2.2).
+> - Emergence is defined as the three-way synergy Σ ≠ 0 (inclusion–exclusion over the eight subsets); the glossary and the measurement framework (7.1) now refer to it.
+> - The fourth vertex is not "born" from the three elements by itself: it is constructed from Σ, and only its height is determined (notes in 2.3 and 3.1).
+> - "Why three, not two" is grounded in proven facts rather than quotations or the three-body problem: pairwise effects alone give Σ = 0, and raising an apex needs dimension ≥ 3 (2.1, 5.1). The three-body problem and chaos are treated as analogies (2.2).
+> - Corrected: "interactions among three or more elements are inherently nonlinear" (2.2); the claim that three elements reach the edge of chaos is softened (5.3; in the NK model K = N − 1, i.e. N = 3, K = 2, is the most rugged, chaotic case); pairwise analyses and face analyses carry only two-way terms (7.2).
+> - Strong wording ("necessity", "universal", "consistent with empirical findings") is softened, and claims are marked as "definition", "proven (Lean)" or "interpretation/analogy" (chapters 2 and 8).
+> - Citations and attributions that could not be confirmed are marked "(to be verified)": Shinohara (2010), Bateson's "Third-Order Cybernetics", the quotation attributed to Penrose, and the source given for Jobs Theory (*The Innovator's DNA*, 2011).
+
 ## Abstract
 
-This paper proposes a conceptual framework called "Tetrahedron Thinking" and explores the theoretical mechanisms by which emergent value arises from the cyclical interaction of three elements. By integrating diverse theoretical perspectives—from the classical commercial wisdom of "People, Products, and Capital" to modern complexity theory—we elucidate why a three-point structure becomes the fundamental unit for generating emergent value. Drawing from systems thinking, dialectics, emergence theory, chaos theory, and complex systems science, we establish the theoretical foundations of Tetrahedron Thinking. Additionally, we examine the dynamic reasons why the effects of this universal framework are amplified in the digital age.
+This paper proposes a conceptual framework called "Tetrahedron Thinking" and explores the theoretical mechanisms by which emergent value arises from the cyclical interaction of three elements. By integrating diverse theoretical perspectives—from the classical commercial wisdom of "People, Products, and Capital" to modern complexity theory—we examine why a three-point structure can be regarded as the fundamental unit for generating emergent value. The definition of emergence as the three-way synergy Σ, and the construction that represents Σ as the volume of the tetrahedron, have been formally proven in Lean in the companion paper VSN-004 (v1.1); the other theoretical correspondences are treated as interpretations and analogies. Drawing from systems thinking, dialectics, emergence theory, chaos theory, and complex systems science, we establish the theoretical foundations of Tetrahedron Thinking. Additionally, we examine the dynamic reasons why the effects of this universal framework are amplified in the digital age.
 
 ## Table of Contents
 
 1. [Introduction](#1-introduction)
-2. [Theoretical Necessity of the Three-Point Structure](#2-theoretical-necessity-of-the-three-point-structure)
+2. [Theoretical Grounds of the Three-Point Structure and a Mathematical Model](#2-theoretical-grounds-of-the-three-point-structure-and-a-mathematical-model)
    1. [The Triangle as a Geometric Minimal Structure](#21-the-triangle-as-a-geometric-minimal-structure)
    2. [Perspectives from Chaos Theory and the Three-Body Problem](#22-perspectives-from-chaos-theory-and-the-three-body-problem)
    3. [Extension of the Dialectical Process](#23-extension-of-the-dialectical-process)
@@ -55,9 +64,9 @@ However, this way of thinking is not limited to the modern digital economy. Rath
 
 This paper analyzes the diverse theoretical foundations supporting Tetrahedron Thinking and builds a systematic understanding of why the circulation of three elements generates emergent value. Furthermore, we examine why the effects of this mode of thinking are amplified in the digital age and explore possibilities for practical applications.
 
-## 2. Theoretical Necessity of the Three-Point Structure
+## 2. Theoretical Grounds of the Three-Point Structure and a Mathematical Model
 
-Why does the circulation of three elements generate emergent value? This phenomenon has deep theoretical foundations. This chapter examines the theoretical necessity of the three-point structure from the perspectives of geometry, physics, and philosophy.
+Why does the circulation of three elements generate emergent value? This chapter examines the theoretical grounds of the three-point structure from the perspectives of geometry, physics, and philosophy. In v1.1, what can be said as a mathematical model (definitions and proven theorems) is kept separate from what remains an analogy or interpretation.
 
 ### 2.1 The Triangle as a Geometric Minimal Structure
 
@@ -72,22 +81,30 @@ The triangle is the most fundamental and stable structure in a plane. This has m
 3. **Necessary and Sufficient Condition for Defining a Plane**
    Three points in space uniquely define a plane. That is, there exists only one plane passing through three points. This means that three elements decisively define a single "field" (context) (Hilbert, 1899/1999)[^3].
 
-These mathematical properties provide a basis for why three elements become the fundamental unit of emergent value. Only when three elements exist can a "field" containing them be defined, forming the foundation on which the fourth element (emergent value) is built. On this point, geometer Kazuhiko Shinohara (2010) states, "The triangle is the optimal structure that provides maximum stability with minimal information"[^4].
+These mathematical properties offer one clue (an analogy) for regarding three elements as the fundamental unit of emergent value. Only when three elements exist can a "field" containing them be defined, forming the foundation on which the fourth element (emergent value) is built. On this point, geometer Kazuhiko Shinohara (2010) states, "The triangle is the optimal structure that provides maximum stability with minimal information"[^4] (to be verified).
+
+**Note (v1.1)**: The three properties above (enclosure, rigidity, determining a plane) are facts of geometry about triangles, but they do not by themselves show that emergence arises from three elements; they are analogies. What can be said as a mathematical model is the following (see section 2.4.2 of VSN-004 v1.1 for the definitions and theorems).
+- **Definition**: Emergence is defined as three-way synergy $\Sigma \neq 0$, where $\Sigma = f(BCD) - f(BC) - f(BD) - f(CD) + f(B) + f(C) + f(D) - f(\emptyset)$ (inclusion–exclusion over the eight subsets; Definition 2.2 of VSN-004 v1.1).
+- **Proven (Lean)**: If the value is a sum of single and pairwise effects only, then $\Sigma = 0$ (`synergy_pairwise`); conversely, $\Sigma = 0$ implies that the value is determined by its single and pairwise parts (`pairwise_of_synergy_zero`). Pairwise relations alone show no emergence. This is the model's reason for "three, not two".
+- **Proven (Lean)**: In any dimension, the volume of a tetrahedron is $\frac{1}{3}$ × base area × height, and only the component orthogonal to the base counts (`vol_eq_third_area_height`). If the three elements fix the base and the apex height is chosen from $\Sigma$, the volume is exactly $\Sigma$ (`signedVol_eq_synergy`, `exists_apex_vol_eq_synergy`). The tetrahedron can thus be read as "base = the three elements, height = $\Sigma$".
+- **Proven (Lean)**: A direction orthogonal to the base always exists in dimension 3 or more (`exists_orth`); in dimension 2 it does not exist (an elementary fact, not formalized in Lean). Within a plane no apex can be raised; placing the emergent apex needs a third dimension.
 
 ### 2.2 Perspectives from Chaos Theory and the Three-Body Problem
 
 The "three-body problem" in physics (a system where three bodies interact through gravity) is known for its analytical unpredictability. This problem, presented by Newton (1687) in "Principia"[^5], had a significant influence on the development of complex systems science and chaos theory.
 
 1. **Nonlinear Interaction**
-   Interactions between three or more elements are inherently nonlinear. While the two-body problem can be solved analytically, the three-body problem generally has no analytical solution. This suggests that a three-element system has the potential to exhibit emergent behaviors that are essentially difficult to predict (Poincaré, 1890/1993)[^6].
+   In the three-body problem, the nonlinear gravitational interaction means that, unlike the two-body problem, there is in general no closed-form analytical solution. This serves as an analogy for a three-element system's potential to behave in ways that are hard to predict (Poincaré, 1890/1993)[^6].
+
+   **Note (v1.1)**: The earlier statement that "interactions between three or more elements are inherently nonlinear" is not correct. The number of elements and linearity are separate matters: three elements can form a linear system, and two elements can form a nonlinear one (two-body gravity is itself nonlinear). In the mathematical model of Tetrahedron Thinking, the source of emergence is not nonlinearity in general but the three-way product (trilinear) term. Under the inclusion–exclusion over the eight subsets, a trilinear value is returned entirely as the synergy $\Sigma$ (Lean: `tri_mobius`). The three-body problem and chaos theory in this section are analogies, not grounds.
 
 2. **Emergent Pattern Formation**
    The phenomenon of ordered patterns spontaneously arising from chaotic behavior is explained by Prigogine's (1984) "Dissipative Structures Theory"[^7]. In open systems with flows of energy or information, self-organization arises from nonlinear interactions between elements, forming unpredictable emergent patterns.
 
 3. **Bifurcation Points and Phase Transitions**
-   As system parameters change, abrupt transitions to qualitatively different states (phase transitions) occur. In chaos theory, these are called "bifurcation points." The phenomenon of a new qualitative state (the fourth element) emerging when a three-element system exceeds a specific threshold can be explained by this theory (Lorenz, 1963)[^8].
+   As system parameters change, abrupt transitions to qualitatively different states (phase transitions) occur. In chaos theory, these are called "bifurcation points." The phenomenon of a new qualitative state (the fourth element) emerging when a three-element system exceeds a specific threshold can be likened to this theory (Lorenz, 1963)[^8].
 
-Complex systems researcher Stuart Kauffman (1993) notes that "complex systems are most creative in the intermediate region between complete order and complete randomness (edge of chaos)"[^9]. A three-element system can be considered the minimum configuration that effectively realizes this "edge of chaos."
+Complex systems researcher Stuart Kauffman (1993) notes that "complex systems are most creative in the intermediate region between complete order and complete randomness (edge of chaos)"[^9]. One may view a three-element system as the minimum configuration that realizes this "edge of chaos," but this is an analogy, not a proven result (see the note in 5.3).
 
 ### 2.3 Extension of the Dialectical Process
 
@@ -101,6 +118,8 @@ Hegel's (1807) dialectic[^10] demonstrates the process of development arising fr
 
 3. **Three-Dimensional Integration**
    The dialectical interaction of three elements produces a fourth vertex (synthesis) in a qualitatively different dimension. This is "three-dimensionalization" (expansion into three dimensions), representing the emergence of value.
+
+   **Note (v1.1)**: In the mathematical model, the fourth vertex is not "born" from the three elements by itself; it is a point constructed from the three-way synergy $\Sigma$ (Definition 2.3 of VSN-004 v1.1). With $\vec{n}$ the normal of the base, placing the apex at height $h = 6\Sigma/|\vec{n}|^2$ gives a signed volume of exactly $\Sigma$ (Lean: `signedVol_eq_synergy`). In any dimension $n \geq 3$, for $\Sigma \geq 0$ there exists an apex whose volume is exactly $\Sigma$ (Lean: `exists_apex_vol_eq_synergy`). Only the height is determined; the position parallel to the base is not. The model therefore cannot predict "where the synthesis appears". Mathematically, "going up a dimension" means that a third direction orthogonal to the base is needed (`exists_orth`).
 
 This concept of spatial dialectics resonates with German philosopher Ernst Cassirer's (1923) theory of "Symbolic Forms"[^12]. Cassirer argued that human cognition becomes higher-dimensional through the intersection of different symbolic forms (language, myth, science, etc.).
 
@@ -125,6 +144,8 @@ Tetrahedron Thinking can be explained as an integrated framework of the followin
 2. **Emergence Theory**
    Holland's (1995) "Emergence Theory"[^15] explores the mechanisms by which unpredictable higher-order properties emerge from interactions among constituent elements. In Tetrahedron Thinking, qualitatively new properties (the fourth vertex) emerge from interactions between vertices.
 
+   **Note (v1.1)**: In the mathematical model, the fourth vertex is a point constructed from $\Sigma$ (note in 2.3; Definition 2.3 of VSN-004 v1.1). Of the interactions, only the three-way term contributes to emergence ($\Sigma \neq 0$); pairwise terms alone give $\Sigma = 0$ (Lean: `synergy_pairwise`).
+
    Key concepts of emergence theory related to Tetrahedron Thinking:
    - **Nonlinear Interaction**: Potential for small changes to produce large effects
    - **Critical Thresholds**: Qualitative changes occur when specific parameters exceed thresholds
@@ -135,7 +156,7 @@ Tetrahedron Thinking can be explained as an integrated framework of the followin
 3. **Dialectical Thinking**
    Hegel's (1807) "Dialectic"[^10], as explained in the previous section, presents a process of development through opposition and integration. In Tetrahedron Thinking, tension and harmony among three elements lead to integration in a new dimension, and the limitations of each element are transcended through mutual complementation.
 
-   As a modern dialectical approach, Bateson's (1972) "Third-Order Cybernetics"[^17] presents a new understanding of reality created by the interaction between the observer and the observed. This has high affinity with the concept of the "fourth vertex" in the tetrahedral structure.
+   As a modern dialectical approach, Bateson's (1972) "Third-Order Cybernetics"[^17] (to be verified) presents a new understanding of reality created by the interaction between the observer and the observed. This has high affinity with the concept of the "fourth vertex" in the tetrahedral structure.
 
 4. **Value Co-Creation Theory**
    Vargo and Lusch's (2004) "Value Co-Creation Theory"[^18] explains the mechanism of value creation through interaction between multiple actors. Tetrahedron Thinking structures the process by which value is co-created in a "field" where different actors (vertices) interact.
@@ -182,7 +203,7 @@ A series of innovation theories derived from Christensen's (1997) "Innovator's D
    The mechanism by which disruptive innovation occurs can be explained by the unique interaction pattern of three elements (technology, business model, market needs). When a specific interaction pattern exceeds a critical point, a phase transition to a qualitatively different value system occurs.
 
 3. **Jobs Theory**
-   Christensen, Dyer, and Gregersen's (2011) Jobs Theory[^24] is an approach centered on what customers "want to accomplish" (jobs). This is based on a three-point structure of customer value, delivery method, and compensation structure, showing high compatibility with Tetrahedron Thinking.
+   Christensen, Dyer, and Gregersen's (2011) Jobs Theory[^24] (to be verified) is an approach centered on what customers "want to accomplish" (jobs). This is based on a three-point structure of customer value, delivery method, and compensation structure, showing high compatibility with Tetrahedron Thinking.
 
    Jobs Theory emphasizes the importance of considering three value dimensions: "functional dimension," "social dimension," and "emotional dimension." From their interaction emerges a comprehensive value (the fourth vertex) that cannot be captured in a single dimension.
 
@@ -204,6 +225,8 @@ By reinterpreting the traditional framework of "People, Products, and Capital" f
    - **Emergent Properties**: Business value emerges as a system-level property that cannot be reduced to any single element
 
    Donella Meadows (2008)[^13] notes that understanding "the structure of interconnections" is more important than understanding individual components. The structure of "People, Products, and Capital" creates a rich pattern of interconnections that define business dynamics.
+
+   **Note (v1.1)**: In the mathematical model, "cannot be reduced to any single element" is made precise as $\Sigma \neq 0$ (Definition 2.2 of VSN-004 v1.1): synergy corresponds to $\Sigma > 0$ and mutual cancellation to $\Sigma < 0$. In 3D, $\Sigma < 0$ can be represented by an apex placed below the base (negative signed volume; Lean: `signedVol_eq_synergy`); the any-dimension existence theorem (`exists_apex_vol_eq_synergy`) covers $\Sigma \geq 0$. If the three-way part is trilinear (a product of the three), it vanishes whenever any one element is zero (Lean: `tri_zero_left`, `tri_zero_mid`, `tri_zero_right`). Because the three-way part acts as a product rather than a sum, this supports the bottleneck view that a shortage in one element suppresses the three-way effect as a whole. The single and pairwise parts remain, so the total value does not become zero.
 
 2. **From the Perspective of Complexity Theory**
    The interaction between "People, Products, and Capital" displays characteristics of complex systems:
@@ -274,7 +297,9 @@ The number three has unique properties that make it particularly conducive to em
    - **Dimensional Transition**: Three points are needed to extend from one dimension (line) to two dimensions (plane)
    - **First Non-Trivial Network**: Three nodes form the smallest network with non-trivial properties
 
-   As mathematician Roger Penrose (1989)[^31] notes, "The number three seems to have a mysterious power in connection with fundamental physical laws." This observation extends to emergent systems as well.
+   As mathematician Roger Penrose (1989)[^31] is said to note (to be verified), "The number three seems to have a mysterious power in connection with fundamental physical laws." This observation may be extended to emergent systems as well, by analogy.
+
+   **Note (v1.1)**: Firmer grounds for "why three, not two" than this quotation are the following proven facts. (1) A value built from pairwise effects only has $\Sigma = 0$ (Lean: `synergy_pairwise`), so $\Sigma \neq 0$ requires all three together. (2) Raising an apex whose height is $\Sigma$ needs a direction orthogonal to the base, which always exists in dimension 3 or more (Lean: `exists_orth`) and never in dimension 2 (an elementary fact). The "dimensional transition" above can be read in this sense.
 
 2. **Cognitive Significance**
    Cognitive psychologist George Miller's (1956)[^32] research suggests that human cognitive systems naturally group information into chunks of approximately three elements:
@@ -293,6 +318,8 @@ The number three has unique properties that make it particularly conducive to em
    - **Polarity Transcendence**: Three allows for the transcendence of binary oppositions
 
    Philosopher C.S. Peirce argued that triadic relations are irreducible to combinations of dyadic relations, making three a fundamental logical category.
+
+   **Note (v1.1)**: The mathematical model has a precise counterpart of this irreducibility: $\Sigma \neq 0$ is exactly the part of a value that cannot be written with single and pairwise effects (Lean: `synergy_pairwise`, `pairwise_of_synergy_zero`). The link to Peirce's logic itself is an interpretation.
 
 ### 5.2 Perspectives on Energy and Information Circulation
 
@@ -355,6 +382,8 @@ The structure formed by three interconnected elements demonstrates properties of
    - **Critical State**: Poised between order and chaos where emergence thrives
 
    Network scientist Albert-László Barabási (2002)[^27] has shown that such networks demonstrate "scale-free" properties that facilitate the emergence of new organizational patterns.
+
+   **Note (v1.1)**: That three interacting elements sit at the "edge of chaos" is an analogy, not a result. In Kauffman's NK model, K = N − 1 gives the most rugged, uncorrelated (most chaotic) landscape, and a three-element system with every element linked to the other two (N = 3, K = 2) is exactly that case. The NK model therefore does not show that a three-point structure realizes the edge of chaos.
 
 ### 5.4 Nested Tetrahedron Structures: Sub-structural Analysis Capabilities
 
@@ -425,6 +454,8 @@ The concept of nested tetrahedron structures extends the analytical power of Tet
       This multi-level approach ensures coherence across planning scales.
 
 The nested tetrahedron approach significantly expands the analytical capabilities of Tetrahedron Thinking, enabling more nuanced understanding of complex systems across multiple scales and organizational levels. By formalizing the relationships between system levels, it provides a powerful framework for both analysis and intervention design that acknowledges the multi-level nature of complex systems.
+
+**Note (v1.1)**: Downward decomposition can be written mathematically as the inclusion–exclusion (Möbius) decomposition. Directly from the definition, the value of the three elements $f(BCD)$ splits exactly into the value of the empty set, three single effects, three pairwise effects, and the three-way synergy $\Sigma$ (see Definition 2.2 of VSN-004 v1.1 for $\Sigma$). If each element is written as an augmented vector $[\vec{x}; 1]$ and the value as a trilinear map (tensor), the eight-term inclusion–exclusion picks out exactly the three-way block of the tensor (Lean: `mobius_eq_block3`). This resembles the idea of the Tensor Fusion Network in multimodal machine learning (a comparison made from memory; to be verified). The same decomposition can be applied in a nested way when one element is itself split into three sub-elements.
 
 ## 6. Amplification Mechanisms of Tetrahedron Thinking in the Digital Age
 
@@ -543,6 +574,8 @@ Measuring emergent value requires multidimensional frameworks that capture the u
 
    This multi-level approach aligns with what management theorist Robert Kaplan calls a "balanced scorecard" approach but extends it to capture emergent properties.
 
+   **Note (v1.1)**: In the mathematical model, the system-level emergent part can be measured as the three-way synergy $\Sigma$: measure the outcome for each of the eight subsets (none, three singles, three pairs, all three) and combine them by inclusion–exclusion (Definition 2.2 of VSN-004 v1.1). The plain difference from the simple sum of elements also counts pairwise effects and therefore overstates emergence; emergence is $\Sigma \neq 0$ after the pairwise effects are removed (Lean: `synergy_pairwise`, `pairwise_of_synergy_zero`). The volume spanned by given element vectors is largest when they are orthogonal, even with no interaction at all, so it is a measure of diversity, not of emergence; volume represents emergence only when the apex is constructed from $\Sigma$ (Theorem 2.2 of VSN-004 v1.1). How to measure the eight values in practice, and whether the resulting $\Sigma$ captures real emergence, has not been validated.
+
 2. **Dynamic Value Indicators**
    Emergent value changes over time and requires dynamic measurement approaches:
 
@@ -575,6 +608,8 @@ Tetrahedron Thinking can be operationalized through structured workshop formats:
 
    This process draws on design theorist Peter Senge's (1990)[^47] "systems thinking workshops" but adds specific focus on triangular relationships and emergence.
 
+   **Note (v1.1)**: Phase 2 examines pairs only, and pairwise effects alone give $\Sigma = 0$ (Lean: `synergy_pairwise`). To look for emergence, the workshop also needs to ask what happens only when all three elements are present ($\Sigma \neq 0$). Likewise, choosing three elements because they are independent of one another favors diversity, which is not the same as emergence: independent, non-interacting elements can have $\Sigma = 0$.
+
 2. **Tetrahedron Mapping Tools**
    Visual tools for mapping tetrahedral structures:
 
@@ -584,6 +619,8 @@ Tetrahedron Thinking can be operationalized through structured workshop formats:
    - **Emergence Prediction Models**: Frameworks for anticipating emergent properties
 
    These tools operationalize what strategist Roger Martin (2009)[^48] calls "integrative thinking" across multiple dimensions and perspectives.
+
+   **Note (v1.1)**: In the mathematical model, each face of the tetrahedron and its normal involve two-way terms only (a face normal expands into cross products of pairs), so face analysis does not capture three-way interaction; the three-way term is carried by the scalar triple product, i.e. the volume (see 2.4.2 and 2.4.4 of VSN-004 v1.1). "Emergence prediction" should also be read modestly: the construction fixes only the height of the apex from $\Sigma$, not its position.
 
 3. **Tetrahedron Thinking Canvases**
    Practical canvas tools for business and innovation applications:
@@ -631,6 +668,8 @@ The Bidirectional Analysis Framework represents an advanced analytical methodolo
       - Maps role definition and specialization patterns
       - Analyzes how participation in the whole transforms the parts
       - Tracks evolutionary changes in base element characteristics
+
+   **Note (v1.1)**: Downward analysis can be carried out with the Möbius decomposition described in the note at the end of 5.4 (singles + pairs + the three-way part; Lean: `mobius_eq_block3`); the emergent value of upward analysis corresponds to its three-way part $\Sigma$.
 
    Management theorist Henry Mintzberg (1994)[^74] observed that "structure follows strategy," a principle that downward analysis formalizes and extends to all forms of emergence.
 
@@ -700,6 +739,8 @@ The Bidirectional Analysis Framework significantly enhances Tetrahedron Thinking
 
 ## 8. Conclusion and Future Prospects
 
+**Note (v1.1)**: Wording in this chapter such as "universal", "explains emergence" or "theoretical robustness" reflects the earlier version's claims and has not been proven. As of v1.1, what is mathematically established is: (definition) emergence is the three-way synergy $\Sigma \neq 0$; (proven, Lean) pairwise effects alone give $\Sigma = 0$; constructing the apex from $\Sigma$ makes the volume exactly $\Sigma$; raising the apex needs dimension 3 or more. Other theoretical correspondences are interpretations or analogies.
+
 ### 8.1 Theoretical Synthesis
 
 Tetrahedron Thinking represents a powerful synthesis of diverse theoretical perspectives:
@@ -712,14 +753,14 @@ Tetrahedron Thinking represents a powerful synthesis of diverse theoretical pers
 
 2. **Unifying Theoretical Perspectives**
    Tetrahedron Thinking provides a unifying framework for understanding diverse phenomena:
-   - Explains emergence across natural, social, and technological systems
+   - Offers an interpretive lens for emergence across natural, social, and technological systems
    - Connects micro-level interactions with macro-level system properties
    - Bridges reductionist and holistic approaches to complex systems
 
 3. **Theoretical Robustness**
    The framework demonstrates strong theoretical foundations:
    - Supported by multiple independent theoretical traditions
-   - Consistent with empirical findings across disciplines
+   - Intended to be consistent with findings across disciplines (not yet validated empirically)
    - Resilient to shifts in underlying theoretical paradigms
 
 ### 8.2 Practical Implications
@@ -755,10 +796,14 @@ Tetrahedron Thinking opens several promising directions for future research:
    - Computational simulations of emergent value creation
    - Quantitative validation across multiple contexts
 
+   **Note (v1.1)**: A first mathematical model now exists: the synergy $\Sigma$ is computed from the eight subset values (Definition 2.2 of VSN-004 v1.1), and both upward and downward analysis can use the Möbius decomposition (note in 5.4). How to measure the eight values from real data, and whether the measured $\Sigma$ captures real emergence, remain research questions.
+
 2. **Cross-Disciplinary Applications**
    - Applications in biological and ecological systems
    - Extensions to cognitive and neurological processes
    - Applications in computational and artificial intelligence systems
+
+   **Note (v1.1)**: The Gram-determinant volume $\sqrt{\det G}/6$ is defined in any dimension (Lean: `gram_det_nonneg`, `vol_three`), and constructing the apex from $\Sigma$ works in any dimension $n \geq 3$ (Lean: `exists_apex_vol_eq_synergy`). The construction therefore applies mathematically to high-dimensional vectors such as AI embeddings. However, the volume of raw embedding vectors measures diversity, not synergy, and measuring $\Sigma$ from real data has not been validated.
 
 3. **Integration with Related Frameworks**
    - Integration with network theory and analysis
@@ -780,11 +825,11 @@ By focusing on the triangular relationships that generate emergent value, we can
 
 ## 9. Glossary
 
-**Emergence**: The phenomenon where new properties arise from interactions between components that are not present in the individual components themselves.
+**Emergence**: The phenomenon where new properties arise from interactions between components that are not present in the individual components themselves. (v1.1) In the mathematical model of Tetrahedron Thinking, emergence is defined as three-way synergy $\Sigma \neq 0$ (Definition 2.2 of VSN-004 v1.1); $\Sigma = 0$ holds if and only if the value can be written with single and pairwise effects (Lean: `synergy_pairwise`, `pairwise_of_synergy_zero`).
 
 **Tetrahedron**: A polyhedron with four triangular faces, four vertices, and six edges; the simplest three-dimensional shape.
 
-**Tetrahedron Thinking**: A conceptual framework that analyzes how three interacting elements generate a fourth emergent element.
+**Tetrahedron Thinking**: A conceptual framework that analyzes how three interacting elements generate a fourth emergent element. (v1.1) In the mathematical model, the fourth vertex is constructed from the synergy $\Sigma$ (Definition 2.3 of VSN-004 v1.1).
 
 **Complex Adaptive System (CAS)**: A system of interconnected components that change and adapt in response to their environment and each other, exhibiting emergent properties.
 
@@ -818,14 +863,14 @@ By focusing on the triangular relationships that generate emergent value, we can
 
 **Platform Ecosystem**: A business structure where multiple groups interact through a shared technological foundation to create and exchange value.
 
-**Emergent Value**: Value that arises from system interactions rather than from individual components.
+**Emergent Value**: Value that arises from system interactions rather than from individual components. (v1.1) Since the difference from the simple sum also contains pairwise effects, the mathematical model takes the three-way synergy $\Sigma$ (inclusion–exclusion over the eight subsets) as the emergent value.
 
 ## 10. References
 
 [^1]: Euclid. (300 BCE/1956). *The Elements*. Dover Publications.
 [^2]: Maxwell, J. C. (1864). On the calculation of the equilibrium and stiffness of frames. *Philosophical Magazine*, 27(182), 294-299.
 [^3]: Hilbert, D. (1899/1999). *Foundations of Geometry*. Open Court Publishing.
-[^4]: Shinohara, K. (2010). *Geometric Principles of Structural Stability*. Springer Japan.
+[^4]: Shinohara, K. (2010). *Geometric Principles of Structural Stability*. Springer Japan. (to be verified)
 [^5]: Newton, I. (1687). *Philosophiæ Naturalis Principia Mathematica*. Royal Society.
 [^6]: Poincaré, H. (1890/1993). *New Methods of Celestial Mechanics*. American Institute of Physics.
 [^7]: Prigogine, I., & Stengers, I. (1984). *Order Out of Chaos: Man's New Dialogue with Nature*. Bantam Books.
