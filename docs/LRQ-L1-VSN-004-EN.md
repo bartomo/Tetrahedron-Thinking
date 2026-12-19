@@ -1,10 +1,10 @@
 # Vector Representation of Tetrahedron Thinking: Application Extensions through Mathematical Modeling
 
 **Document ID:** LRQ-L1-VSN-004-EN  
-**Version:** 1.1  
+**Version:** 1.1.1  
 **Status:** Draft  
 **Creation Date:** May 2025  
-**Last Updated:** December 2026 (v1.1: revised in light of formal proofs in Lean)  
+**Last Updated:** December 2026 (v1.1: revised in light of formal proofs in Lean; v1.1.1: consistency check across documents)  
 **Document Type:** Vision/Theoretical Research  
 **Confidentiality:** Internal Use Only
 
@@ -14,6 +14,8 @@
 > - Theorem 2.3 (centroid = contribution) is restated as an interpretation.
 > - Calculation errors are corrected (triangle balance in 2.3.2, the normal in 2.4.1, the determinant in 2.4.2, the figures in 6.1 and 6.3, and others).
 > - Claims are marked as "definition", "proven (Lean)" or "interpretation/proposal".
+> - v1.1.1: the opening of 2.4.2 now says that the volume represents Σ only for a vertex constructed by Definition 2.3; the clash of the symbol $\mathcal{E}$ (2.4.2 vs. 2.4.4) was removed; the wording "definitions are proven" was corrected; the figures in 6.2 and 6.3 are marked as hypothetical; statements about prediction now say that they require validation on real data; broken table-of-contents links were fixed.
+> - The English version is an independently written counterpart: sections 2.3.3–2.6 (with their own definition numbering) have no counterpart in the Japanese version.
 
 ## Abstract
 
@@ -23,9 +25,12 @@ This paper proposes a mathematical model that represents "Tetrahedron Thinking" 
 
 1. [Introduction](#1-introduction)
 2. [Basic Structure of Vector Representation](#2-basic-structure-of-vector-representation)
-   1. [Correspondence between Vertices and Vectors](#21-correspondence-between-vertices-and-vectors)
-   2. [Vector Representation of Relationships](#22-vector-representation-of-relationships)
-   3. [Vector Representation of Emergence Mechanisms](#23-vector-representation-of-emergence-mechanisms)
+   1. [Basic Representation Method](#21-basic-representation-method)
+   2. [Correspondence between Vertices and Vectors](#22-correspondence-between-vertices-and-vectors)
+   3. [Vector Representation of Relationships](#23-vector-representation-of-relationships)
+   4. [Vector Representation of Emergence Mechanisms](#24-vector-representation-of-emergence-mechanisms)
+   5. [Vector Representation of Dynamic Relationships](#25-vector-representation-of-dynamic-relationships)
+   6. [Vector Mathematics of Bidirectional Analysis](#26-vector-mathematics-of-bidirectional-analysis)
 3. [Mathematical Properties of Vector Representation](#3-mathematical-properties-of-vector-representation)
    1. [Geometric Interpretation](#31-geometric-interpretation)
    2. [Representation as a Dynamical System](#32-representation-as-a-dynamical-system)
@@ -37,21 +42,22 @@ This paper proposes a mathematical model that represents "Tetrahedron Thinking" 
    1. [Application to Optimization Problems](#41-application-to-optimization-problems)
    2. [Integration with Machine Learning](#42-integration-with-machine-learning)
    3. [Simulation and Prediction](#43-simulation-and-prediction)
-   4. [Application Expansion to Different Fields](#44-application-expansion-to-different-fields)
-   5. [Vector Dynamics of "People, Objects, Money"](#45-vector-dynamics-of-people-objects-money)
-   6. [Vector Analysis of Emergence through Three-Point Circulation](#46-vector-analysis-of-emergence-through-three-point-circulation)
-   7. [Vector Analysis of Lower Structures](#47-vector-analysis-of-lower-structures)
+   4. [Expansion of Applications to Different Fields & Machine Learning Integration](#44-expansion-of-applications-to-different-fields--machine-learning-integration)
+   5. [Vector Dynamics of "People, Goods, Money"](#45-vector-dynamics-of-people-goods-money)
+   6. [Vector Analysis of Emergence by Three-Point Circulation](#46-vector-analysis-of-emergence-by-three-point-circulation)
+   7. [Vector Analysis of Substructures](#47-vector-analysis-of-substructures)
 5. [Extension to Higher Dimensions](#5-extension-to-higher-dimensions)
-   1. [Generalization to Polyhedra](#51-generalization-to-polyhedra)
-   2. [Multiple Levels of Emergence](#52-multiple-levels-of-emergence)
-   3. [Representation in Multidimensional Data Spaces](#53-representation-in-multidimensional-data-spaces)
+   1. [n-Simplex](#51-n-simplex)
+   2. [Geometric Properties in Higher Dimensions](#52-geometric-properties-in-higher-dimensions)
+   3. [Parameterization for Higher-Dimensional Representation](#53-parameterization-for-higher-dimensional-representation)
+   4. [Advantages of Higher-Dimensional Representation](#54-advantages-of-higher-dimensional-representation)
 6. [Practical Application Examples](#6-practical-application-examples)
    1. [Business Model Optimization](#61-business-model-optimization)
    2. [Innovation Process Design](#62-innovation-process-design)
    3. [Social System Analysis](#63-social-system-analysis)
-7. [Conclusion: New Horizons Enabled by Vector Representation](#7-conclusion-new-horizons-enabled-by-vector-representation)
-8. [Glossary](#8-glossary)
-9. [References](#9-references)
+7. [Conclusion: New Horizons Brought by Vector Representation](#7-conclusion-new-horizons-brought-by-vector-representation)
+8. [Glossary](#glossary)
+9. [References](#references)
 
 ---
 
@@ -85,7 +91,7 @@ Vector algebra is a powerful mathematical language for precisely describing and 
 
 1. **Precise Formulation**: Eliminates ambiguity and enables description based on clear mathematical definitions
 2. **Quantitative Analysis**: Enables numerical measurement and evaluation of the intensity and directionality of emergent phenomena
-3. **Predictive Capability**: Enables construction of models to predict future behaviors and emergent properties of systems
+3. **Predictive Capability**: Enables construction of models to predict future behaviors and emergent properties of systems (a proposal; predictive validity requires validation on real data, v1.1.1)
 4. **Engineering Applications**: Enables development of methodologies for intentionally designing and controlling emergent phenomena
 5. **Theoretical Integration**: Promotes integration with existing mathematical sciences such as complex systems science, topological geometry, and information theory
 
@@ -298,7 +304,7 @@ These calculations use the vertex coordinates in the standard representation ( $
 
 #### 2.4.2 Volume and Emergence Intensity
 
-The volume of the tetrahedron is an important indicator representing the "total amount" or "intensity" of emergent properties. The volume of a tetrahedron with four vertices $\vec{v}\_1$, $\vec{v}\_2$, $\vec{v}\_3$, $\vec{v}\_4$ can be calculated using the following determinant:
+The volume of the tetrahedron represents the intensity of emergence (the three-way synergy $\Sigma$) only when the vertex is constructed by Definition 2.3 below; the volume of given vertices measures the diversity or independence of the elements (see the note below; this qualification was added in v1.1.1). The volume of a tetrahedron with four vertices $\vec{v}\_1$, $\vec{v}\_2$, $\vec{v}\_3$, $\vec{v}\_4$ can be calculated using the following determinant:
 
 $$ V = \frac{1}{6} \left| \det \begin{pmatrix} 
 x\_1 & y\_1 & z\_1 & 1 \\
@@ -339,7 +345,7 @@ Except for the last sentence about two dimensions (an elementary fact), these st
 
 **Interpretation**: The volume does not *measure* emergence; it *represents* the emergence $\Sigma$. The emergent vertex $\vec{v}\_4$ is not an input but a point constructed from $\Sigma$. $\Sigma$ fixes only the height of the vertex (its component orthogonal to the base), not its position within the base plane. $\Sigma < 0$ (three-way cancellation) is represented by a vertex on the opposite side of the base.
 
-The emergence intensity is taken to be $\mathcal{E} = \Sigma$. The volume is zero when the vertices are coplanar or collinear (Lean: `gram_det_zero_of_dep`, `triple_self`). This means "if the vertex built by Definition 2.3 has zero volume, then $\Sigma = 0$"; given element vectors that happen to be coplanar can still have $\Sigma \neq 0$.
+The emergence intensity is taken to be $\Sigma$ itself (v1.1.1: the symbol $\mathcal{E}$ used here in earlier versions was dropped, because it clashes with the emergence operator $\mathcal{E}$ of 2.4.4). The volume is zero when the vertices are coplanar or collinear (Lean: `gram_det_zero_of_dep`, `triple_self`). This means "if the vertex built by Definition 2.3 has zero volume, then $\Sigma = 0$"; given element vectors that happen to be coplanar can still have $\Sigma \neq 0$.
 
 #### 2.4.3 Centroid and Center of Emergence
 
@@ -396,7 +402,7 @@ Important properties of the emergence operator $\mathcal{E}$ include non-lineari
 
 Property 2 is therefore better stated as "$\Sigma \neq 0$" (Definition 2.2) than as "the whole is not the sum of its parts", which would also count pairwise effects as emergence. The operator itself is a modeling proposal and is not proven.
 
-These mathematical concepts and theorems allow the basic structure of Tetrahedron Thinking to be formulated in the language of vector algebra. Of these, Definitions 2.2–2.3 and Theorem 2.2 are formally proven and give a foundation for quantitative analysis of emergence. Applications to prediction require validation on real data.
+These mathematical concepts and theorems allow the basic structure of Tetrahedron Thinking to be formulated in the language of vector algebra. Of these, Theorem 2.2 is formally proven (Definitions 2.2–2.3 are its premises; wording corrected in v1.1.1) and gives a foundation for quantitative analysis of emergence. Applications to prediction require validation on real data.
 
 ### 2.5 Vector Representation of Dynamic Relationships
 
@@ -801,7 +807,7 @@ Vector representation enables simulation and prediction of the dynamic behavior 
     *   Predicting future states based on current conditions.
     *   Testing interventions before implementing them in the real system.
 
-These simulation and prediction capabilities transform Tetrahedron Thinking from a descriptive framework to a normative one, enabling proactive design and management of emergent systems.
+These simulation and prediction capabilities transform Tetrahedron Thinking from a descriptive framework to a normative one, enabling proactive design and management of emergent systems. The methods listed here are proposals, however; their predictive validity requires validation on real data (v1.1.1).
 
 ### 4.4 Expansion of Applications to Different Fields & Machine Learning Integration
 
@@ -1001,7 +1007,7 @@ $$\frac{\delta E}{\delta \vec{\phi}} = 0 \quad \text{and} \quad \det\left(\frac{
 
 #### 4.6.4 Quantitative Indicators of Emergence
 
-The strength $\mathcal{E}$ of emergence due to three-point circulation can be quantified by the following information-theoretic measure:
+The strength $\mathcal{E}$ of emergence due to three-point circulation can be quantified by the following information-theoretic measure (v1.1.1: $\mathcal{E}$ here is a scalar used only in this section, distinct from the emergence operator of 2.4.4):
 
 $$\mathcal{E} = I(A;B;C) - [I(A;B) + I(B;C) + I(C;A)] + [H(A) + H(B) + H(C)]$$
 
@@ -1243,6 +1249,8 @@ The vector representation of Tetrahedron Thinking provides a structured approach
 
     Analysis of the tetrahedron structure reveals that weak market validation (low second component of $\vec{v}\_2$) is the primary constraint on the innovation's potential.
 
+    **Note (v1.1.1)**: This case study is a hypothetical illustration; its figures (including the 35% and 67% in item 3 below) are not based on data. Moreover, as revised in 2.4.2, the emergent vertex $\vec{v}\_4$ should not be given as an input but constructed from the synergy $\Sigma$ by Definition 2.3.
+
 3.  **Process Optimization through Simulation**:
 
     Agent-based simulation of the innovation process identifies:
@@ -1250,7 +1258,7 @@ The vector representation of Tetrahedron Thinking provides a structured approach
     *   Critical timing for transitioning from exploration to exploitation phases.
     *   Key thresholds for Go/No-Go decision points.
 
-    Simulation predicts that front-loading market validation activities increases the probability of innovation success from 35% to 67%.
+    Simulation predicts that front-loading market validation activities increases the probability of innovation success from 35% to 67% (hypothetical figures; see the note in item 2).
 
 4.  **Integration with Stage-Gate Process**:
 
@@ -1297,6 +1305,8 @@ The vector representation of Tetrahedron Thinking offers a powerful approach to 
 
     **Note (v1.1)**: This paper treats edge length as "relationship strength" in 2.3.2 but as "distance" or "gap" in 3.1. Read as distance, a short edge is a close (strong) tie, not a weak link. Whether edge length means strength or distance has to be fixed for each application.
 
+    **Note (v1.1.1)**: This case study is a hypothetical illustration; its figures (including the 35% in item 3 below) are not based on data. Moreover, the emergent vertex $\vec{v}\_4$ should not be given as an input but constructed from the synergy $\Sigma$ by Definition 2.3.
+
     Vector analysis reveals that the relationship between community actors and the institutional framework ($\vec{e}\_{12}$) is the weakest link, limiting the system's emergent outcomes.
 
 3.  **Intervention Design using System Dynamics**:
@@ -1306,7 +1316,7 @@ The vector representation of Tetrahedron Thinking offers a powerful approach to 
     *   Feedback loops that amplify or dampen policy effects.
     *   Time delays between interventions and observable outcomes.
 
-    Simulation predicts that participatory policy design improves emergent social outcomes by 35% compared to traditional top-down approaches.
+    Simulation predicts that participatory policy design improves emergent social outcomes by 35% compared to traditional top-down approaches (hypothetical figure; see the note in item 2).
 
 4.  **Stakeholder Analysis and Engagement**:
 
@@ -1460,7 +1470,7 @@ The main theoretical contributions of this research are as follows:
 1.  **Building a Mathematical Foundation**: Proposed a mathematical representation using vector algebra for the conceptual framework of Tetrahedron Thinking, and formally proved its core (the definition of three-way synergy and its representation as a volume) in Lean 4 [1][2]. This enables a quantitative, mathematical approach to analyzing emergent phenomena, which were previously qualitative and conceptual.
 2.  **Formalization of Emergence Mechanism**: Formalized the mechanism of generating emergent value from the interaction of three elements from the perspective of vector operations [7][15]. In particular, three-way emergence is captured as the synergy Σ defined by inclusion–exclusion, and represented as the height of the tetrahedron, the component beyond the base (revised in v1.1; earlier versions mentioned wedge products, which do not appear in the text).
 3.  **Connection with Complex Systems Theory**: Connected Tetrahedron Thinking with existing complex systems theories such as complex adaptive systems [7], network theory [9][18], and nonlinear dynamics [8] through vector representation, strengthening the interdisciplinary theoretical foundation.
-4.  **Development of Analysis and Design Tools**: Provided a mathematical toolset for maximizing, optimizing, and predicting emergent value, bridging the gap to practical applications [14][16].
+4.  **Development of Analysis and Design Tools**: Proposed a mathematical toolset for maximizing, optimizing, and predicting emergent value, as a bridge to practical applications [14][16] (v1.1.1: applications to prediction require validation on real data).
 
 These contributions have evolved Tetrahedron Thinking from a mere conceptual framework to an analysis and design paradigm with a more rigorous theoretical foundation, bringing significant advancements in both the scientific understanding and practical application of complex emergent phenomena [11][20].
 
@@ -1469,7 +1479,7 @@ These contributions have evolved Tetrahedron Thinking from a mere conceptual fra
 The vector representation presented in this study significantly expands the applicability of Tetrahedron Thinking, opening new horizons for research and application:
 
 1.  **Promotion of Interdisciplinary Research**: Facilitates interdisciplinary research by providing a formal language shared by researchers in diverse fields such as mathematics, physics, complex systems science, cognitive science, and organizational theory.
-2.  **Potential for Computational Simulation**: Enables simulation and prediction of complex emergent phenomena through the development of computational models based on vector representation.
+2.  **Potential for Computational Simulation**: Opens a way to simulate and predict complex emergent phenomena through the development of computational models based on vector representation (predictive validity requires validation on real data, v1.1.1).
 3.  **Integration with Artificial Intelligence**: The vector representation of Tetrahedron Thinking can also be applied as a design principle for new types of artificial intelligence architectures with emergent intelligence.
 4.  **Integration of Qualitative and Quantitative Research**: The vector representation is expected to lead to the development of new research methodologies that bridge qualitative, conceptual research approaches and quantitative, mathematical approaches.
 5.  **Addressing Social and Technological Complexity**: Offers a structured analysis and resolution approach for the complex challenges facing modern society.

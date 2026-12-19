@@ -4,14 +4,14 @@
 
 > Abstract: Tetrahedron Thinking is a conceptual and mathematical framework for how three interacting elements give rise to a fourth, emergent value. Emergence is defined as a non-zero three-way synergy (Σ ≠ 0, computed by inclusion–exclusion over all combinations of the three elements), and Σ is represented as the volume of a tetrahedron by a construction that is formally proven in Lean ([`lean/`](lean/README.md)). Building on systems thinking and complexity science, this work introduces a vector representation for quantitative analysis and outlines applications across business, innovation, and social systems. See citation below.
 
-*Note (v1.1, December 2026): the documents have been revised in light of the Lean proofs; each revised point is marked "注（v1.1）" / "Note (v1.1)" in the documents.*
+*Note (v1.1, December 2026): the documents have been revised in light of the Lean proofs; each revised point is marked "注（v1.1）" / "Note (v1.1)" in the documents. v1.1.1: citations in VSN-003 and VSN-004-SUPP were checked against the original sources, and the documents were checked for consistency with one another; the references in VSN-002 and VSN-004 have not yet been checked.*
 
 ## Formal Proofs
 
 The mathematical core is formally proven in Lean 4 + Mathlib, with no `sorry` and only standard axioms. See [`lean/README.md`](lean/README.md) and Section 2.4.2 of the vector representation paper ([JA](docs/LRQ-L1-VSN-004-JA.md#242-体積と創発強度) / [EN](docs/LRQ-L1-VSN-004-EN.md#242-volume-and-emergence-intensity)).
 
 - **Definition**: the three-way synergy Σ = f(BCD) − f(BC) − f(BD) − f(CD) + f(B) + f(C) + f(D) − f(∅). Σ = 0 exactly when the value is a sum of single and pairwise effects, so emergence is defined as Σ ≠ 0.
-- **Construction (proven)**: for a non-degenerate base, choosing the apex height from Σ makes the tetrahedron volume exactly Σ; in any dimension n ≥ 3 such an apex exists for every Σ ≥ 0 (`exists_apex_vol_eq_synergy`). This fails in two dimensions.
+- **Construction (proven)**: for a non-degenerate base, choosing the apex height from Σ makes the tetrahedron volume exactly Σ; in any dimension n ≥ 3 such an apex exists for every Σ ≥ 0 (`exists_apex_vol_eq_synergy`). This fails in two dimensions, where no direction orthogonal to the base exists (an elementary fact, not formalized in Lean).
 - **Interpretation**: the volume *represents* Σ; it does not *measure* emergence. The volume of given element vectors measures diversity/independence. Measuring Σ from real data has not been validated.
 
 ## Overview
@@ -63,7 +63,7 @@ The framework is based on the geometric structure of a tetrahedron (三角錐; a
 - Vertex C: Providers (Information Providers)
 - Vertex D: Technology Platform
 
-The B-C-D triangle forms the base plane ("Ecosystem Foundation Plane"), representing the three core elements. The lines toward vertex A (AB, AC, AD) show emergent relationships through which emergent value is generated from the three base elements.
+The B-C-D triangle forms the base plane ("Ecosystem Foundation Plane"), representing the three core elements. The lines toward vertex A (AB, AC, AD) can be read as emergent relationships through which emergent value is generated from the three base elements.
 
 Mathematically, vertex A is not given in advance (that would make "A emerges" circular): it is constructed from the three base elements and the synergy Σ, which fixes only its height above the base, not its position within the base plane. The edges AB, AC, AD and the side faces have no proven mathematical counterpart; reading them as emergent relationships is an interpretation.
 
@@ -82,7 +82,7 @@ Tetrahedron Thinking integrates several established philosophical and academic c
 
 ### Design Principles
 
-1. **Balance**: All elements must develop harmoniously (mathematically: non-degeneracy, i.e. no element is zero and no elements overlap; see Note (v1.1) in 4.1 of VSN-002)
+1. **Balance**: All elements must develop harmoniously (mathematically: non-degeneracy, i.e. the base triangle is not degenerate, which the construction assumes, and, for a trilinear value, no element is zero, since a zero element gives Σ = 0; see the note in 4.1 of VSN-002)
 2. **Mutual Reinforcement**: Relationships should form positive feedback loops
 3. **Emergence Recognition**: Focus on emergent value rather than individual component optimization
 4. **Perspective Shifting**: Problem-solving approach from multiple dimensions
@@ -95,7 +95,7 @@ Tetrahedron Thinking integrates several established philosophical and academic c
 - **Intervention Prioritization**: Determine highest-leverage improvement points
 - **Communication Enhancement**: Facilitate discussions about complex relationships
 - **Gap Analysis**: Identify weak connections or undeveloped relationships
-- **Impact Assessment**: Predict effects of changes on different stakeholder groups
+- **Impact Assessment**: Anticipate effects of changes on different stakeholder groups (a proposal; predictions require validation on real data)
 - **Risk Management**: Evaluate system vulnerabilities and potential failure points
 
 ## Mathematical Formalization
@@ -121,7 +121,7 @@ Tetrahedron Thinking serves as a meta-framework for sustainable value creation i
   title        = {Tetrahedron Thinking: A Conceptual and Mathematical Framework for Emergence},
   year         = {2025},
   howpublished = {GitHub repository},
-  note         = {Version 1.1.1},
+  note         = {Version 1.1.1, revised 2026},
   url          = {https://github.com/bartomo/Tetrahedron-Thinking}
 }
 ```
