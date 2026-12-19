@@ -1,16 +1,23 @@
 # Vector Representation of Tetrahedron Thinking: Application Extensions through Mathematical Modeling
 
 **Document ID:** LRQ-L1-VSN-004-EN  
-**Version:** 1.0  
+**Version:** 1.1  
 **Status:** Draft  
 **Creation Date:** May 2025  
-**Last Updated:** May 2025  
+**Last Updated:** December 2026 (v1.1: revised in light of formal proofs in Lean)  
 **Document Type:** Vision/Theoretical Research  
 **Confidentiality:** Internal Use Only
 
+> **About the v1.1 revision (December 2026)**
+> Part of the core mathematics of this paper has been formally proven in Lean 4 + Mathlib (see the `lean/` folder of this repository). Accordingly:
+> - Theorem 2.2 ("volume = emergence intensity") is replaced by a definition of the synergy Σ (Definition 2.2) and a construction of the emergent vertex from Σ (Definition 2.3, Theorem 2.2). The volume of given vertices measures diversity/independence, not emergence itself.
+> - Theorem 2.3 (centroid = contribution) is restated as an interpretation.
+> - Calculation errors are corrected (triangle balance in 2.3.2, the normal in 2.4.1, the determinant in 2.4.2, the figures in 6.1 and 6.3, and others).
+> - Claims are marked as "definition", "proven (Lean)" or "interpretation/proposal".
+
 ## Abstract
 
-This paper proposes a mathematical model that represents "Tetrahedron Thinking" [11] using vector algebra [1][2]. Through this vector representation, Tetrahedron Thinking evolves from a qualitative conceptual model to a quantitative analytical tool, opening new pathways for predicting and controlling the dynamic behavior of complex systems [17] and emergent phenomena [7][15]. The paper explores mathematical properties and practical applications across diverse domains while considering possibilities for extension to higher dimensions [12]. The formalization of Tetrahedron Thinking through vector representation provides a powerful framework that combines philosophical insight with mathematical rigor, creating a foundation for understanding, designing, and controlling complex emergent phenomena.
+This paper proposes a mathematical model that represents "Tetrahedron Thinking" [11] using vector algebra [1][2]. Through this vector representation, Tetrahedron Thinking moves from a qualitative conceptual model toward a quantitative analytical framework, opening a way to treat the dynamic behavior of complex systems [17] and emergent phenomena [7][15] mathematically. The core of the framework, a definition of three-way synergy Σ and a construction that represents Σ as the volume of the tetrahedron, has been formally proven in Lean 4 (v1.1). Applications to prediction and control remain future work that requires validation on real data. The paper explores mathematical properties and practical applications across diverse domains while considering possibilities for extension to higher dimensions [12]. The formalization of Tetrahedron Thinking through vector representation provides a powerful framework that combines philosophical insight with mathematical rigor, creating a foundation for understanding, designing, and controlling complex emergent phenomena.
 
 ## Table of Contents
 
@@ -172,6 +179,8 @@ To connect the mathematical representation with real-world concepts, specific me
 - $\vec{v}\_3$: Technology Platform (technical foundation enabling interaction)
 - $\vec{v}\_4$: Pull-type Information Economy (new paradigm emerging as emergent value)
 
+**Note (v1.1)**: If the emergent vertex $\vec{v}\_4$ is given as an input from the start, saying that "$\vec{v}\_4$ emerges" is circular. In the revised version, $\vec{v}\_4$ is constructed from the three base elements and the synergy Σ (Definition 2.3 in 2.4.2).
+
 **Important Assumption**: The coordinate values of each vertex can be interpreted as parameters representing the "intensity" or "influence" of the corresponding element. For example, in vector $\vec{v}\_1 = (a, 0, 0)$, $a > 1$ indicates above-standard influence of the information provider, while $0 < a < 1$ indicates below-standard influence.
 
 ### 2.3 Vector Representation of Relationships
@@ -212,12 +221,14 @@ Quantitative indicators derived from edge vectors provide powerful tools for ana
 3.  **Coherence**: The cosine of the angle between relationship vectors, ranging from -1 (perfectly opposing) to 1 (perfectly aligned):
     $Coh\_{ij,kl} = \frac{\vec{e}\_{ij} \cdot \vec{e}\_{kl}}{|\vec{e}\_{ij}||\vec{e}\_{kl}|}$
 
-4.  **Triangle Balance**: An indicator measuring the symmetry of relationships among three vertices:
-    $Bal\_{ijk} = 1 - \frac{|\vec{e}\_{ij} + \vec{e}\_{jk} + \vec{e}\_{ki}|}{|\vec{e}\_{ij}| + |\vec{e}\_{jk}| + |\vec{e}\_{ki}|}$
+4.  **Triangle Balance**: An indicator measuring the symmetry of relationships among three vertices (corrected in v1.1):
+    $Bal\_{ijk} = \frac{4\sqrt{3}\,A\_{ijk}}{|\vec{e}\_{ij}|^2 + |\vec{e}\_{jk}|^2 + |\vec{e}\_{ki}|^2}$
 
-    This value ranges from 0 (perfectly imbalanced) to 1 (perfectly balanced). If $Bal\_{ijk} = 1$, the three relationship vectors form a closed triangle.
+    Here $A\_{ijk}$ is the area of triangle $ijk$ (Definition 2.5). By Weitzenböck's inequality this value lies in $(0, 1]$ and equals 1 exactly when the triangle is equilateral.
 
-**Theorem 2.1**: In the standard representation of a tetrahedron, if all edge lengths are equal, the tetrahedron is regular, and all triangle balance indicators are 1. This state can be interpreted as perfect balance in relationships.
+    **Note (v1.1)**: The earlier indicator $1 - |\vec{e}\_{ij} + \vec{e}\_{jk} + \vec{e}\_{ki}| / (\ldots)$ always equals 1, because the numerator is always zero by Proposition 2.3, so it carried no information and has been replaced.
+
+**Theorem 2.1 (corrected in v1.1)**: A tetrahedron whose edges all have equal length is regular, and the triangle balance indicators of all four faces equal 1. This state can be interpreted as perfect balance in relationships. Note that the standard representation has edges of lengths 1 and $\sqrt{2}$, so it is not regular.
 
 #### 2.3.3 Vector Representation of Three-way Relationships
 
@@ -245,10 +256,12 @@ where $\alpha\_i$ are weights representing the contribution of each base element
 $$\vec{E}\_{\text{non-linear}} = \beta\_1(\vec{v}\_2 \times \vec{v}\_3) + \beta\_2(\vec{v}\_3 \times \vec{v}\_1) + \beta\_3(\vec{v}\_1 \times \vec{v}\_2)$$
 where $\beta\_i$ are weights for each pairwise interaction.
 
+**Note (v1.1)**: Every term of this operator involves only two elements. Under the inclusion–exclusion of Definition 2.2, a quantity made of pairwise terms only has zero synergy, so this operator does not represent three-way emergence. The three-way term is carried by the scalar triple product (volume), see 2.4.2 and 2.4.4.
+
 **Definition 2.8 (Centroid Emergence)**: The simplest case where emergence is represented by the centroid of the tetrahedron: 
 $$\vec{c} = \frac{1}{4}(\vec{v}\_1 + \vec{v}\_2 + \vec{v}\_3 + \vec{v}\_4)$$
 
-In the standard configuration, this gives $\vec{c} = (\frac{1}{4}, \frac{1}{4}, \frac{1}{4})$, representing a balanced emergence from all vertices.
+In the standard configuration, this gives $\vec{c} = (\frac{1}{4}, \frac{1}{4}, \frac{1}{4})$, representing a balanced emergence from all vertices. (v1.1: this is an interpretation; see the note in 2.4.3.)
 
 ### 2.4 Vector Representation of Emergence Mechanisms
 
@@ -276,49 +289,57 @@ Using the standard representation, the normal vectors of the four faces can be c
 
 $$ \vec{n}\_{123} = \vec{e}\_{12} \times \vec{e}\_{13} = ((-1,1,0) \times (-1,0,1)) = (1,1,1) $$
 $$ \vec{n}\_{124} = \vec{e}\_{12} \times \vec{e}\_{14} = ((-1,1,0) \times (-1,0,0)) = (0,0,1) $$
-$$ \vec{n}\_{134} = \vec{e}\_{13} \times \vec{e}\_{14} = ((-1,0,1) \times (-1,0,0)) = (0,1,0) $$
+$$ \vec{n}\_{134} = \vec{e}\_{13} \times \vec{e}\_{14} = ((-1,0,1) \times (-1,0,0)) = (0,-1,0) $$
 $$ \vec{n}\_{234} = \vec{e}\_{23} \times \vec{e}\_{24} = ((0,-1,1) \times (0,-1,0)) = (1,0,0) $$
 
 These calculations use the vertex coordinates in the standard representation ( $\vec{v}\_1 = (1,0,0)$, $\vec{v}\_2 = (0,1,0)$, $\vec{v}\_3 = (0,0,1)$, $\vec{v}\_4 = (0,0,0)$ ). The resulting normal vectors indicate which coordinate axis direction each face is "pointing" towards.
+
+**Note (v1.1)**: Earlier versions gave $\vec{n}\_{134} = (0,1,0)$; the correct value is $(0,-1,0)$. With this definition, $\vec{n}\_{123}$ and $\vec{n}\_{134}$ point outward and $\vec{n}\_{124}$ and $\vec{n}\_{234}$ point inward. To use outward normals throughout (as in Proposition 2.4 of 2.3.3), flip the sign of the latter two.
 
 #### 2.4.2 Volume and Emergence Intensity
 
 The volume of the tetrahedron is an important indicator representing the "total amount" or "intensity" of emergent properties. The volume of a tetrahedron with four vertices $\vec{v}\_1$, $\vec{v}\_2$, $\vec{v}\_3$, $\vec{v}\_4$ can be calculated using the following determinant:
 
 $$ V = \frac{1}{6} \left| \det \begin{pmatrix} 
-\vec{v}\_1^T \\
-\vec{v}\_2^T \\
-\vec{v}\_3^T \\
-\vec{v}\_4^T
-\end{pmatrix} \right| = \frac{1}{6} \left| \det \begin{pmatrix} 
 x\_1 & y\_1 & z\_1 & 1 \\
 x\_2 & y\_2 & z\_2 & 1 \\
 x\_3 & y\_3 & z\_3 & 1 \\
 x\_4 & y\_4 & z\_4 & 1
 \end{pmatrix} \right| $$
 
-This formula is based on the geometric fact that the volume of a tetrahedron is one-sixth the absolute value of the determinant of its basis. Here, each row represents the coordinates of each vertex, and the final column of 1s enables representation in homogeneous coordinates.
+This formula is based on the geometric fact that the volume of a tetrahedron is one-sixth the absolute value of the determinant of its basis. Here, each row represents the coordinates of each vertex, and the final column of 1s enables representation in homogeneous coordinates. (v1.1: the earlier form with the four vertex vectors stacked as rows was removed, because that matrix is 4×3 and has no determinant.)
 
 Alternatively, using three edge vectors and the scalar triple product:
 
 $$ V = \frac{1}{6} |(\vec{v}\_2 - \vec{v}\_1) \cdot ((\vec{v}\_3 - \vec{v}\_1) \times (\vec{v}\_4 - \vec{v}\_1))| = \frac{1}{6} |\vec{e}\_{12} \cdot (\vec{e}\_{13} \times \vec{e}\_{14})| $$
 
-This equation is based on the fact that the volume of the parallelepiped formed by the three vectors $\vec{e}\_{12}$, $\vec{e}\_{13}$, $\vec{e}\_{14}$ is $|\vec{e}\_{12} \cdot (\vec{e}\_{13} \times \vec{e}\_{14})|$, and the volume of the tetrahedron is one-sixth of that. The scalar triple product $\vec{a} \cdot (\vec{b} \times \vec{c})$ represents the signed volume of the parallelepiped defined by the three vectors.
+This equation is based on the fact that the volume of the parallelepiped formed by the three vectors $\vec{e}\_{12}$, $\vec{e}\_{13}$, $\vec{e}\_{14}$ is $|\vec{e}\_{12} \cdot (\vec{e}\_{13} \times \vec{e}\_{14})|$, and the volume of the tetrahedron is one-sixth of that. The scalar triple product $\vec{a} \cdot (\vec{b} \times \vec{c})$ represents the signed volume of the parallelepiped defined by the three vectors. It equals the determinant, and also the contraction of the three vectors with the antisymmetric third-order tensor (the Levi-Civita symbol), $\varepsilon\_{ijk} a\_i b\_j c\_k$ (Lean: `triple_eq_det_eq_eps`).
 
 In the standard representation, the volume is easily calculated:
 
-$$ V = \frac{1}{6} |(-1,1,0) \cdot ((-1,0,1) \times (-1,0,0))| = \frac{1}{6} |(-1,1,0) \cdot (0,1,0)| = \frac{1}{6} \cdot 1 = \frac{1}{6} $$
+$$ V = \frac{1}{6} |(-1,1,0) \cdot ((-1,0,1) \times (-1,0,0))| = \frac{1}{6} |(-1,1,0) \cdot (0,-1,0)| = \frac{1}{6} \cdot |-1| = \frac{1}{6} $$
 
-**Theorem 2.2 (Emergence Intensity)**: 
-If the magnitude of vertex vectors represents the "influence" of the vertices, the volume $V$ of the tetrahedron can be interpreted as a quantitative measure of the "emergence intensity" arising from that influence. A larger volume indicates stronger emergent effects.
+**Note (revised in v1.1)**: Earlier versions stated a "Theorem 2.2 (Emergence Intensity)" that treated the volume as a measure of emergence intensity. That was an interpretation rather than a theorem, and it conflicts with emergence in the following way. The volume of given edge vectors is largest when the vectors are mutually orthogonal, that is, when the elements are independent. The volume can be large even when there is no interaction at all. The volume of given vertices therefore measures the diversity or independence of the elements, not emergence itself. In the revised version, emergence is defined by the synergy Σ, and the volume is constructed so that it represents Σ geometrically.
 
-Proof and Interpretation: The volume of the tetrahedron depends on both the magnitude and relative orientation of the vertex vectors. The volume is maximized when the vertex vectors are mutually orthogonal (i.e., when each element is independent). Conversely, when the vertices lie on the same plane or on a single line, the volume becomes zero (i.e., no emergence occurs). Mathematically, the volume represents the "diverse volume" of the vertices, serving as a spatial measure of the potential for emergence.
+**Definition 2.2 (Three-way synergy)**: Let $B, C, D$ be the three base elements and $f(S)$ the value of each subset $S$ (eight subsets, including the empty set). The three-way synergy is defined by inclusion–exclusion (Möbius inversion):
 
-The emergence intensity $\mathcal{E}$ can be formulated as:
+$$ \Sigma = f(BCD) - f(BC) - f(BD) - f(CD) + f(B) + f(C) + f(D) - f(\emptyset) $$
 
-$$ \mathcal{E} = \kappa V = \frac{\kappa}{6} |\vec{e}\_{12} \cdot (\vec{e}\_{13} \times \vec{e}\_{14})| $$
+If the value is a sum of single-element effects and pairwise effects, then $\Sigma = 0$; conversely, $\Sigma = 0$ means the value is determined by single and pairwise effects alone. Adding a three-way term $t$ gives $\Sigma = t$ (Lean: `synergy_pairwise`, `pairwise_of_synergy_zero`, `synergy_eq_triple`). **Emergence is defined as $\Sigma \neq 0$.**
 
-Here, $\kappa$ is a proportionality constant dependent on the system's characteristics. This aligns with the intuition that emergence is proportional to the "twist" or non-coplanarity among the three interaction vectors.
+**Definition 2.3 (Construction of the emergent vertex)**: When the base triangle $\vec{v}\_1, \vec{v}\_2, \vec{v}\_3$ is non-degenerate ($\vec{n}\_{123} = \vec{e}\_{12} \times \vec{e}\_{13} \neq \vec{0}$), place the emergent vertex at
+
+$$ \vec{v}\_4 = \vec{v}\_1 + s\,\vec{e}\_{12} + t\,\vec{e}\_{13} + h\,\vec{n}\_{123}, \qquad h = \frac{6\Sigma}{|\vec{n}\_{123}|^2} $$
+
+where $s, t$ (the position within the base plane) are arbitrary.
+
+**Theorem 2.2 (Volume = synergy, v1.1)**: For the vertex of Definition 2.3, the signed volume $\frac{1}{6}\,\vec{e}\_{14} \cdot \vec{n}\_{123}$ equals $\Sigma$ exactly, independently of $s, t$; in particular $V = \Sigma$ when $\Sigma \geq 0$. Moreover, in any dimension $n \geq 3$, defining the volume as $V = \sqrt{\det G}/6$ ($G$ the Gram matrix of inner products of the three edge vectors), for a non-degenerate base and any $\Sigma \geq 0$ there exists a vertex whose volume is exactly $\Sigma$. This fails for $n = 2$, where no direction orthogonal to the base exists.
+
+These statements are formally proven in Lean 4 + Mathlib (`lean/` folder; theorems `signedVol_eq_synergy`, `vol_eq_synergy`, `exists_apex_vol_eq_synergy`, `exists_orth`).
+
+**Interpretation**: The volume does not *measure* emergence; it *represents* the emergence $\Sigma$. The emergent vertex $\vec{v}\_4$ is not an input but a point constructed from $\Sigma$. $\Sigma$ fixes only the height of the vertex (its component orthogonal to the base), not its position within the base plane. $\Sigma < 0$ (three-way cancellation) is represented by a vertex on the opposite side of the base.
+
+The emergence intensity is taken to be $\mathcal{E} = \Sigma$. The volume is zero when the vertices are coplanar or collinear (Lean: `gram_det_zero_of_dep`, `triple_self`). This means "if the vertex built by Definition 2.3 has zero volume, then $\Sigma = 0$"; given element vectors that happen to be coplanar can still have $\Sigma \neq 0$.
 
 #### 2.4.3 Centroid and Center of Emergence
 
@@ -332,7 +353,7 @@ In the standard representation:
 
 $$ \vec{c} = \frac{1}{4} ((1,0,0) + (0,1,0) + (0,0,1) + (0,0,0)) = \left(\frac{1}{4}, \frac{1}{4}, \frac{1}{4}\right) $$
 
-**Theorem 2.3 (Center of Emergence)**:
+**Interpretation 2.3 (Center of Emergence; changed from a theorem to an interpretation in v1.1)**:
 The coordinates of the centroid represent the relative contribution or influence that each vertex (element) has on the emergent property. The closer the centroid is to a particular vertex, the greater that element's contribution to emergence.
 
 Mathematical Explanation: By assigning weights $w\_i$ to each vertex $\vec{v}\_i$, a weighted centroid can be calculated:
@@ -341,9 +362,11 @@ $$ \vec{c}\_w = \frac{\sum\_{i=1}^{4} w\_i \vec{v}\_i}{\sum\_{i=1}^{4} w\_i} $$
 
 Here, $w\_i$ represents the relative importance or "influence" of element $i$. By default, equal weights ($w\_i = 1$ for all $i$) are assumed, but different weightings may be appropriate for specific applications.
 
-**Corollary 2.3.1**: The distance from the centroid to each vertex, $d\_i = |\vec{c} - \vec{v}\_i|$, can be interpreted as an "inverse indicator" of that vertex's contribution to emergence. That is, a greater distance implies a smaller contribution.
+**Note (v1.1)**: The equal-weight centroid is symmetric in the vertices, so by itself it cannot express differences in contribution. The weighted centroid takes the contributions as input weights $w\_i$, so reading contributions off it is circular. The link between the centroid and contribution is not proven and is treated as an interpretation.
 
-Proof: The centroid $\vec{c}$ is the average position of all vertices, representing the "center" or "balance point" of the entire system. The farther a vertex $\vec{v}\_i$ is from the centroid, the farther it is positioned from the other vertices, and thus it can be interpreted as having weaker "coupling" with the overall system. Mathematically, a larger $d\_i$ means that the position of vertex $i$ deviates more from the average position of the other vertices.
+**Interpretation 2.3.1**: The distance from the centroid to each vertex, $d\_i = |\vec{c} - \vec{v}\_i|$, can be interpreted as an "inverse indicator" of that vertex's contribution to emergence. That is, a greater distance implies a smaller contribution.
+
+Explanation: The centroid $\vec{c}$ is the average position of all vertices, representing the "center" or "balance point" of the entire system. The farther a vertex $\vec{v}\_i$ is from the centroid, the farther it is positioned from the other vertices, and thus it can be interpreted as having weaker "coupling" with the overall system. Mathematically, a larger $d\_i$ means that the position of vertex $i$ deviates more from the average position of the other vertices.
 
 #### 2.4.4 Formulation of the Emergence Operator
 
@@ -366,7 +389,14 @@ Important properties of the emergence operator $\mathcal{E}$ include non-lineari
 1.  **Non-linearity**: $\mathcal{E}(\lambda \vec{v}\_1, \lambda \vec{v}\_2, \lambda \vec{v}\_3, \lambda \vec{v}\_4) \neq \lambda \mathcal{E}(\vec{v}\_1, \vec{v}\_2, \vec{v}\_3, \vec{v}\_4)$
 2.  **Emergence**: $\mathcal{E}(\vec{v}\_1, \vec{v}\_2, \vec{v}\_3, \vec{v}\_4) \neq \sum\_{i} f\_i(\vec{v}\_i)$ - That is, the whole is not a simple sum of its parts.
 
-These mathematical concepts and theorems allow for the strict formulation of the basic structure of Tetrahedron Thinking in the language of vector algebra. This formalization enables the quantitative analysis and prediction of emergent phenomena.
+**Note (v1.1)**: Splitting the terms by the order of interaction:
+- The edge term consists of vertex differences, so it is first order: a sum of single-element effects.
+- The face normal expands as $\vec{n}\_{ijk} = \vec{v}\_i \times \vec{v}\_j + \vec{v}\_j \times \vec{v}\_k + \vec{v}\_k \times \vec{v}\_i$, which contains pairwise terms only. Under the inclusion–exclusion of Definition 2.2, a quantity made of pairwise terms has zero synergy.
+- Only the volume term carries a three-way term. For any trilinear map, the eight-term inclusion–exclusion returns the map itself (Lean: `tri_mobius`).
+
+Property 2 is therefore better stated as "$\Sigma \neq 0$" (Definition 2.2) than as "the whole is not the sum of its parts", which would also count pairwise effects as emergence. The operator itself is a modeling proposal and is not proven.
+
+These mathematical concepts and theorems allow the basic structure of Tetrahedron Thinking to be formulated in the language of vector algebra. Of these, Definitions 2.2–2.3 and Theorem 2.2 are formally proven and give a foundation for quantitative analysis of emergence. Applications to prediction require validation on real data.
 
 ### 2.5 Vector Representation of Dynamic Relationships
 
@@ -448,7 +478,7 @@ The geometric properties of the tetrahedral structure provide powerful insights 
 
     $V = \frac{1}{6}|(\vec{v}\_2 - \vec{v}\_1) \cdot ((\vec{v}\_3 - \vec{v}\_1) \times (\vec{v}\_4 - \vec{v}\_1))|$
 
-    A larger volume indicates greater potential for emergence.
+    A larger volume indicates greater potential for emergence. (v1.1: as explained in 2.4.2, the volume represents emergence only when the vertex is constructed by Definition 2.3. The volume of given vertices measures diversity, not emergence itself.)
 
 5.  **Regularity of the Tetrahedron as System Balance**:
     How close the tetrahedron is to being regular (all edge lengths equal) indicates the balance or harmony of the system:
@@ -611,6 +641,8 @@ The upward and downward vector analyses in the tetrahedral structure can be expr
     $\vec{v}\_4 = \alpha\_1\vec{v}\_1 + \alpha\_2\vec{v}\_2 + \alpha\_3\vec{v}\_3 + \beta\_{12}(\vec{v}\_1 \otimes \vec{v}\_2) + \beta\_{23}(\vec{v}\_2 \otimes \vec{v}\_3) + \beta\_{31}(\vec{v}\_3 \otimes \vec{v}\_1) + \gamma(\vec{v}\_1 \otimes \vec{v}\_2 \otimes \vec{v}\_3)$
 
     Where $\otimes$ represents the tensor product, and $\alpha, \beta, \gamma$ are coefficients. This functional form goes beyond simple linear combinations to capture higher-order interactions between vectors.
+
+    **Note (v1.1)**: As written, this sums tensors of order 1, 2 and 3, which do not have the same type. Each tensor-product term must first be mapped back to the original space by a suitable contraction (linear map). The trilinear term ($\gamma$) survives the inclusion–exclusion of Definition 2.2 entirely as synergy (Lean: `tri_mobius`); with augmented vectors $[\vec{x}; 1]$, the inclusion–exclusion picks out exactly the three-way block (Lean: `mobius_eq_block3`). A concrete construction of $\vec{v}\_4$ from $\Sigma$ is Definition 2.3.
 
 2.  **Downward Transformation (Decomposition Function)**:
     When analyzing the substructure supporting any vertex vector $\vec{v}\_i$, an inverse transformation $f\_{de}$ can be defined:
@@ -895,6 +927,8 @@ $$\vec{h} \cdot (\vec{m} \times \vec{k}) = |h||m||k|\sin\theta\_{mk}\cos\phi$$
 
 Where $\theta\_{mk}$ is the angle between $\vec{m}$ and $\vec{k}$, and $\phi$ is the angle between $\vec{h}$ and $\vec{m} \times \vec{k}$. This value is maximized when the three vectors are mutually orthogonal.
 
+**Note (v1.1)**: The product of three vectors $\vec{h} \cdot \vec{m} \cdot \vec{k}$ is not defined. The three-way interaction is properly written as a trilinear map $T(\vec{h}, \vec{m}, \vec{k})$, whose value survives inclusion–exclusion entirely as synergy (Lean: `tri_mobius`), while the pairwise cross-product terms contribute nothing to the synergy of Definition 2.2. There is also no direction in $\mathbb{R}^3$ "beyond three dimensions"; making $\hat{e}$ a new dimension requires enlarging the space. The fact that the scalar triple product is maximal for orthogonal vectors is a property of independence, not of emergence itself (see the note in 2.4.2).
+
 #### 4.5.4 Differential Equations of Dynamics
 
 The temporal evolution of "People, Goods, Money" can be represented by the following system of coupled differential equations:
@@ -972,6 +1006,8 @@ The strength $\mathcal{E}$ of emergence due to three-point circulation can be qu
 $$\mathcal{E} = I(A;B;C) - [I(A;B) + I(B;C) + I(C;A)] + [H(A) + H(B) + H(C)]$$
 
 Here $I$ is mutual information, and $H$ is entropy. This indicator measures the extent to which the information of the whole exceeds the sum of the information of individual elements and pairwise relationships.
+
+**Note (v1.1)**: The expression above is not a standard information quantity. Substituting the joint entropy $H$ for $f$ in the $\Sigma$ of Definition 2.2 gives the co-information $I(A;B;C)$. Co-information is positive for redundant information and negative for synergy such as XOR; it reflects the difference between the two, so it does not isolate synergy. The synergy term of partial information decomposition (PID) is a candidate for that, but it lies outside the formal proofs of this paper.
 
 The strength of emergence in nonlinear interactions can also be expressed using the divergence and curl of the vector field:
 
@@ -1079,6 +1115,8 @@ The $n$-simplex retains and extends many of the geometric properties of the tetr
        \right|
    ```
 
+   **Note (v1.1)**: This determinant applies only when the $n$ edge vectors lie in $\mathbb{R}^n$, so that the matrix is square. For an $n$-simplex placed in a higher-dimensional $\mathbb{R}^N$ ($N > n$), use the Gram matrix $G\_{ij} = (\vec{v}\_i - \vec{v}\_0) \cdot (\vec{v}\_j - \vec{v}\_0)$ and $V = \sqrt{\det G}/n!$. For the tetrahedron ($n = 3$) it is proven in Lean that this volume is nonnegative in any dimension, agrees with the determinant formula in three dimensions, and equals $\frac{1}{3}$ × base area × height (`gram_det_nonneg`, `vol_three`, `vol_eq_third_area_height`). The construction of 2.4.2 therefore applies directly to high-dimensional vectors such as AI embeddings. Note, however, that the volume of raw embedding vectors measures diversity, not synergy.
+
 2.  **Barycentric Coordinates**: The barycentric coordinates of a point $\vec{p}$ are expressed as: 
 $\vec{p} = \sum\_{i=0}^{n} \lambda\_i \vec{v}\_i \quad \text{where} \quad \sum\_{i=0}^{n} \lambda\_i = 1$
     Here, $\lambda\_i$ is the $i$-th barycentric coordinate of point $\vec{p}$.
@@ -1109,13 +1147,13 @@ The parameterization of $n$-simplices provides powerful tools for modeling emerg
    \end{cases}
    ```
 
-This quantifies "holes" or "cycles" in relationships, revealing hidden structures within the system.
+This quantifies "holes" or "cycles" in relationships, revealing hidden structures within the system. (v1.1: as the formula shows, a simplex is contractible and has the homology of a point, so it has no "holes". Detecting holes or cycles requires the boundary of a simplex or a complex built by gluing several simplices.)
 
 ### 5.4 Advantages of Higher-Dimensional Representation
 
 Extending to $n$-simplices significantly enhances the capabilities of the tetrahedral framework:
 
-1.  **Representation of Interactions Among Many Elements**: As $n$ increases, the $n$-simplex can model exponentially more relationships ($\binom{n+1}{2}$ pairwise relationships).
+1.  **Representation of Interactions Among Many Elements**: As $n$ increases, the $n$-simplex can model more relationships. There are $\binom{n+1}{2}$ pairwise relationships, which grows quadratically in $n$ (corrected in v1.1 from "exponentially"). What grows exponentially is the number of subsets, $2^{n+1}$, whose inclusion–exclusion defines multi-way synergy (Definition 2.2 is the three-way case; more than three elements is future work).
 
 2.  **Capturing Complex Topological Properties**: Higher-dimensional homology groups can describe complex topological features of data and relationships.
 
@@ -1152,7 +1190,7 @@ Vector representation provides a powerful framework for capturing, analyzing, an
     *   $\vec{v}\_3 = (0.5, 0.8, 0.6)$ - Representing tech infrastructure, talent, operational efficiency.
     *   $\vec{v}\_4 = (0.7, 0.6, 0.8)$ - Representing revenue growth, profitability, business sustainability.
 
-    Calculating the tetrahedron volume $V = 0.082$ and analyzing face normal vectors reveals that strengthening the relationship between value proposition and customer segments ($\vec{e}\_{12}$) has the greatest impact on improving emergent business value.
+    Calculating the tetrahedron volume $V \approx 0.0040$ (corrected in v1.1; earlier versions gave 0.082) and analyzing face normal vectors reveals that strengthening the relationship between value proposition and customer segments ($\vec{e}\_{12}$) has the greatest impact on improving emergent business value.
 
 3.  **Optimization Analysis**:
 
@@ -1161,7 +1199,7 @@ Vector representation provides a powerful framework for capturing, analyzing, an
     *   Increase the retention rate component of $\vec{v}\_2$ from 0.3 to 0.6.
     *   Maintain current values for $\vec{v}\_3$.
 
-    This optimization predicts a 40% increase in tetrahedron volume (emergent business value) from 0.082 to 0.115.
+    **Note (v1.1)**: Earlier versions stated that this optimization increases the volume by 40%, from 0.082 to 0.115. Recomputing with the coordinates above, the volume decreases from about 0.0040 to about 0.0010; the earlier figures were wrong. Moreover, as revised in 2.4.2, the volume of given vertex vectors measures diversity, and emergent business value should be assessed by the synergy Σ (Definition 2.2). This case study is a hypothetical illustration.
 
 4.  **Sensitivity and Scenario Analysis**:
 
@@ -1255,7 +1293,9 @@ The vector representation of Tetrahedron Thinking offers a powerful approach to 
     *   $\vec{v}\_3 = (0.5, 0.8, 0.4)$ - Representing physical infrastructure, financial resources, technological capabilities.
     *   $\vec{v}\_4 = (0.5, 0.6, 0.4)$ - Representing mobility access, environmental sustainability, economic efficiency.
 
-    Geometric analysis of the tetrahedron structure based on these vector values shows that the magnitude of the edge vector $\vec{e}\_{12} = \vec{v}\_2 - \vec{v}\_1 = (0.1, 0.1, -0.1)$ is relatively small, $|\vec{e}\_{12}| = 0.173$. This indicates a notably weaker relationship compared to other edge vectors (e.g., $|\vec{e}\_{23}| = 0.374$).
+    Geometric analysis of the tetrahedron structure based on these vector values shows that the magnitude of the edge vector $\vec{e}\_{12} = \vec{v}\_2 - \vec{v}\_1 = (0.1, 0.1, -0.1)$ is relatively small, $|\vec{e}\_{12}| = 0.173$. This indicates a notably weaker relationship compared to other edge vectors (e.g., $|\vec{e}\_{23}| \approx 0.412$; corrected in v1.1, the earlier 0.374 is $|\vec{e}\_{14}|$).
+
+    **Note (v1.1)**: This paper treats edge length as "relationship strength" in 2.3.2 but as "distance" or "gap" in 3.1. Read as distance, a short edge is a close (strong) tie, not a weak link. Whether edge length means strength or distance has to be fixed for each application.
 
     Vector analysis reveals that the relationship between community actors and the institutional framework ($\vec{e}\_{12}$) is the weakest link, limiting the system's emergent outcomes.
 
@@ -1309,7 +1349,7 @@ Using this representation allows for the following analyses:
 
 #### 6.4.2 Case Analysis: Business Model Transformation of a Company
 
-An example of analyzing the business model transformation of a real company X using the vector representation of Tetrahedron Thinking:
+An example of analyzing the business model transformation of a company X using the vector representation of Tetrahedron Thinking (v1.1: the figures are a hypothetical illustration, not data from a real company):
 
 **Before Transformation**:
 *   $\vec{v}\_1$ = (0.7, 0.3, 0.2) - Traditional human resource composition (Management, Sales, Development)
@@ -1325,7 +1365,9 @@ Vector analysis results: The magnitude of the emergence vector $\vec{v}\_4$ is 0
 *   $\vec{v}\_3$ = (0.4, 0.3, 0.6) - Reallocated capital
 *   $\vec{v}\_4$ = (0.50, 0.35, 0.60) - New generated value
 
-After transformation, the magnitude of the emergence vector $\vec{v}\_4$ improved to 0.86, with a significant increase particularly in the innovation dimension value. The company's annual growth rate increased from 5% to 12%.
+After transformation, the magnitude of the emergence vector $\vec{v}\_4$ improves to 0.86, with a significant increase particularly in the innovation dimension value, in this hypothetical scenario.
+
+**Note (v1.1)**: In this example the emergent vertex $\vec{v}\_4$ is entered as roughly the average of the other three vertices. In the revised framework, $\vec{v}\_4$ is not an input: Σ is computed from the values of each subset before and after the transformation, and the vertex is constructed by Definition 2.3.
 
 ### 6.5 Guidelines for Organizational Implementation
 
@@ -1415,8 +1457,8 @@ This study has systematically examined the mathematical modeling of Tetrahedron 
 
 The main theoretical contributions of this research are as follows:
 
-1.  **Establishment of Mathematical Foundation**: Established a mathematical representation using vector algebra for the conceptual framework of Tetrahedron Thinking [1][2]. This enables a quantitative, mathematical approach to analyzing emergent phenomena, which were previously qualitative and conceptual.
-2.  **Formalization of Emergence Mechanism**: Formalized the mechanism of generating emergent value from the interaction of three elements from the perspective of vector operations [7][15]. Particularly, the description using wedge products succeeded in mathematically expressing the essence of emergence involving dimensional increase.
+1.  **Building a Mathematical Foundation**: Proposed a mathematical representation using vector algebra for the conceptual framework of Tetrahedron Thinking, and formally proved its core (the definition of three-way synergy and its representation as a volume) in Lean 4 [1][2]. This enables a quantitative, mathematical approach to analyzing emergent phenomena, which were previously qualitative and conceptual.
+2.  **Formalization of Emergence Mechanism**: Formalized the mechanism of generating emergent value from the interaction of three elements from the perspective of vector operations [7][15]. In particular, three-way emergence is captured as the synergy Σ defined by inclusion–exclusion, and represented as the height of the tetrahedron, the component beyond the base (revised in v1.1; earlier versions mentioned wedge products, which do not appear in the text).
 3.  **Connection with Complex Systems Theory**: Connected Tetrahedron Thinking with existing complex systems theories such as complex adaptive systems [7], network theory [9][18], and nonlinear dynamics [8] through vector representation, strengthening the interdisciplinary theoretical foundation.
 4.  **Development of Analysis and Design Tools**: Provided a mathematical toolset for maximizing, optimizing, and predicting emergent value, bridging the gap to practical applications [14][16].
 
@@ -1436,7 +1478,11 @@ The vector representation presented in this study significantly expands the appl
 
 This study has the following limitations, which are important as future research topics:
 
-1.  **Validation of Theoretical Foundation**: Further mathematical and theoretical validation of the theoretical validity of the vector representation of Tetrahedron Thinking is needed. More rigorous theoretical grounding is required, especially regarding the choice of vector space, definition of operations, and mathematical interpretation of emergence.
+1.  **Validation of Theoretical Foundation**: Further mathematical and theoretical validation of the theoretical validity of the vector representation of Tetrahedron Thinking is needed. The status as of v1.1 is:
+    *   **Definitions**: three-way synergy Σ (Definition 2.2), construction of the emergent vertex (Definition 2.3), volume in any dimension $\sqrt{\det G}/6$.
+    *   **Formally proven (Lean 4 + Mathlib, `lean/` folder)**: pairwise effects give Σ = 0; a trilinear value is entirely synergy; scalar triple product = determinant = ε-tensor contraction; volume = ⅓ × base area × height; existence of a vertex whose volume is exactly Σ in dimension 3 or more; and others.
+    *   **Not proven (interpretation/proposal)**: centroid = contribution (Interpretation 2.3), the emergence operator (2.4.4), geometric representation of synergy among more than three elements, the expression of the volume through minors (Cauchy–Binet).
+    *   **Not validated**: measuring Σ from real data or AI embeddings.
 2.  **Need for Empirical Research**: The models presented in this study are primarily based on theoretical and mathematical considerations, with limited validation through empirical data. Empirical research across various application domains is necessary to validate the predictive power and usefulness of the models.
 3.  **Computational Complexity Challenges**: In real complex systems, the presence of numerous elements and dimensions poses computational complexity challenges. Development of efficient computational algorithms and model simplification techniques is a future task.
 4.  **Refinement of Application Methodology**: More specific and phased application methodologies are needed for practical application. Development of tools and methodologies that specialists in various fields can actually utilize is particularly required.
