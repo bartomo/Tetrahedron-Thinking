@@ -16,6 +16,8 @@
 > - Corrected: "interactions among three or more elements are inherently nonlinear" (2.2); the claim that three elements reach the edge of chaos is softened (5.3; in the NK model K = N − 1, i.e. N = 3, K = 2, is the most rugged, chaotic case); pairwise analyses and face analyses carry only two-way terms (7.2).
 > - Strong wording ("necessity", "universal", "consistent with empirical findings") is softened, and claims are marked as "definition", "proven (Lean)" or "interpretation/analogy" (chapters 2 and 8).
 > - v1.1.1 (December 2026): citations were checked. Works and quotations whose existence could not be confirmed (Shinohara 2010; the quotation attributed to Penrose) were removed, and misattributions were corrected to the right sources (third-order cybernetics → Lepskiy 2018; Jobs Theory → Christensen et al. 2016; "structure follows strategy" → Chandler 1962). Also fixed: the year of Meadows' *Thinking in Systems* (2008) and the footnote for Simon (1962).
+> - v1.1.1: remaining overstatements were softened (2.1, 5.3, 7.2, 8.1, 8.4).
+> - The English version is an independently written counterpart; section structure and notes differ from the Japanese version.
 
 ## Abstract
 
@@ -70,7 +72,7 @@ Why does the circulation of three elements generate emergent value? This chapter
 
 ### 2.1 The Triangle as a Geometric Minimal Structure
 
-The triangle is the most fundamental and stable structure in a plane. This has mathematical necessity:
+The triangle is the most fundamental and stable structure in a plane. This can be stated as a mathematical model, i.e. facts of geometry (v1.1.1: earlier versions said "mathematical necessity"; see the note below on what these facts do and do not show):
 
 1. **Minimum Number of Vertices for Enclosure**
    The minimum number of vertices required to create a closed shape (enclosure) in a plane is three. Two points can only form a line, not a closed shape. Only with three points can we create a figure with area. This principle corresponds to the formation of a "field" that occurs only when three elements interact (Euclid, 300 BCE/1956)[^1].
@@ -379,7 +381,7 @@ The structure formed by three interconnected elements demonstrates properties of
    - **Sufficient Order**: Ordered enough to maintain structure
    - **Critical State**: Poised between order and chaos where emergence thrives
 
-   Network scientist Albert-László Barabási (2002)[^27] has shown that such networks demonstrate "scale-free" properties that facilitate the emergence of new organizational patterns.
+   Network scientist Albert-László Barabási (2002)[^27] described "scale-free" structure in large, growing networks, where a few hubs connect many nodes. (v1.1.1: earlier versions said this was shown for networks like the three-element structure above; scale-free degree distributions are a property of large networks, not of three-point structures, so this is related background only.)
 
    **Note (v1.1)**: That three interacting elements sit at the "edge of chaos" is an analogy, not a result. In Kauffman's NK model, K = N − 1 gives the most rugged, uncorrelated (most chaotic) landscape, and a three-element system with every element linked to the other two (N = 3, K = 2) is exactly that case. The NK model therefore does not show that a three-point structure realizes the edge of chaos.
 
@@ -613,8 +615,8 @@ Tetrahedron Thinking can be operationalized through structured workshop formats:
 
    - **Vertex Definition Templates**: Structured approaches for defining system vertices
    - **Edge Relationship Maps**: Tools for analyzing interactions between vertices
-   - **Face Analysis Frameworks**: Methods for examining three-way interactions
-   - **Emergence Prediction Models**: Frameworks for anticipating emergent properties
+   - **Face Analysis Frameworks**: Methods for examining each face (in the mathematical model a face carries pairwise terms only; see the note below, v1.1.1)
+   - **Emergence Prediction Models**: Proposed frameworks for anticipating emergent properties (they require validation on real data, v1.1.1)
 
    These tools operationalize what strategist Roger Martin (2009)[^48] calls "integrative thinking" across multiple dimensions and perspectives.
 
@@ -756,10 +758,10 @@ Tetrahedron Thinking represents a powerful synthesis of diverse theoretical pers
    - Bridges reductionist and holistic approaches to complex systems
 
 3. **Theoretical Robustness**
-   The framework demonstrates strong theoretical foundations:
+   The framework aims at robust theoretical foundations (an aim, not yet established; softened in v1.1.1):
    - Supported by multiple independent theoretical traditions
    - Intended to be consistent with findings across disciplines (not yet validated empirically)
-   - Resilient to shifts in underlying theoretical paradigms
+   - Intended to remain useful across shifts in underlying theoretical paradigms
 
 ### 8.2 Practical Implications
 
@@ -815,9 +817,9 @@ Tetrahedron Thinking opens several promising directions for future research:
 
 ### 8.4 Concluding Reflections
 
-Tetrahedron Thinking offers both a theoretical lens and practical framework for understanding and designing emergent value creation. In a world of increasing complexity and interconnection, this approach provides a minimal yet sufficient structure for navigating and harnessing emergence.
+Tetrahedron Thinking offers both a theoretical lens and practical framework for understanding and designing emergent value creation. In a world of increasing complexity and interconnection, this approach proposes a minimal structure for navigating and harnessing emergence (whether it is sufficient has not been shown; softened in v1.1.1).
 
-Its power lies in its dual nature: it is both elegantly simple (based on the most fundamental stable geometric form) and richly generative (capable of explaining complex emergent phenomena). As digital technologies continue to accelerate interconnection and feedback cycles, the principles of Tetrahedron Thinking become increasingly relevant for understanding and designing the systems that shape our world.
+Its power lies in its dual nature: it is both elegantly simple (based on the most fundamental stable geometric form) and richly generative (intended to help explain complex emergent phenomena). As digital technologies continue to accelerate interconnection and feedback cycles, the principles of Tetrahedron Thinking become increasingly relevant for understanding and designing the systems that shape our world.
 
 By focusing on the triangular relationships that generate emergent value, we can move beyond linear thinking and reductionist approaches to embrace the creative potential of complexity. The ancient wisdom embedded in the triadic structures of business and society finds new expression and amplification in the digital age, offering a bridge between timeless principles and emerging futures.
 

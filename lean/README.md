@@ -5,9 +5,9 @@
 
 ## 考え方
 
-- **シナジー（創発）**：3者 B, C, D の組み合わせごとの価値 f(S) から、包除原理で
+- **三者シナジー（創発）**：三者 B, C, D の組み合わせごとの価値 f(S) から、包除原理で
   Σ = f(BCD) − f(BC) − f(BD) − f(CD) + f(B) + f(C) + f(D) − f(∅) を定義します。
-  価値が「単独の効果＋2者の効果」の和で書けるとき Σ = 0 です。創発とは Σ ≠ 0 のことです。
+  価値が「単独の効果＋二者の効果」の和で書けるとき Σ = 0 です。創発とは Σ ≠ 0 のことです。
 - **体積とテンソル**：三角錐の体積（スカラー三重積）は、3次テンソル（Levi-Civita の ε）で3本のベクトルをはさんだ値です。
 - **体積 = シナジー**：底面 B, C, D を決めると、頂点 A の高さをシナジー Σ から決めることで、三角錐の体積をちょうど Σ にできます。
   これは「体積が創発を測る」という発見ではなく、「創発の大きさを体積として表す」という定義（構成）です。
@@ -22,15 +22,21 @@
 
 ## 主な定理
 
-- `synergy_pairwise` / `synergy_eq_triple`：2者までの効果ならシナジーは 0、3者の項 t を足すとシナジーはちょうど t。
+- `synergy_pairwise` / `synergy_eq_triple`：二者までの効果ならシナジーは 0、三者の項 t を足すとシナジーはちょうど t。
+- `pairwise_of_synergy_zero`：逆に、シナジーが 0 なら f(BCD) = f(BC) + f(BD) + f(CD) − f(B) − f(C) − f(D) + f(∅)、つまり全体の価値は単独と二者の効果だけで決まる。
+- `tri_zero_left` / `tri_zero_mid` / `tri_zero_right`：3重線形写像 T は、どれか1つの引数が 0 なら値が 0（`T 0 v w = 0` など。整数版は3次元の成分で書いた `tri T`）。
 - `tri_mobius`：任意の3重線形写像について、8通りの包除原理をとると値そのものが残る（3重線形の価値は丸ごとシナジー）。
+- `mobius_eq_block3`：各要素に 1 を付け足した4次元ベクトル [x; 1]（要素を外すときは [0; 1]）で3重線形の値 `tri4 T` をとり、8通りの包除をとると、T の添字 0..2 の三者ブロック `block3 T u v w` だけが残る。
 - `triple_eq_det_eq_eps`：スカラー三重積 = 行列式 = ε テンソルではさんだ値。
 - `signedVol_eq_synergy`（3次元）：高さ h = 6Σ/|n|² で、符号つき体積 = Σ。
 - `gram_det_nonneg`, `vol_three`：任意次元の体積を √det(Gram) / 6 で定義。3次元ではこれまでの体積と一致。
+- `gram_det_zero_of_dep`：3本のベクトルが一次従属（0 でない係数 c で c₁u + c₂v + c₃w = 0）なら Gram 行列式は 0、つまり体積は 0。与えられたベクトルの体積（多様性）についての定理で、シナジー Σ が 0 になることは意味しない。
 - `vol_eq_third_area_height`：どの次元でも 体積 = ⅓ × 底面積 × 高さ。
+- `tetraVol_indep_shift`：底面に直交する向き m で高さ h だけ持ち上げた頂点 `apex b c d m s t h` の体積は、底面内のずれ s, t に依らない。
 - `exists_orth`：3次元以上なら、底面に直交する 0 でない向きが必ずある。
 - `exists_apex_vol_eq_synergy`：3次元以上で底面がつぶれていなければ、どんなシナジー Σ ≥ 0 にも、体積がちょうど Σ になる頂点がある。
   AI の埋め込みベクトルのような高次元空間でも、三角錐の体積で創発を表せることを意味します。
+  ただし、表せるのは Σ から作った頂点の体積です。埋め込みベクトルをそのまま使った体積は多様性の大きさであり Σ ではありません。Σ は組み合わせごとの価値 f(S) から測る必要があります。
 
 ## 確認のしかた
 
@@ -49,6 +55,6 @@ Lean 4.37.0、Mathlib のコミット `5c0dbd68309190e1c0ead3d4785653ff0f689cba`
 
 ## English summary
 
-Lean 4 + Mathlib proofs for the math behind Tetrahedron Thinking. Synergy is defined by inclusion–exclusion over the 8 subsets of three agents; it vanishes exactly when value is a sum of single and pairwise effects. The tetrahedron volume is a third-order (Levi-Civita) tensor contraction. Main result (`exists_apex_vol_eq_synergy`): in any dimension n ≥ 3, for a non-degenerate base and any synergy Σ ≥ 0, there is an apex whose tetrahedron volume (√det Gram / 6) is exactly Σ. This is a construction (volume *represents* synergy), not a claim that volume measures it. No `sorry`; only standard axioms.
+Lean 4 + Mathlib proofs for the math behind Tetrahedron Thinking. Synergy is defined by inclusion–exclusion over the 8 subsets of three agents; it vanishes exactly when value is a sum of single and pairwise effects. The tetrahedron volume is a third-order (Levi-Civita) tensor contraction. Main result (`exists_apex_vol_eq_synergy`): in any dimension n ≥ 3, for a non-degenerate base and any synergy Σ ≥ 0, there is an apex whose tetrahedron volume (√det Gram / 6) is exactly Σ. This is a construction (volume *represents* synergy), not a claim that volume measures it. In particular, the volume of raw vectors such as AI embeddings is not Σ; Σ must be measured from the subset values f(S). No `sorry`; only standard axioms.
 
 Code is under the MIT License (see `../LICENSE-CODE`).

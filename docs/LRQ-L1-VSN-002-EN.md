@@ -1,10 +1,10 @@
 # Tetrahedron Thinking: A Framework for Multidimensional Value Creation
 
 **Document ID:** LRQ-L1-VSN-002-EN  
-**Version:** 1.1  
+**Version:** 1.1.1  
 **Status:** Draft  
 **Created:** May 2025  
-**Last Updated:** December 2026 (v1.1: revised in light of formal proofs in Lean)  
+**Last Updated:** December 2026 (v1.1: revised in light of formal proofs in Lean; v1.1.1: consistency check across documents)  
 **Document Type:** Vision/Philosophy  
 **Confidentiality:** Internal Use Only
 
@@ -13,9 +13,10 @@
 > - Emergence is positioned as "a three-way combination beyond pairwise relations", that is, a three-way synergy Σ ≠ 0 (1.1, Chapter 8). The answer to "why three, not two" is also grounded in Σ.
 > - The fourth vertex (the emergent vertex) is stated to be a point constructed from Σ, not a point given in advance. Only its height is determined, and the edges AB, AC, AD and the side faces have no proven mathematical counterpart (3.3).
 > - The 0- to 3-dimensional hierarchy is mapped to the inclusion–exclusion decomposition (singles = vertices, pairs = edges, triple = volume) (Chapter 2). In the measurement framework of 7.2, "face metrics = synergy among three elements" was wrong and has been aligned with this decomposition.
-> - "Balance" in 4.1 is restated as "non-degeneracy (no element is zero and no elements overlap)", and part of 4.2 is supported by proofs. Recursion and resilience in 4.3 and 5.1 are marked as hypotheses.
+> - "Balance" in 4.1 is restated as "non-degeneracy (the base triangle is not degenerate and no element is zero)" (the linear-dependence argument was removed in v1.1.1), and part of 4.2 is supported by proofs. Recursion and resilience in 4.3 and 5.1 are marked as hypotheses.
 > - "Regular tetrahedron" is corrected to "tetrahedron (a general triangular pyramid)". Notes on Σ < 0 (cancellation) and on the generalization to any dimension are added. The broken link to the figure is fixed.
 > - Claims are marked as "definition", "proven (Lean)" or "interpretation/analogy/hypothesis".
+> - v1.1.1: the note in 4.1 was aligned with VSN-004.
 
 ## Table of Contents
 
@@ -199,7 +200,7 @@ The B-C-D triangle forms the base plane ("Ecosystem Foundation Plane") represent
 
 1. **Balance (non-degeneracy)**: Like a tetrahedron requires balanced support from all vertices, the ecosystem elements must be developed in harmony
 
-   **Note (v1.1)**: What mathematics supports is "balance" read as **non-degeneracy**: no element is zero, and the elements do not overlap (do not point the same way or lie in the same plane). If any element is zero, a trilinear value is zero (Lean: `tri_zero_left`, `tri_zero_mid`, `tri_zero_right`), and if the elements are linearly dependent, the volume is zero (Lean: `gram_det_zero_of_dep`, `triple_self`). The elements need not be of equal size. Note that the volume of the given element vectors itself is a measure of diversity, separate from the emergence Σ (see the note in 2.4).
+   **Note (v1.1, corrected in v1.1.1)**: What mathematics supports is "balance" read as **non-degeneracy**, in two senses only. (a) The base triangle is not degenerate (its area is not zero); this is the premise of the construction that represents Σ as a volume (Lean: the hypothesis of `exists_apex_vol_eq_synergy`). (b) When the three-way value is trilinear, no element is zero: if any element is zero, the trilinear value is zero, so Σ = 0 (Lean: `tri_zero_left`, `tri_zero_mid`, `tri_zero_right`). The elements need not be of equal size. The earlier note also cited "if the elements are linearly dependent, the volume is zero" (Lean: `gram_det_zero_of_dep`), but that concerns the volume of the given element vectors, which measures diversity and is separate from the emergence Σ (see the note in 2.4); element vectors lying in one plane can still have Σ ≠ 0 ([VSN-004 v1.1 §2.4.2](LRQ-L1-VSN-004-EN.md#242-volume-and-emergence-intensity)). That argument was therefore removed in v1.1.1.
 
 2. **Mutual Reinforcement**: Relationships should form positive feedback loops that strengthen the entire system
 
