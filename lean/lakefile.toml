@@ -8,4 +8,4 @@ rev = "5c0dbd68309190e1c0ead3d4785653ff0f689cba"
 
 [[lean_lib]]
 name = "TetrahedronThinking"
-roots = ["Tetrahedron", "TetrahedronReal", "TetraHighDim", "TriangleMeanWidth"]
+roots = ["Tetrahedron", "TetrahedronReal", "TetraHighDim", "TriangleMeanWidth", "TensorPriceBounds"]
